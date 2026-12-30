@@ -14,11 +14,15 @@
 - **THEN** 首頁、兩個校區、任一景點與全景都可正常使用
 
 ### Requirement: 公開部署需通過 Gate 0
-production 部署 MUST 在 Gate 0 的 G0-1 至 G0-8 全部為通過時才能執行。任一項未通過時，部署流程 MUST 失敗並列出未通過項目。
+production 部署 MUST 依目標託管環境驗證 Gate 0 狀態：G0-1 至 G0-3 及 G0-5 至 G0-8 皆 MUST 為 `passed`；目標為校外託管（Cloudflare Pages）時 G0-4 MUST 為 `passed`，目標為校內靜態主機退場環境（Apache）時 G0-4 SHALL 允許為 `passed` 或 `fallback_on_campus`（校方裁定不採校外託管並核准改用校內主機），但 MUST NOT 為 `pending` 或未裁定。任一適用項目未通過時，部署流程 MUST 失敗並列出未通過項目。
 
 #### Scenario: Gate 0 未完成
-- **WHEN** G0-4（託管合規）狀態為未通過時觸發 production 部署
+- **WHEN** G0-4（託管合規）狀態為 `pending` 時觸發任一託管目標的 production 部署
 - **THEN** 部署失敗，訊息列出 G0-4
+
+#### Scenario: 校外託管未獲准而改部署至核准的校內主機
+- **WHEN** G0-4 狀態為 `fallback_on_campus` 且 G0-1 至 G0-3、G0-5 至 G0-8 皆為 `passed`
+- **THEN** 針對校外託管（Cloudflare Pages）的 production 部署失敗並列出 G0-4，針對校內靜態主機的 production 部署通過閘門
 
 ### Requirement: 部署前自動檢查
 每次部署前 SHALL 自動執行資料驗證（release 模式）、建物驗證、全景素材驗證、連結驗證、效能預算與混合內容檢查。任一失敗 MUST 中止部署。

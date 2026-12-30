@@ -113,7 +113,7 @@ Gate 0 沒有全部通過前，**任何含 2019 全景圖或校方文案的版�
 | W2 | 地圖首屏：campus-buildings.geojson、3D 建物、77 標記、搜尋 | `add-map-landing-view` | W1 資料凍結 | 海大建物（56 棟扣除已記錄的排除項）100% 有樓層與來源；首屏傳輸 ≤ 2.5 MB；基隆 69/69 標記可見可點（馬祖 8 點於 W4） |
 | W3 | 全景：WebP 三級、links.json、northOffset | `add-panorama-viewer` | W1 完成、G0-1/G0-2 通過 | 77/77 有 thumb/2k/4k；全景總量 ≤ 95 MB；連結圖單一連通（每校區） |
 | W4 | 馬祖切換：北竿座標、2D 底圖、8 點 | `add-matsu-campus-switch` | W2、W3 完成 | 8/8 馬祖點座標落在北竿校區範圍；切換不重新載入頁面 |
-| W5 | 部署與舊站導流、混合內容修正 | `add-deploy-and-legacy-redirect` | G0-4~G0-7 通過、W2-W4 完成 | 0 個混合內容；舊 URL 100% 有對應；可在 1 小時內切換到校內主機 |
+| W5 | 部署與舊站導流、混合內容修正 | `add-deploy-and-legacy-redirect` | G0-4 已裁定（通過或核准校內主機退場）、G0-5~G0-7 通過、W2-W4 完成 | 0 個混合內容；舊 URL 100% 有對應；可在 1 小時內切換到校內主機 |
 
 ## 5. 外部事實查證規則
 
@@ -137,7 +137,7 @@ spec、design、文案與資料中所有來自外部的事實（校區建築樓�
 | F-08 | MapLibre GL `fill-extrusion` 以屬性驅動高度的方式與版本 | change 2 | 待查證 | MapLibre 官方 style spec |
 | F-09 | 免費、免金鑰且可商用/校用的向量底圖服務與其署名要求 | change 2、4 | 待查證 | 服務條款頁面（G0-7） |
 | F-10 | 基隆三校區 56 棟建物各自的樓層數 | change 2 | 待查證 | 校方建物資料或官網頁面；每棟記錄來源 |
-| F-11 | 馬祖校區地址（連江縣北竿鄉坂里村 59 號）與座標 | change 1、4 | 待查證（Neon 已提出，需第二來源） | 海大官網 / 馬祖校區官網 |
+| F-11 | 馬祖校區地址（連江縣北竿鄉坂里村 59 號）與座標 | change 1、4 | 已查證（2026-12-30，高） | 見 `docs/fact-check/add-spot-data-layer.md`（`matsu.ntou.edu.tw`、`bmb.ntou.edu.tw`、OSM `way/237174204`） |
 | F-12 | 77 個景點介紹文案引用的事實（建物年份、用途、系所） | change 1 | 待查證（逐點） | 官網或校方確認，記錄在文案 PR |
 | F-13 | OSM 資料（ODbL）衍生資料庫的署名與分享要求 | change 2 | 待查證 | https://www.openstreetmap.org/copyright 與 ODbL 全文 |
 | F-14 | Cloudflare Pages preview 部署的存取控制方式（Access） | change 5 | 待查證 | Cloudflare 官方文件 |

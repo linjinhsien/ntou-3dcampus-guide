@@ -47,7 +47,7 @@
 - **THEN** 連結資料驗證失敗，並列出每個元件包含的 `pos`
 
 ### Requirement: 熱點方向以真北校準
-每張全景 MUST 記錄 northOffset（全景影像中真北的方向）與校準依據。熱點方向 SHALL 預設由兩個景點座標的方位角與 northOffset 計算；個別連結的手動覆寫 MUST 記錄理由。熱點與實際目標方向的誤差 MUST ≤ 10°。
+每張全景 MUST 記錄 northOffset（全景水平中心 `yaw = 0°` 所朝向的真北地理方位角，單位為度，範圍 `[0°, 360°)`，由真北順時針起算）與校準依據。全景水平角 `yaw` 以影像水平中心為 `0°`、向右（順時針）為正；熱點方向 SHALL 預設由兩個景點座標的地理方位角 `bearing`（真北 `0°`，順時針）以 `yaw = ((bearing - northOffset) % 360 + 360) % 360` 計算；個別連結的手動覆寫 MUST 記錄理由。熱點與實際目標方向的誤差 MUST ≤ 10°。
 
 #### Scenario: 缺 northOffset
 - **WHEN** 某張全景沒有 northOffset 或校準依據

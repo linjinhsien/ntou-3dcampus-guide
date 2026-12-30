@@ -1,0 +1,2463 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.772481,
+          25.150825
+        ]
+      },
+      "properties": {
+        "pos": "p12",
+        "campus": "xiangfeng",
+        "name_zh": "祥豐校門",
+        "name_en": "Hsiang-Feng School Entrance",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p12.jpg",
+          "id": "p12"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：祥豐校門（node/5255271950），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 70
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775544,
+          25.148435
+        ]
+      },
+      "properties": {
+        "pos": "p01",
+        "campus": "xiangfeng",
+        "name_zh": "男一舍(龍岡生態園區)",
+        "name_en": "Men's Dorm 1(Lung-Gang Ecological Park)",
+        "aliases": [
+          "男生第一宿舍(龍岡生態園區)",
+          "男一舍",
+          "男生第一宿舍",
+          "龍岡生態園區"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p01.jpg",
+          "id": "p01"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：男一舍（way/367681579），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 28
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.77524,
+          25.148878
+        ]
+      },
+      "properties": {
+        "pos": "p02",
+        "campus": "xiangfeng",
+        "name_zh": "第一餐廳(夢泉商場)",
+        "name_en": "1st Restaurant(Fantasy-Fountain Restaurant)",
+        "aliases": [
+          "夢泉商場",
+          "Fantasy-Fountain Restaurant",
+          "第一餐廳",
+          "第一餐廳FRB"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p02.jpg",
+          "id": "p02"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：第一餐廳FRB（way/367681578），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 30
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.774956,
+          25.149121
+        ]
+      },
+      "properties": {
+        "pos": "p59",
+        "campus": "xiangfeng",
+        "name_zh": "夢泉",
+        "name_en": "Fantasy Fountain",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p59.jpg",
+          "id": "p59"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：夢泉（node/3717114078），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 33
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.774254,
+          25.149621
+        ]
+      },
+      "properties": {
+        "pos": "p04",
+        "campus": "xiangfeng",
+        "name_zh": "海事大樓乙棟",
+        "name_en": "Marine Science Building B",
+        "aliases": [
+          "海事大樓"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p04.jpg",
+          "id": "p04"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海事大樓（way/367832837），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 38
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p54",
+        "campus": "xiangfeng",
+        "name_zh": "創校紀念公園",
+        "name_en": "Founding Memorial Park",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p54.jpg",
+          "id": "p54"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 40
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.773937,
+          25.148699
+        ]
+      },
+      "properties": {
+        "pos": "p05",
+        "campus": "xiangfeng",
+        "name_zh": "女一舍",
+        "name_en": "Women's Dorm 1",
+        "aliases": [
+          "女生第一宿舍"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p05.jpg",
+          "id": "p05"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：女一舍（way/375214244），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 36
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.773567,
+          25.149289
+        ]
+      },
+      "properties": {
+        "pos": "p06",
+        "campus": "xiangfeng",
+        "name_zh": "環態所館",
+        "name_en": "Institute of Marine Environment and Ecology",
+        "aliases": [
+          "海洋環境與生態研究所",
+          "海洋環境化學與生態研究所"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p06.jpg",
+          "id": "p06"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海洋環境化學與生態研究所（way/367832838），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 43
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.773406,
+          25.14983
+        ]
+      },
+      "properties": {
+        "pos": "p07",
+        "campus": "xiangfeng",
+        "name_zh": "海洋系館",
+        "name_en": "Dept. of Marine Environmental Informatics",
+        "aliases": [
+          "海洋環境資訊系",
+          "海洋環境資訊系系館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p07.jpg",
+          "id": "p07"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海洋環境資訊系系館（way/367832840），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 46
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.773092,
+          25.14954
+        ]
+      },
+      "properties": {
+        "pos": "p09",
+        "campus": "xiangfeng",
+        "name_zh": "綜合一館",
+        "name_en": "General Purpose Building 1",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p09.jpg",
+          "id": "p09"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：綜合一館（way/367832839），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 45
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.772147,
+          25.149565
+        ]
+      },
+      "properties": {
+        "pos": "p10",
+        "campus": "xiangfeng",
+        "name_zh": "漁學館",
+        "name_en": "Fisheries Science Building",
+        "aliases": [
+          "環境生物與漁業科學學系",
+          "環漁系館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p10.jpg",
+          "id": "p10"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：環漁系館（way/367832842），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 49
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.772535,
+          25.150246
+        ]
+      },
+      "properties": {
+        "pos": "p11",
+        "campus": "xiangfeng",
+        "name_zh": "生命科學院",
+        "name_en": "College of Life Science",
+        "aliases": [
+          "生科院",
+          "生命科學院館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p11.jpg",
+          "id": "p11"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：生命科學院館（way/367832843），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 50
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.773094,
+          25.150752
+        ]
+      },
+      "properties": {
+        "pos": "p13",
+        "campus": "xiangfeng",
+        "name_zh": "食品工程館",
+        "name_en": "Food Engineering Building",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p13.jpg",
+          "id": "p13"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：食品工程館（way/367832844），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 51
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p14",
+        "campus": "xiangfeng",
+        "name_zh": "食安所",
+        "name_en": "Institute of Food Safety and Risk Management Building",
+        "aliases": [
+          "食品安全與風險管理研究所"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p14.jpg",
+          "id": "p14"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 47
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.773684,
+          25.150613
+        ]
+      },
+      "properties": {
+        "pos": "p15",
+        "campus": "xiangfeng",
+        "name_zh": "食科系館",
+        "name_en": "Dept. of Food Science",
+        "aliases": [
+          "食品科學系",
+          "食品科學學系館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p15.jpg",
+          "id": "p15"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：食品科學學系館（way/367832846），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775044,
+          25.149769
+        ]
+      },
+      "properties": {
+        "pos": "p24",
+        "campus": "xiangfeng",
+        "name_zh": "人文社會學院",
+        "name_en": "Humanities Building",
+        "aliases": [
+          "人社院",
+          "人文大樓"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p24.jpg",
+          "id": "p24"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：人文大樓（way/367681559），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 34
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "g02",
+        "campus": "xiangfeng",
+        "name_zh": "十字路口",
+        "name_en": "Crossroads",
+        "aliases": [
+          "CrossRoads"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g02.jpg",
+          "id": "g02"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 69
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p69",
+        "campus": "xiangfeng",
+        "name_zh": "排球場",
+        "name_en": "Volleyball Court",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p69.jpg",
+          "id": "p69"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 48
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.772933,
+          25.150148
+        ]
+      },
+      "properties": {
+        "pos": "p68",
+        "campus": "xiangfeng",
+        "name_zh": "網球場",
+        "name_en": "Tennis Court",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p68.jpg",
+          "id": "p68"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：網球場（way/367832841），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.77327,
+          25.150873
+        ]
+      },
+      "properties": {
+        "pos": "p67",
+        "campus": "xiangfeng",
+        "name_zh": "陸生動物研究中心",
+        "name_en": "Terrestrial Animal Experimental Center",
+        "aliases": [
+          "陸生動物實驗中心"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p67.jpg",
+          "id": "p67"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：陸生動物實驗中心（way/367832845），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 52
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p60",
+        "campus": "xiangfeng",
+        "name_zh": "養殖溫室",
+        "name_en": "Aquaculture Center",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p60.jpg",
+          "id": "p60"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 44
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775481,
+          25.149394
+        ]
+      },
+      "properties": {
+        "pos": "p58",
+        "campus": "xiangfeng",
+        "name_zh": "綜合三館",
+        "name_en": "General Purpose Building 3",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p58.jpg",
+          "id": "p58"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：綜合三館（way/367681562），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 31
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p57",
+        "campus": "xiangfeng",
+        "name_zh": "射箭場",
+        "name_en": "Archery Range",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p57.jpg",
+          "id": "p57"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 29
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.774254,
+          25.149621
+        ]
+      },
+      "properties": {
+        "pos": "p56",
+        "campus": "xiangfeng",
+        "name_zh": "海事大樓丙棟",
+        "name_en": "Marine Science Building C",
+        "aliases": [
+          "海事大樓"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p56.jpg",
+          "id": "p56"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海事大樓（way/367832837），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 41
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p55",
+        "campus": "xiangfeng",
+        "name_zh": "校史博物館",
+        "name_en": "NTOU History Museum",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p55.jpg",
+          "id": "p55"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 42
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.774254,
+          25.149621
+        ]
+      },
+      "properties": {
+        "pos": "p53",
+        "campus": "xiangfeng",
+        "name_zh": "海事大樓甲棟",
+        "name_en": "Marine Science Building A",
+        "aliases": [
+          "海事大樓"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p53.jpg",
+          "id": "p53"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海事大樓（way/367832837），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 39
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776117,
+          25.150522
+        ]
+      },
+      "properties": {
+        "pos": "g01",
+        "campus": "beining",
+        "name_zh": "濱海校門",
+        "name_en": "Binhai School Entrance",
+        "aliases": [
+          "海大(濱海校門)"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g01.jpg",
+          "id": "g01"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：濱海校門（way/367847824），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": null
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.77496,
+          25.150542
+        ]
+      },
+      "properties": {
+        "pos": "p16",
+        "campus": "beining",
+        "name_zh": "綜合二館",
+        "name_en": "General Purpose Building 2",
+        "aliases": [
+          "General Purpose Building2",
+          "綜合2館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p16.jpg",
+          "id": "p16"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：綜合2管（way/1484287274），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p17",
+        "campus": "beining",
+        "name_zh": "圖書館",
+        "name_en": "Library",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p17.jpg",
+          "id": "p17"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 3
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775096,
+          25.150466
+        ]
+      },
+      "properties": {
+        "pos": "p18",
+        "campus": "beining",
+        "name_zh": "五南書局",
+        "name_en": "Bookstore",
+        "aliases": [
+          "五南文化廣場",
+          "海洋書坊"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p18.jpg",
+          "id": "p18"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：五南文化広場（海洋書坊）（way/1484287823），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 67
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775457,
+          25.15058
+        ]
+      },
+      "properties": {
+        "pos": "p19",
+        "campus": "beining",
+        "name_zh": "綜合研究中心",
+        "name_en": "General Research Center",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p19.jpg",
+          "id": "p19"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：綜合研究中心（way/367681561），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 4
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775867,
+          25.150633
+        ]
+      },
+      "properties": {
+        "pos": "p20",
+        "campus": "beining",
+        "name_zh": "郵局",
+        "name_en": "Post office",
+        "aliases": [
+          "海洋大學郵局"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p20.jpg",
+          "id": "p20"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海洋大學郵局（node/8405679190），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 66
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776127,
+          25.150162
+        ]
+      },
+      "properties": {
+        "pos": "p21",
+        "campus": "beining",
+        "name_zh": "行政大樓",
+        "name_en": "Administration Building",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p21.jpg",
+          "id": "p21"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：行政大樓（way/367681564），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 1
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775838,
+          25.14977
+        ]
+      },
+      "properties": {
+        "pos": "p23",
+        "campus": "beining",
+        "name_zh": "海洋廳",
+        "name_en": "Ocean Hall",
+        "aliases": [
+          "展示廳",
+          "會議中心"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p23.jpg",
+          "id": "p23"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：會議中心（way/367681563），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 68
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776736,
+          25.150208
+        ]
+      },
+      "properties": {
+        "pos": "p25",
+        "campus": "beining",
+        "name_zh": "機械B館(電算中心)",
+        "name_en": "Mechanical and Mechatronic Engineering Building B(Computer center)",
+        "aliases": [
+          "機械B館",
+          "電算中心",
+          "圖書暨資訊處",
+          "機械B館和圖資處"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p25.jpg",
+          "id": "p25"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：機械B館和圖資處（way/367681568），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 8
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.777087,
+          25.150065
+        ]
+      },
+      "properties": {
+        "pos": "p26",
+        "campus": "beining",
+        "name_zh": "機械A館",
+        "name_en": "Mechanical and Mechatronic Engineering Building A",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p26.jpg",
+          "id": "p26"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：機械A館（way/1488646510），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 9
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.777157,
+          25.149454
+        ]
+      },
+      "properties": {
+        "pos": "p27",
+        "campus": "beining",
+        "name_zh": "育樂館",
+        "name_en": "Recreation Building",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p27.jpg",
+          "id": "p27"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：育樂館（way/367681566），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 10
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.777799,
+          25.149789
+        ]
+      },
+      "properties": {
+        "pos": "p28",
+        "campus": "beining",
+        "name_zh": "商船系館",
+        "name_en": "Dept. of Merchant Marine",
+        "aliases": [
+          "商船學系",
+          "商船學系系館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p28.jpg",
+          "id": "p28"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：商船學系系館（way/367681567），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 11
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.777826,
+          25.149234
+        ]
+      },
+      "properties": {
+        "pos": "p29",
+        "campus": "beining",
+        "name_zh": "延平大樓",
+        "name_en": "Yen-Ping Technology Building",
+        "aliases": [
+          "延平技術大樓"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p29.jpg",
+          "id": "p29"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：延平技術大樓（way/367681569），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 12
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.778635,
+          25.148646
+        ]
+      },
+      "properties": {
+        "pos": "p30",
+        "campus": "beining",
+        "name_zh": "男二舍",
+        "name_en": "Men's Dorm 2",
+        "aliases": [
+          "男生第二宿舍"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p30.jpg",
+          "id": "p30"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：男二舍（way/367681574），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 21
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.779036,
+          25.149088
+        ]
+      },
+      "properties": {
+        "pos": "p31",
+        "campus": "beining",
+        "name_zh": "游泳運動中心",
+        "name_en": "Swimming Sport Center",
+        "aliases": [
+          "游泳池"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p31.jpg",
+          "id": "p31"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：游泳池（way/367681573），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 18
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.778975,
+          25.149536
+        ]
+      },
+      "properties": {
+        "pos": "p32",
+        "campus": "beining",
+        "name_zh": "海空大樓",
+        "name_en": "Hai-Kong Building",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p32.jpg",
+          "id": "p32"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海空大樓（way/367681572），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 17
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.778502,
+          25.149538
+        ]
+      },
+      "properties": {
+        "pos": "p33",
+        "campus": "beining",
+        "name_zh": "航管系館",
+        "name_en": "Dept. of Shipping and Transportation Management",
+        "aliases": [
+          "航運管理學系",
+          "航管大樓"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p33.jpg",
+          "id": "p33"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：航管大樓（way/367681571），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 15
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p34",
+        "campus": "beining",
+        "name_zh": "輪機系實習工廠",
+        "name_en": "Marine Engineering Factory",
+        "aliases": [
+          "輪機工程學系工廠"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p34.jpg",
+          "id": "p34"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 13
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.779134,
+          25.14865
+        ]
+      },
+      "properties": {
+        "pos": "p35",
+        "campus": "beining",
+        "name_zh": "男三女二舍",
+        "name_en": "Men's Dorm 3 and Women's Dorm 2",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p35.jpg",
+          "id": "p35"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：男三女二舍（way/367681576），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 19
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.779344,
+          25.150143
+        ]
+      },
+      "properties": {
+        "pos": "p36",
+        "campus": "beining",
+        "name_zh": "體育館(運動場)",
+        "name_en": "Gymnasium(Sports Field)",
+        "aliases": [
+          "體育館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p36.jpg",
+          "id": "p36"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：體育館（way/367900184），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 23
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.780064,
+          25.150054
+        ]
+      },
+      "properties": {
+        "pos": "p37",
+        "campus": "beining",
+        "name_zh": "學生活動中心",
+        "name_en": "Student Activity Center",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p37.jpg",
+          "id": "p37"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：學生活動中心（way/367903052），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 22
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p70",
+        "campus": "beining",
+        "name_zh": "彩繪玻璃通道",
+        "name_en": "Underpass",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p70.jpg",
+          "id": "p70"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 73
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p66",
+        "campus": "beining",
+        "name_zh": "宏廣書屋",
+        "name_en": "NTOU Hung Kuang Bookstore",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p66.jpg",
+          "id": "p66"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 71
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p65",
+        "campus": "beining",
+        "name_zh": "海事廣場",
+        "name_en": "Marine Science Square",
+        "aliases": [
+          "Marine Science Square(海事廣場)"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p65.jpg",
+          "id": "p65"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 72
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p64",
+        "campus": "beining",
+        "name_zh": "勇泉",
+        "name_en": "Brave Fountain",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p64.jpg",
+          "id": "p64"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 16
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p63",
+        "campus": "beining",
+        "name_zh": "第二餐廳(勇泉商場)",
+        "name_en": "2nd Restaurant(Brave-Fountain Restaurant)",
+        "aliases": [
+          "第二餐廳",
+          "勇泉商場"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p63.jpg",
+          "id": "p63"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 20
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775686,
+          25.152052
+        ]
+      },
+      "properties": {
+        "pos": "p52",
+        "campus": "beining",
+        "name_zh": "小艇碼頭",
+        "name_en": "Ocean Pier",
+        "aliases": [
+          "海洋大學小艇碼頭"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p52.jpg",
+          "id": "p52"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海洋大學小艇碼頭（way/704093649），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 27
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p51",
+        "campus": "beining",
+        "name_zh": "海洋夢想基地",
+        "name_en": "Ocean Dream Hub",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p51.jpg",
+          "id": "p51"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 26
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p50",
+        "campus": "beining",
+        "name_zh": "籃球場",
+        "name_en": "Basketball Court",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p50.jpg",
+          "id": "p50"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 25
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p49",
+        "campus": "beining",
+        "name_zh": "運動場",
+        "name_en": "Sports Field",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p49.jpg",
+          "id": "p49"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 24
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.778244,
+          25.149681
+        ]
+      },
+      "properties": {
+        "pos": "g03",
+        "campus": "beining",
+        "name_zh": "沛華大樓",
+        "name_en": "Ivy Wang Hall",
+        "aliases": [
+          "沛華航運大樓"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g03.jpg",
+          "id": "g03"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：沛華大樓（way/367681570），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 14
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.780195,
+          25.150936
+        ]
+      },
+      "properties": {
+        "pos": "p48",
+        "campus": "binhai",
+        "name_zh": "資工系館(電機二館)",
+        "name_en": "Dept. of Computer Science and Engineering(Electrical Engineering Building 2)",
+        "aliases": [
+          "資訊工程學系",
+          "電機二館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p48.jpg",
+          "id": "p48"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：電機二館（way/367832849），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 63
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.779364,
+          25.151009
+        ]
+      },
+      "properties": {
+        "pos": "p39",
+        "campus": "binhai",
+        "name_zh": "水生動物中心",
+        "name_en": "Aquatic Animal Center",
+        "aliases": [
+          "水生動物實驗中心"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p39.jpg",
+          "id": "p39"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：水生動物實驗中心（way/367832847），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 65
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p40",
+        "campus": "binhai",
+        "name_zh": "沙灘排球場",
+        "name_en": "Beach Volleyball Court",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p40.jpg",
+          "id": "p40"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 59
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p41",
+        "campus": "binhai",
+        "name_zh": "壘球場",
+        "name_en": "Softball Field",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p41.jpg",
+          "id": "p41"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 57
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.78275,
+          25.150109
+        ]
+      },
+      "properties": {
+        "pos": "p42",
+        "campus": "binhai",
+        "name_zh": "河工二館",
+        "name_en": "Harbor and River Engineering Building 2",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p42.jpg",
+          "id": "p42"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：河工二館（way/367832852），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 54
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.782212,
+          25.150174
+        ]
+      },
+      "properties": {
+        "pos": "p43",
+        "campus": "binhai",
+        "name_zh": "海洋工程綜合實驗館",
+        "name_en": "Ocean Engineering Laboratory",
+        "aliases": [
+          "海洋工程綜合試驗館"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p43.jpg",
+          "id": "p43"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：海洋工程綜合試驗館（way/367832851），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 56
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p44",
+        "campus": "binhai",
+        "name_zh": "河工一館",
+        "name_en": "Harbor and River Engineering Building 1",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p44.jpg",
+          "id": "p44"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 58
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p45",
+        "campus": "binhai",
+        "name_zh": "造船系館",
+        "name_en": "Dept. of Systems Engineering and Naval Architecture",
+        "aliases": [
+          "系統工程暨造船學系"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p45.jpg",
+          "id": "p45"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 60
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.78118,
+          25.150527
+        ]
+      },
+      "properties": {
+        "pos": "p46",
+        "campus": "binhai",
+        "name_zh": "工學院/第三餐廳",
+        "name_en": "College of Engineering/3rd Restaurant",
+        "aliases": [
+          "工學院",
+          "第三餐廳"
+        ],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p46.jpg",
+          "id": "p46"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：工學院（way/367832850），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 61
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.780614,
+          25.150696
+        ]
+      },
+      "properties": {
+        "pos": "p47",
+        "campus": "binhai",
+        "name_zh": "電機一館",
+        "name_en": "Electrical Engineering Building 1",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p47.jpg",
+          "id": "p47"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：電機一館（way/603542079），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 62
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "p61",
+        "campus": "binhai",
+        "name_zh": "雨水公園",
+        "name_en": "NTOU Rainwater Park",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p61.jpg",
+          "id": "p61"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 55
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.78295,
+          25.149801
+        ]
+      },
+      "properties": {
+        "pos": "p62",
+        "campus": "binhai",
+        "name_zh": "大型空蝕水槽實驗室",
+        "name_en": "Large Cavitation Tunnel Laboratory",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p62.jpg",
+          "id": "p62"
+        },
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": "OSM 自動候選比對：大型空蝕水槽實驗室（way/367832853），待人工依全景移至實際拍攝點",
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 53
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "m02",
+        "campus": "matsu",
+        "name_zh": "正門",
+        "name_en": "Main entrance",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m02.jpg",
+          "id": "m02"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 80
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "m26",
+        "campus": "matsu",
+        "name_zh": "學生餐廳(1F)",
+        "name_en": "Student restaurant(1F)",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m26.jpg",
+          "id": "m26"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 86
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "m09",
+        "campus": "matsu",
+        "name_zh": "籃球場",
+        "name_en": "Basketball court",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m09.jpg",
+          "id": "m09"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 88
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "m10",
+        "campus": "matsu",
+        "name_zh": "活動中心(行政處)",
+        "name_en": "Activity center(Administrative office)",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m10.jpg",
+          "id": "m10"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 87
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "m13",
+        "campus": "matsu",
+        "name_zh": "旗臺",
+        "name_en": "Flag stand",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m13.jpg",
+          "id": "m13"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 83
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "m14",
+        "campus": "matsu",
+        "name_zh": "教室(交誼廳)",
+        "name_en": "Classroom(Lounge)",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m14.jpg",
+          "id": "m14"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 85
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "m03",
+        "campus": "matsu",
+        "name_zh": "學生宿舍",
+        "name_en": "Students' dormitory",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m03.jpg",
+          "id": "m03"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 84
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "pos": "m08",
+        "campus": "matsu",
+        "name_zh": "教職員宿舍",
+        "name_en": "Teachers' dormitory",
+        "aliases": [],
+        "desc_zh": null,
+        "desc_en": null,
+        "desc_status": "missing",
+        "pano": {
+          "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m08.jpg",
+          "id": "m08"
+        },
+        "coord_status": "missing",
+        "coord_source": null,
+        "coord_by": null,
+        "coord_checked_by": null,
+        "coord_note": null,
+        "desc_sources": [],
+        "legacy": {
+          "npc_tlabel": 89
+        }
+      }
+    }
+  ]
+}

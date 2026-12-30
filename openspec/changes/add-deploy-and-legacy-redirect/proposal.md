@@ -35,7 +35,7 @@
 
 ## Acceptance Criteria
 
-- AC1：公開部署前，CI 確認 `gate0.json` 中 G0-1~G0-8 皆為 `passed`，否則 production 部署步驟失敗。
+- AC1：公開部署前，CI 依目標託管環境確認 `gate0.json`：G0-1~G0-3 與 G0-5~G0-8 皆為 `passed`，且目標為 Cloudflare Pages 時 G0-4 為 `passed`、目標為校內靜態主機（選項 C）時 G0-4 為 `passed` 或 `fallback_on_campus`（不得為 `pending`），否則 production 部署步驟失敗。
 - AC2：preview 網址在未登入時回應為存取控制頁，不顯示站台內容（抽查 3 個 preview）。
 - AC3：production 頁面載入時瀏覽器主控台 0 個混合內容警告、0 個 `http://` 子資源請求（全 77 景點頁與 2 個校區頁自動檢查）。
 - AC4：`docs/legacy-mapping.md` 中 100% 的舊網址回應 301，並落在對應的新網址；未列入的舊網址 100% 導到首頁，0 個 404。
