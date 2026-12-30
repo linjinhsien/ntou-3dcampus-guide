@@ -1,11 +1,14 @@
 import './style.css';
+import { hotspots } from './bearing.js';
 import { campusOf, resolveView } from './campus.js';
 import { UI, pickLang, spotName } from './i18n.js';
 import { searchSpots } from './search.js';
 
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
-const state = { lang: pickLang(params.get('lang'), readStored()), selected: null, spots: [], map: null, notice: null };
+const state = { lang: pickLang(params.get('lang'), readStored()), selected: null, spots: [], map: null, notice: null, panos: {}, links: { nodes: {}, edges: [] }, pano: null };
+let viewer = null;
+let viewerKey = null;
 
 function readStored() {
   try { return localStorage.getItem('lang'); } catch { return null; }
@@ -67,6 +70,8 @@ function renderCard() {
   const coordNote = !feature.geometry ? t.noCoord : p.coord_status === 'verified' ? '' : t.unverified;
   $('card-coord').textContent = coordNote;
   $('card-coord').hidden = !coordNote;
+  $('card-pano').disabled = !state.panos[state.selected];
+  $('card-pano').textContent = state.panos[state.selected] ? t.enter : t.pano;
 }
 
 function render() {
@@ -86,7 +91,6 @@ function render() {
   $('search').setAttribute('aria-label', t.search);
   $('lang').textContent = t.switchTo;
   $('close').setAttribute('aria-label', t.close);
-  $('card-pano').textContent = t.pano;
   const preview = state.spots.some((f) => f.properties.coord_status !== 'verified') ? t.preview : '';
   const message = [state.notice && t[state.notice], preview].filter(Boolean).join(' ');
   $('notice').textContent = message;
@@ -94,7 +98,47 @@ function render() {
   renderList();
   renderResults();
   renderCard();
+  renderPano();
   state.map?.setLang(state.lang);
+}
+
+async function renderPano() {
+  const info = state.pano && state.panos[state.pano];
+  const key = info ? `${state.pano}:${state.lang}` : null;
+  $('pano').hidden = !info;
+  if (info) {
+    const t = UI[state.lang];
+    $('pano-back').textContent = t.back;
+    $('pano-note').textContent = `${info.year} ${t.shot} · © ${info.holder ?? t.holderUnknown}`;
+    $('pano-error').querySelector('p').textContent = t.panoError;
+    $('pano-retry').textContent = t.retry;
+  }
+  if (key === viewerKey) return;
+  viewerKey = key;
+  viewer?.destroy();
+  viewer = null;
+  $('pano-error').hidden = true;
+  if (!key) return;
+  try {
+    const { openPanorama } = await import('./pano.js');
+    if (key !== viewerKey) return;
+    viewer = openPanorama({
+      container: $('pano-view'),
+      pos: state.pano,
+      caption: spotName(byPos(state.pano).properties, state.lang),
+      links: hotspots(state.links, state.spots, state.pano).filter((l) => state.panos[l.pos]),
+      nameOf: (pos) => spotName(byPos(pos).properties, state.lang),
+      onLink: openPano,
+      onError: () => { $('pano-error').hidden = false; },
+    });
+  } catch (error) {
+    console.error(error);
+    $('pano-error').hidden = false;
+  }
+}
+
+function openPano(pos) {
+  select(pos, true);
 }
 
 function updateUrl() {
@@ -103,11 +147,14 @@ function updateUrl() {
   url.searchParams.set('campus', state.campus);
   if (state.selected) url.searchParams.set('spot', state.selected);
   else url.searchParams.delete('spot');
+  if (state.pano) url.searchParams.set('pano', state.pano);
+  else url.searchParams.delete('pano');
   if (url.searchParams.has('lang')) url.searchParams.set('lang', state.lang);
   history.replaceState(null, '', url);
 }
 
-function select(pos) {
+function select(pos, panorama = false) {
+  state.pano = panorama ? pos : null;
   state.campus = campusOf(byPos(pos).properties.campus);
   state.selected = pos;
   state.notice = state.notice === 'badSpot' ? null : state.notice;
@@ -128,11 +175,28 @@ async function start() {
   const response = await fetch('./data/spots.public.geojson');
   state.spots = (await response.json()).features;
   Object.assign(state, resolveView(params, state.spots));
+  const optional = async (path, fallback) => fetch(path).then((r) => (r.ok ? r.json() : fallback)).catch(() => fallback);
+  [state.panos, state.links] = await Promise.all([optional('./pano/index.json', {}), optional('./data/links.json', state.links)]);
+  const requestedPano = byPos(params.get('pano'));
+  if (requestedPano) {
+    state.selected = requestedPano.properties.pos;
+    state.campus = campusOf(requestedPano.properties.campus);
+    if (state.panos[state.selected]) state.pano = state.selected;
+  }
+  $('card-pano').addEventListener('click', () => openPano(state.selected));
+  $('pano-back').addEventListener('click', () => {
+    state.pano = null;
+    render();
+    updateUrl();
+    state.map?.focus(byPos(state.selected));
+  });
+  $('pano-retry').addEventListener('click', () => { viewerKey = null; renderPano(); });
   if (params.has('campus') || params.has('pos') || state.selected) updateUrl();
   for (const campus of ['keelung', 'matsu']) {
     $(campus).addEventListener('click', () => {
       if (state.campus === campus) return;
       state.campus = campus;
+      state.pano = null;
       state.selected = null;
       if (state.notice === 'badSpot') state.notice = null;
       $('search').value = '';

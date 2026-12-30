@@ -20,15 +20,21 @@
     "validate:buildings": "node scripts/validate-buildings.mjs",
     "dev": "node scripts/prepare-web-data.mjs && vite",
     "build": "node scripts/prepare-web-data.mjs && vite build",
-    "build:release": "npm run validate:data:release && node scripts/validate-buildings.mjs --release && npm run build",
+    "build:release": "npm run validate:data:release && node scripts/validate-buildings.mjs --release && npm run validate:panoramas -- --release && node scripts/prepare-web-data.mjs --release && vite build",
     "preview": "vite preview --port 4173 --strictPort",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "pano:build": "node scripts/build-panoramas.mjs",
+    "validate:panoramas": "node scripts/validate-panoramas.mjs"
   },
   "devDependencies": {
+    "@photo-sphere-viewer/core": "^5.15.1",
+    "@photo-sphere-viewer/gyroscope-plugin": "^5.15.1",
+    "@photo-sphere-viewer/markers-plugin": "^5.15.1",
     "@playwright/test": "^1.66.1",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
     "maplibre-gl": "^5.24.2",
+    "sharp": "^0.35.6",
     "vite": "^8.4.6"
   }
 }

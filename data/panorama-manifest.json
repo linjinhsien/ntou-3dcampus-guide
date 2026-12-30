@@ -1,0 +1,2699 @@
+{
+ "items": [
+  {
+   "pos": "p12",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p12.jpg",
+   "source_sha256": "4f9f379a306ceefe0b926692c84799df07cad69242949910357b2af2c7c28acf",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11230,
+     "quality": 60,
+     "sha256": "c7419f1a7f99aad627c48cd0f97007051d719b43e2f8a9b3d7d899da8c42796e"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 118770,
+     "quality": 80,
+     "sha256": "c1c0cb6587e12e084dd628bd257d6273b8058c191f1e3f5efd7db3b4f1bd73dd"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 350892,
+     "quality": 80,
+     "sha256": "60be6cccde323ef14efd69040775f7b16b01c9efd9154e5116bd62223d3d5cc3"
+    }
+   }
+  },
+  {
+   "pos": "p01",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p01.jpg",
+   "source_sha256": "40e262e2b59d8525c4e2dbf967266ef5ab7eefede0699e0a3493bbfda2ab80cb",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8382,
+     "quality": 60,
+     "sha256": "aa6b25f59ebc02c91a0bb0763bf8a0d3cb48c8fd6b92b31154efeaf4a3810d9f"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 107538,
+     "quality": 80,
+     "sha256": "b0f3704c9746eaf3ced12d9ec1cb367d5ddcfe93fb507b4af8fad38f788dc933"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 339158,
+     "quality": 80,
+     "sha256": "945c308be00d7d3b6d20a9150c502cdb67efd35c7edd14c5ed68810435169449"
+    }
+   }
+  },
+  {
+   "pos": "p02",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p02.jpg",
+   "source_sha256": "35f1b910bb36f0103514a487b83c8738842cc3957792f139a10baf460c77e6ae",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9610,
+     "quality": 60,
+     "sha256": "31f9654454a2746d5616c8d52aae184f930ac3c23aa454ceb32d910cf11beaba"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 166450,
+     "quality": 80,
+     "sha256": "fab9c159b5c4608b814ca3c620b64e1b9081ec5b9529884f575ff01f84ef8c2e"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 475148,
+     "quality": 80,
+     "sha256": "48cc0deaaafe3486373a859e78c529ac6389aea49827e27163395f107de3937b"
+    }
+   }
+  },
+  {
+   "pos": "p59",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p59.jpg",
+   "source_sha256": "8cee15f4d3c6e932dbf6c695d6e02d376770033b3c3001f61f008bc5667ee11c",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 7854,
+     "quality": 60,
+     "sha256": "61f8ad41524190c177d4df756dfbf6ff38a2b8230fc919f1a4d2f91e35488430"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 126890,
+     "quality": 80,
+     "sha256": "b57b16b5d2aae197f41219382a41f758c7bedcd5cc2413e6068be508f86a0409"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 394644,
+     "quality": 80,
+     "sha256": "5b14ea61b8c921e1bc6ed7ba1e8758195f031f58d8651989200c6fff21a12254"
+    }
+   }
+  },
+  {
+   "pos": "p04",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p04.jpg",
+   "source_sha256": "328997a57fa8169a9feea89a0419e6665ec3421ff8838136603c873a26daac36",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10810,
+     "quality": 60,
+     "sha256": "641b0b5bd1fe88637e4a2efdacabe3612a7ab54a22d69a3211a22f33a4f91b22"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 156308,
+     "quality": 80,
+     "sha256": "dc6518cea3a40283173d125c91cf76235e27b827caf03d7bd446dd50018e5a53"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 468936,
+     "quality": 80,
+     "sha256": "5bd8e2d4309d9df2c950edd31ee0611fe0cbf55d71486a228791fb1a6159db89"
+    }
+   }
+  },
+  {
+   "pos": "p54",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p54.jpg",
+   "source_sha256": "b23fe88ea9c1d812a817bf4debc9bfa1e7ee0f79582061d4a94cbbfcf9d4df8a",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10042,
+     "quality": 60,
+     "sha256": "847bde35ae0e437c42ea247650fa6aff50189b8b9a38f0fbfcf9d0e6663bf9c2"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 139366,
+     "quality": 80,
+     "sha256": "9157baf760417bb2393ca6743034f8f20010cd81de052244349302859f3a2905"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 431482,
+     "quality": 80,
+     "sha256": "c802ba894ec4a15105c1c6303a8e34f23eb3973ac4c2964bf62cf83641afb021"
+    }
+   }
+  },
+  {
+   "pos": "p05",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p05.jpg",
+   "source_sha256": "262cd4cd668fd74c05dbdcd211631f5394d6f2517901e153c81b98f7efba8cff",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11728,
+     "quality": 60,
+     "sha256": "8a637b849a7f9e74426859b90f50db413f12e0c50c8ed80d8fc8bf81420f3a02"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 159468,
+     "quality": 80,
+     "sha256": "e67b075e67a1d7b6b13b3e5068a4e99ffe66ad4a0a43d760a6646e6855ec5bc5"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 467954,
+     "quality": 80,
+     "sha256": "4fadc08b4d65be75a7141c52144e2cbed69991ab32ca22decad1e0bd4210854b"
+    }
+   }
+  },
+  {
+   "pos": "p06",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p06.jpg",
+   "source_sha256": "15ffbcbf236096a25641823052345f1bb9141938b18639a946310d1a9c133748",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 14346,
+     "quality": 60,
+     "sha256": "a66c7b7ac952fd055ce0b4d403907c2df95ac5c8152fe8a08d6fbd2a3d71fbca"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 177358,
+     "quality": 80,
+     "sha256": "e87f671f2f78f98368edbce4c214a01e9b1fb0c9cc589ac9f5ce22055b4bf689"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 501706,
+     "quality": 80,
+     "sha256": "6ab3bed9783f8762112412652b82b46e0cb4db3b442a4f641518ea1d3829edb9"
+    }
+   }
+  },
+  {
+   "pos": "p07",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p07.jpg",
+   "source_sha256": "4503dd95f4f06edd0f9c944c6e7bfb39c61262a916ae1ca934259c85b9a96a3b",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 23218,
+     "quality": 60,
+     "sha256": "7b76c56972084ece0005dc96da10a59882cee0075e81a12abfbd7251240f1003"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 300250,
+     "quality": 80,
+     "sha256": "891c04c3256d1c41c17608c063480065821fbb0059e754b74735276d69dcfef7"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 804304,
+     "quality": 80,
+     "sha256": "9f7fdc27337088b5a157d55e86eaf02300371d23fa95b53b10da41b33d9fc9a5"
+    }
+   }
+  },
+  {
+   "pos": "p09",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p09.jpg",
+   "source_sha256": "8505966207bf9d2f78141c363891ccb0a95d1739eae2d8342346c198f5e17aec",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8254,
+     "quality": 60,
+     "sha256": "2f7718c4afb51377406ea39e387d0d0df0d00e1f89273e841e0bdcaaa4fb48a3"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 107682,
+     "quality": 80,
+     "sha256": "d1c7711e93f94bca0a9da9a6d60a8e3a062ce9b00f6c101e01b666b1fe38f46b"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 331010,
+     "quality": 80,
+     "sha256": "404a5ac57ff6843ee501243b5c4f5b5574ac33eabdd07e3aded40b57d7947a4a"
+    }
+   }
+  },
+  {
+   "pos": "p10",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p10.jpg",
+   "source_sha256": "d1983435fecd274f72b9ca93f7b82eb187641e675c37ebf55448406ad139fe1b",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8526,
+     "quality": 60,
+     "sha256": "40e05c5e791c95093f037f4d8c6cf6bb733ae0d22e91991ed302d5d59d3eac9b"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 112616,
+     "quality": 80,
+     "sha256": "3a0c4bf3e1b9da4e840923571975d1d528f513c5c009f6fb4375b171b8e1ddbc"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 340196,
+     "quality": 80,
+     "sha256": "e4008b310c49563064eeeb0552891df194e5172825898a36c316351955c05733"
+    }
+   }
+  },
+  {
+   "pos": "p11",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p11.jpg",
+   "source_sha256": "081ba4b80c6f78fe89e0b7f88bcf22adb3efa268a809b02357b03a5f32a53d65",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8858,
+     "quality": 60,
+     "sha256": "37cf00a146dfc6411518293bafb576202301e15726db95f6603acb3071b9fcb9"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 112282,
+     "quality": 80,
+     "sha256": "3b46e06d18dd37e0cadee4c965b3d321d1ad1880e9e2dcc7600885171c707e82"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 324784,
+     "quality": 80,
+     "sha256": "33735a294565459df03e53ea9e35fbac81b75bff96f11bf42ea4ee8cd8d1f4ce"
+    }
+   }
+  },
+  {
+   "pos": "p13",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p13.jpg",
+   "source_sha256": "a9a0604bfe8b4cacc0c5720896f472eace045fe9028736f996630ddaa27a917b",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11366,
+     "quality": 60,
+     "sha256": "d9109e68e396d0d85b0a607bae8bbe564d295d20501c0cd9c41abc0000cfc83d"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 128492,
+     "quality": 80,
+     "sha256": "5df25b71a8e5a592a67dd0040ccf4f516247ec256848e7e3559486d556c2694e"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 385872,
+     "quality": 80,
+     "sha256": "c5ed3fb2e4707a0918b418805a6778e76433d746d3d2ce253c7736d5e84764c5"
+    }
+   }
+  },
+  {
+   "pos": "p14",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p14.jpg",
+   "source_sha256": "576e22134c7a28e104d3451711e8943f7a0506d50f2fade86c8473f565948d70",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9040,
+     "quality": 60,
+     "sha256": "d2701b765b0858907bd3c6fc573d4ab5a042823b4bdcf10c82b5049f0632374d"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 110938,
+     "quality": 80,
+     "sha256": "a7831361f200a9bbe418c291fc3f29dddacfc2b33532807bdc23282242ea0eab"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 322730,
+     "quality": 80,
+     "sha256": "6bca71ddd6972048117eccd8a9f623cfbe3dc04a1cb49a7f008c99d3fef6c971"
+    }
+   }
+  },
+  {
+   "pos": "p15",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p15.jpg",
+   "source_sha256": "f2089b73fc4139657e7a4b91e351db41608871e960365d2364701dd309781374",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8632,
+     "quality": 60,
+     "sha256": "a387036e1e471e4d0077a23d68eb8974104558d6d0f206d58de690095664d561"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 97366,
+     "quality": 80,
+     "sha256": "ec629b339e95efb1127414ff9576ee5f605a706e3a08ff0abdeb68c1a8aa7935"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 295138,
+     "quality": 80,
+     "sha256": "e01f3ac6fb520ea95aa6eb4fcbc3c00ccf327a3d3b6dc7d709c7bf29036bb569"
+    }
+   }
+  },
+  {
+   "pos": "p24",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p24.jpg",
+   "source_sha256": "2eac0b20bde4f9aa3e92ec324141ed36c4ecad301fdb7fa99c530acc11b22678",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11748,
+     "quality": 60,
+     "sha256": "b9cabe8629bf084dc9cf3f77e3c05f06090ac8c7c1ae38f14e6ff04f0d4158bc"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 135420,
+     "quality": 80,
+     "sha256": "21251e31ae16a88fca86fdbf7704f2b7f7428f4333db192565874e170230e1c7"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 372994,
+     "quality": 80,
+     "sha256": "e08d97434284142cb8fcf8bbc942f138519952d5b36b07c3e8d75e8a4e94b79c"
+    }
+   }
+  },
+  {
+   "pos": "g02",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g02.jpg",
+   "source_sha256": "8660d54c00e27c47bd7a69340ae0a9caac250d32a009883ae63baeb42983a8dd",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 7096,
+     "quality": 60,
+     "sha256": "74e6cd648731df1c831799c483b32adb149c181657e760d8d8f4153da1017d1a"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 78286,
+     "quality": 80,
+     "sha256": "9a90c863796414ac44650fe5aaa7e9e0279c90862cb0ace9089d7c7e97379cbb"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 250934,
+     "quality": 80,
+     "sha256": "1c15ef4a215e07e0dce37776f85c0bc40fb022e65df68e7f50b8cae1ceb46d46"
+    }
+   }
+  },
+  {
+   "pos": "p69",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p69.jpg",
+   "source_sha256": "03f40439fa4baf4e8ff208e6182119248787815ff41dfeecef390f036a04cdd1",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 7032,
+     "quality": 60,
+     "sha256": "a86f4984db6dcb0e16f7bde2959d88818fc2b153294e8d4df0ebcfc8c37c68ca"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 84262,
+     "quality": 80,
+     "sha256": "50c5f9c3191f852917f0391bdccbaf47a8e924a4c33b7b471f38b06b0f4c79d7"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 267616,
+     "quality": 80,
+     "sha256": "238a5e2bc03fec95da22c3cfd3366bf247513215c04edb9da7ee813c0b738135"
+    }
+   }
+  },
+  {
+   "pos": "p68",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p68.jpg",
+   "source_sha256": "f851d99dc143e53c83e7ade461adcd9749c7d139dd62959751ef3ce0c72e6ee1",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 6744,
+     "quality": 60,
+     "sha256": "f402011e3ed7f197f5ace33cebce5b1285e6e0d1b040edc91b301296c7896fc3"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 87682,
+     "quality": 80,
+     "sha256": "2b03793ab7803e7c2c96ea8609756762d6574d17ed4b02efdb40427caf0475dc"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 285874,
+     "quality": 80,
+     "sha256": "4851d9a58408d946f3e782e4d9d7f7b8cc3536d18384bbce9149d415cfaf31c7"
+    }
+   }
+  },
+  {
+   "pos": "p67",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p67.jpg",
+   "source_sha256": "5ff16017032b46c8d4ae5ff0b4edeec9f194a3c017faf4ebd13225c1e3e42006",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 7382,
+     "quality": 60,
+     "sha256": "5ff056f7f9824f89e2728a1a09d0dcd7332d0832d11c854fa75797a7f848799d"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 89210,
+     "quality": 80,
+     "sha256": "1b62b310d9b75d6487671950da0c7b32a7b6f5901da3c22e890a3b59740fe7bf"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 287782,
+     "quality": 80,
+     "sha256": "52f900faed125f933226b407f7b8ece0c5ad9716be3089120c4b3a8ca76dac08"
+    }
+   }
+  },
+  {
+   "pos": "p60",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p60.jpg",
+   "source_sha256": "96d900a3c6c0a1a86f7e9a55e90286850fbaa75f473452dd9a170e7cecf38ee3",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 12916,
+     "quality": 60,
+     "sha256": "77b373e4d50d893b6f37f9162287f42c7d2eb8c60a3a0bd35c0446d74a94a12e"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 162430,
+     "quality": 80,
+     "sha256": "00bf9e7f3d47120a4bbe419cf689e08f3a39ddcaedde7526ac768e487d56af91"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 481120,
+     "quality": 80,
+     "sha256": "e8a3b437a677a8c92da248b4c5280d8c4b0d663f6ffec45a37c4e19e606973f0"
+    }
+   }
+  },
+  {
+   "pos": "p58",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p58.jpg",
+   "source_sha256": "997dab8183c3746c0bd199efd886f7a6266fa5f18ebc3ebc4e9ccebec32673da",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10764,
+     "quality": 60,
+     "sha256": "dd4c7b3d1d5aa4b6fae78b31153423d713fe634b433c26294153c017412ff841"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 153976,
+     "quality": 80,
+     "sha256": "877b15ab04130f97912729977038aa68683855a0806c72c867e241594205e892"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 468536,
+     "quality": 80,
+     "sha256": "15eaec717b2e1cdd88eb907c579e26aa46547d733439b06feeae9c7072979804"
+    }
+   }
+  },
+  {
+   "pos": "p57",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p57.jpg",
+   "source_sha256": "ab4f86f5a591df243fa3ba06c929f124d00c737b3922d8373fc66712d75ca96e",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 13566,
+     "quality": 60,
+     "sha256": "50b8a84b7bdb1ee87f920bfc06cbcad272cc92ce23545ce48e43973c8f83b84a"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 203822,
+     "quality": 80,
+     "sha256": "809413986928237e9a171757b9b36e50fee53d7d6dc88685f517b51156a6a1b3"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 598872,
+     "quality": 80,
+     "sha256": "6fa672f9d95885b4e29355d31b765ac4473f792050c3d7e88e29885f7ec28427"
+    }
+   }
+  },
+  {
+   "pos": "p56",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p56.jpg",
+   "source_sha256": "71801ab9387cce32b6bda54ec7e8c6964588de82b955ac46a6d242f40cce8aa8",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10944,
+     "quality": 60,
+     "sha256": "86bcc4119cf159fa86c6dd1db852c253a8e0f85f72f8f59f17d82354d59cae58"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 147118,
+     "quality": 80,
+     "sha256": "09cde48f11ddaaaf7ae027ceac3edd713b56da37f63c841f05d61eaee5b69284"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 449620,
+     "quality": 80,
+     "sha256": "eb04a4eaff22fa0be18f2c255e07b7c549e037af673a7b308a134010a55dbb31"
+    }
+   }
+  },
+  {
+   "pos": "p55",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p55.jpg",
+   "source_sha256": "e17b13b2ffbf292e5ed267ab516cc1ab1e16ddbdbe74ef06c571299dbd0b99b5",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 18706,
+     "quality": 60,
+     "sha256": "80c8bbac01bf06ca771dd5e84b772d40262f4e1b4c59bf25d848ef6564317c84"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 276642,
+     "quality": 80,
+     "sha256": "3795d0ea941231a0212f4ba28eb010c06856deaef69536f9c358dbe46f86bdf6"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 782994,
+     "quality": 80,
+     "sha256": "b7ade9b4f1c40915e028029a9b0a5fa82cfe8d8a5e240f521c91c04cbcb95fbf"
+    }
+   }
+  },
+  {
+   "pos": "p53",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p53.jpg",
+   "source_sha256": "667bda25e1b8f9d13504d321c61058c1a5c916061aff4898b18b6e86908da81c",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9866,
+     "quality": 60,
+     "sha256": "31991691e51fd76d9749b515dbd3b5784381a39271fd0df320d07d7db345c9b6"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 115884,
+     "quality": 80,
+     "sha256": "30d77afd84ef85c26463fa4fc724edc72f7d291f93027016f683ebca4da2e91f"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 339078,
+     "quality": 80,
+     "sha256": "327e8fc76a2484b46992492e53b543753ced8b01b6c133ca5a46777283ba004e"
+    }
+   }
+  },
+  {
+   "pos": "g01",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g01.jpg",
+   "source_sha256": "eaa39deda55efc50423be1b8b0a015b2c8423e0de1c4659aa87c17bdbefa5e13",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 7186,
+     "quality": 60,
+     "sha256": "b97c66a4a38a5e753f328522306005925a5f5c02f1551cab1305753657f388a0"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 102024,
+     "quality": 80,
+     "sha256": "3ac71cc9753d3d0f6cdd25b117cf413ea06db7bb417b34ad5c1569960846eab0"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 347024,
+     "quality": 80,
+     "sha256": "b79f3151d8555bbe1150f3cc65898f931a0930335e312466b981874706421b98"
+    }
+   }
+  },
+  {
+   "pos": "p16",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p16.jpg",
+   "source_sha256": "c68f0e2b20b340fc744df70c9fafd2fd9f5b2ad70e6e56d343bf0a44952b7d78",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11352,
+     "quality": 60,
+     "sha256": "86369935a03e61204a70357fa406ef0f2c70a840adbbd64511f016d6bdf1d799"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 148564,
+     "quality": 80,
+     "sha256": "9e30787a64a98fe10c7f0e6e390e76a94d02fd63f2a9058ee27dd3690e087fdd"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 408054,
+     "quality": 80,
+     "sha256": "1adc996e2d695ae64a54bc0fd664cb222c961e33bf52401c66c171d0bebd4403"
+    }
+   }
+  },
+  {
+   "pos": "p17",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p17.jpg",
+   "source_sha256": "2af625974c5217dcab2e932b3a6aebe8e28e6400dd04352015843ada2e731d72",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10044,
+     "quality": 60,
+     "sha256": "d50d5122025d92b7676d311a46f581adf75570a5954f6366da814190cc8ae70e"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 120756,
+     "quality": 80,
+     "sha256": "81c2c4ca54827d44a1cb1d2f17a1c21500b1bc16f1e8946fd32815dbdabcdf8b"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 352264,
+     "quality": 80,
+     "sha256": "bb0781ffe44693112323f5a7634e1fa146bdfeab6bc0a796d7c69865ed916aeb"
+    }
+   }
+  },
+  {
+   "pos": "p18",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p18.jpg",
+   "source_sha256": "2da0ddba23dcb68519aa113acafd72b4b61da52b0d54848dc0fd4c97b3bc2740",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 16618,
+     "quality": 60,
+     "sha256": "e93b11dc0843f77c573e1d1de5f87f2c208209c57932c2570b9080b792941115"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 197382,
+     "quality": 80,
+     "sha256": "8164de1a142de28b9ebff1c585c2f190d3457daf1bba72158e07205c2c282fb3"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 532270,
+     "quality": 80,
+     "sha256": "21ad2e83136c04b526b9ff9b851c41d82376edf2e2ee2fe44ebf7971ee1cd829"
+    }
+   }
+  },
+  {
+   "pos": "p19",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p19.jpg",
+   "source_sha256": "c56b1592866ddb82d771702dbc1993a53d7342f8a155a55357bc8eb3507958bb",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 14014,
+     "quality": 60,
+     "sha256": "b126a6e9a6319fc15cc3e64a2a4e4f57c02d6ef7f472348c85020be076d3379e"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 170362,
+     "quality": 80,
+     "sha256": "7f9395f17c4237cf05cff1528d630460bd0c21b2f27e576513396f90864f920b"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 467902,
+     "quality": 80,
+     "sha256": "35c708641327e6f40ef2698bcbce7e27403f2d364a093b4d9d65b76116b84791"
+    }
+   }
+  },
+  {
+   "pos": "p20",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p20.jpg",
+   "source_sha256": "171d3b50cab13aa5fa53d5f4908043674e06ef39e6d6ed1723079b9f4e063dcc",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 13980,
+     "quality": 60,
+     "sha256": "88c4dd6b3a203792ee6b6c510e96171aeec9eacbcec1524ac3ba1ad96a06fb45"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 162998,
+     "quality": 80,
+     "sha256": "361cddf85f0d297c5c4eb002eda972e9e0cadcab5b5a5f6b47548102c9da5a62"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 433904,
+     "quality": 80,
+     "sha256": "8fd45326e3ae476f5a66aac86a9fd61c905f36214fd43c8e1f3e152de1fb732f"
+    }
+   }
+  },
+  {
+   "pos": "p21",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p21.jpg",
+   "source_sha256": "0199ef3d3336c769d26bb82bd2e801a69f257056c9b785dcb62d854d6487eb08",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 14014,
+     "quality": 60,
+     "sha256": "20f747a6778a28d0190849e4e29cc6857b024745c90eb0e048934d93947b5e91"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 165626,
+     "quality": 80,
+     "sha256": "ef39213a42968ed2c5942da9ad70b19ad4f1fd0493726541d2c1ad4f86a555d7"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 466014,
+     "quality": 80,
+     "sha256": "568d600e9563cf04ddd644a5798321bb0bde6f93137a39646191bf8be615d26c"
+    }
+   }
+  },
+  {
+   "pos": "p23",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p23.jpg",
+   "source_sha256": "a20045e46a2a23055c4e1e9a473761c011dd641bc25f705942aac683ba71cb4a",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9200,
+     "quality": 60,
+     "sha256": "0721c92cf1e4fe0b540b54dd9cf5643694ee9747310905f0d33d8e97d6255d4b"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 126314,
+     "quality": 80,
+     "sha256": "82ac6d039e97ae1974b0f08eab0a47ad9af04bc7944db98c82e7a03a43fd3ca6"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 374864,
+     "quality": 80,
+     "sha256": "8ea699d59774a55205c188c0316e1c8148a7f24de6b8e3bcf2531cae531e75c3"
+    }
+   }
+  },
+  {
+   "pos": "p25",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p25.jpg",
+   "source_sha256": "81be047f47a1c2348354e72662fb2cfd657b7427f419961f052f64fc59f72ae3",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10404,
+     "quality": 60,
+     "sha256": "9615a8f8195b5818b207c32c510acdc05ba666a824c2efd74461918f32a0ca3c"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 142234,
+     "quality": 80,
+     "sha256": "5d37bc2865f48fe703d8120816b03d5bf1613d5887025170b6e9a8a05ed872d9"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 388456,
+     "quality": 80,
+     "sha256": "12b1c7c3f5e78a373985690a1345551dab5a06f9101d1e46db38401a34117bd6"
+    }
+   }
+  },
+  {
+   "pos": "p26",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p26.jpg",
+   "source_sha256": "3b2dc200f4eed25b29a433f369e099f473a52a09f70ebfc44eeee5cca214918c",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11612,
+     "quality": 60,
+     "sha256": "8d89c521a573eb262223972c2508808c6ffec9321af7f23648e113a460521061"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 158150,
+     "quality": 80,
+     "sha256": "a1b319ada7587d42b69ce5400dc80a89f9e33d84624ee487c30b79b45105b679"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 451050,
+     "quality": 80,
+     "sha256": "8bccdea31a3b8e1fd1da092a7b02c9e2c9751db875dfa5e32cb5f814fb8aa2a2"
+    }
+   }
+  },
+  {
+   "pos": "p27",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p27.jpg",
+   "source_sha256": "28bad073af1997e66b540b27549f1ff48fb3204a4e6563e49c6b3dd8b12df87d",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9192,
+     "quality": 60,
+     "sha256": "9303ba8b208ac816c7a26241baa05b6ac2f8758bf58f0e05f9e385994e16a0e1"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 110214,
+     "quality": 80,
+     "sha256": "4eded691915971e3d2ead05efa2907de50958cd6e3e9dcb08c6c170a0b4e8305"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 305676,
+     "quality": 80,
+     "sha256": "1b4c2479dfab7e5befba2c3780ee9ad94d0d7456d1c9850aea4d681ca2f2d41b"
+    }
+   }
+  },
+  {
+   "pos": "p28",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p28.jpg",
+   "source_sha256": "c3a8047c2bb93abddd36ae9f187a7cada1dce1f39b581f09e2fb90a3da602986",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10356,
+     "quality": 60,
+     "sha256": "08760743433d55b5cda439eb02ec9a7d6df36583e4710b2f2c32cce50f2e57e4"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 143050,
+     "quality": 80,
+     "sha256": "25af2421300075e28ec2400c7aad3aa96af804a247730d97897abbc90638bd02"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 419216,
+     "quality": 80,
+     "sha256": "78f453b99276775bc083a3d479994fdd0815b9187d1e18a91c4ac9f4f26ee7ee"
+    }
+   }
+  },
+  {
+   "pos": "p29",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p29.jpg",
+   "source_sha256": "77411ad6633e105db5311086012734538a92b3361abbfc5f3b31e5fe50e0b14f",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10012,
+     "quality": 60,
+     "sha256": "fa0d663022a9c0a791159c8758c36449327c0b8a1dca113764b88b0d73c4ddba"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 121924,
+     "quality": 80,
+     "sha256": "f224a2d954ad67b5d498f72dbda8617d6a7e869f773cf03c5609186148c15be9"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 359428,
+     "quality": 80,
+     "sha256": "b2e29e34bb0ad0c22304e89c3b3acdfc9f75e12738bfafa60c3f6351d167b9f4"
+    }
+   }
+  },
+  {
+   "pos": "p30",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p30.jpg",
+   "source_sha256": "86f3d43f44445103e62ffacf11003a2825984055184b1d223cbf8899a49d2b99",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 12282,
+     "quality": 60,
+     "sha256": "174aa1ed46a3287fb002e816f356dc4102f84f0be895146e04368da021fa8360"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 139318,
+     "quality": 80,
+     "sha256": "264083a9da3b46325dbb425147f03ae849138ddbe4304c7850a6908312070487"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 404734,
+     "quality": 80,
+     "sha256": "56880854c2b3530f36f57caff40afcf4173359642d229e30f87f20dfe915dcdb"
+    }
+   }
+  },
+  {
+   "pos": "p31",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p31.jpg",
+   "source_sha256": "b9c39889f2fa14d57aa015899170f3c6a8c1f6da48431207f45c187cc5a38bd8",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 12062,
+     "quality": 60,
+     "sha256": "462383cb8e566b67c057af35612bc4b0dd4c84396e4348802fbcd2b81b559218"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 174874,
+     "quality": 80,
+     "sha256": "fb900882bf4a21f7b99f70f2f340434585a63f26bb43d82766fff19f82780a19"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 491394,
+     "quality": 80,
+     "sha256": "595eae45ffa4218e03d20b2ca80b2a2e03a54c4b5290f55df60be6809837b858"
+    }
+   }
+  },
+  {
+   "pos": "p32",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p32.jpg",
+   "source_sha256": "6ba951c056b066fe6a62b2fa040dd95b1ed34a88a1c743e8fd5d11ca3669574a",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11646,
+     "quality": 60,
+     "sha256": "f5fb33388902fa7b696cb1d201dba3aabb30c3bfd43b7bfacdbc6f508b074929"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 137360,
+     "quality": 80,
+     "sha256": "988a4de7cb77911486bcf9e3065ffcc014c74d13ad4560053870c6e851ddee20"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 385398,
+     "quality": 80,
+     "sha256": "5e711e26c3f18dc6f7486e0339521f247225bec730bbcf323bf4d88e179f3e52"
+    }
+   }
+  },
+  {
+   "pos": "p33",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p33.jpg",
+   "source_sha256": "4a853802e063c93af5f646e8c8f0f382cc414f52b1bfef3e50e38800486e94f7",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11498,
+     "quality": 60,
+     "sha256": "b01f231fd2929971ab32c0907774aed5fae4eed0fdd8e7c35e71d3454b189cbe"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 127138,
+     "quality": 80,
+     "sha256": "b20092a80b40c6b60ce2ff4966dfd38fc04427affc7309bf8d2707bfc87f97de"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 380922,
+     "quality": 80,
+     "sha256": "4825d894123d54874c52ae918d98ad2b32be5306dd6d24a1387c91e62fbc13c3"
+    }
+   }
+  },
+  {
+   "pos": "p34",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p34.jpg",
+   "source_sha256": "ff7e611f6a67177c56e644c0889423c8fa1714653d059f5634971cae316f8ecc",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10372,
+     "quality": 60,
+     "sha256": "ba270bdb2e4e073d0698694812d0945281e6a3c01596ed1e5118738329963a3d"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 124514,
+     "quality": 80,
+     "sha256": "a7083469fed59fd6ecb5e683f2543bcf0272c00cbec887ca05d0e27cc6d99bb2"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 354170,
+     "quality": 80,
+     "sha256": "8e1337d52553d0960a9595d1432858b49ecf7797bfbc34d5dea3dbdf8f904c62"
+    }
+   }
+  },
+  {
+   "pos": "p35",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p35.jpg",
+   "source_sha256": "cfe5b704f768394ac66df79fbaa7351c6d38b316b3ed36ff2086d7e960ae28d6",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11638,
+     "quality": 60,
+     "sha256": "a45d59f36434fb2cb75f8f899f23c246f436d26fb53865cecbe9f844baa8d663"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 134180,
+     "quality": 80,
+     "sha256": "041e7908a809f4fea97963301aeec3a1f13d00c883c921e3ee5d4412a3f9b07d"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 378208,
+     "quality": 80,
+     "sha256": "287329df992bb4855ce5982e96d792db0f01e5f7a2b65823c8709a5b2b696b51"
+    }
+   }
+  },
+  {
+   "pos": "p36",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p36.jpg",
+   "source_sha256": "42a4295a7e60fff12db3a2038d7e0edfab61d2f728ecbb9be2a356cc38035200",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8434,
+     "quality": 60,
+     "sha256": "4c06accd5793fef93dc07e5d42d5f4e76e6aaf9f02efc3d8d0e9b28b990c199e"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 101274,
+     "quality": 80,
+     "sha256": "778565b2f886de5be7ea6a8abfb0065b2c028326c423657522a8ec8363332bf0"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 342858,
+     "quality": 80,
+     "sha256": "c51387da031ca1ba1500fa03f9fa76510f7f2af31571cab0a440f6b9bde2b844"
+    }
+   }
+  },
+  {
+   "pos": "p37",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p37.jpg",
+   "source_sha256": "6b7e634de16ca91e6a82cabe9922611256b2551ee28c2b299ecfc6fb482e39a2",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11818,
+     "quality": 60,
+     "sha256": "6eab3ec16cb60b499e9e142d53c1898b675462fc4045e48e459b66b85892bf0f"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 140416,
+     "quality": 80,
+     "sha256": "f950332cec92549580be0d1fe3a6169fda6f42cbb23c14291e9554d2cffeca2b"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 397842,
+     "quality": 80,
+     "sha256": "7e1030f2c742b415781e2a611aa6ee1ae59f4a2b8819b90b941d3a9e5455b8f8"
+    }
+   }
+  },
+  {
+   "pos": "p70",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p70.jpg",
+   "source_sha256": "e40bae8bba97d2cb69605afe365c21cb6a53798f673e34b069de80dd18183a7b",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 14352,
+     "quality": 60,
+     "sha256": "33698b388ade3fce794370e40fdb3fb043a36d9d0a5bf948701fbf5ed875b1e5"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 223586,
+     "quality": 80,
+     "sha256": "b0562750c3f3c67b0c346244098c646c2e3bbfa68d3a15ec03d07613439de9ce"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 660448,
+     "quality": 80,
+     "sha256": "48c5d1b736c75a330cb2f7b1fd0876f8b24a86e3a9e9f599c9855280c5d7eb8f"
+    }
+   }
+  },
+  {
+   "pos": "p66",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p66.jpg",
+   "source_sha256": "2f379b7ae7ed1d32b7a0aa2a73011bd2d349a8828ca97f6aceb0409738cc3296",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 12482,
+     "quality": 60,
+     "sha256": "2e1ed622f24159eea9702f6bfdbab3827f52f9d21cc5e2cf32c005561d8a68c4"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 150442,
+     "quality": 80,
+     "sha256": "5bd382f0bba24c337bf657884d09e20d28dadf034095eaf86a65f1d7c9e61cff"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 424746,
+     "quality": 80,
+     "sha256": "4aee7d97ef1b39635c5f33386c178b9eba40246d174e058c4125aacc04bb8966"
+    }
+   }
+  },
+  {
+   "pos": "p65",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p65.jpg",
+   "source_sha256": "45fa4cefbf1f94e886dd8d974176ae0810b57fbb8dbe3a8f23008f1e32dc3c68",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 12068,
+     "quality": 60,
+     "sha256": "046a6e648dfee93dedc04dcb6766bbd3f9370c3853d9519493aef2fc278579a5"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 159926,
+     "quality": 80,
+     "sha256": "5076c0272a38700445bed59b5c400f87970bd98b0f26ed16fdfc8742ef8731e8"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 471090,
+     "quality": 80,
+     "sha256": "ebd7d6896f6dcc595d1434cfce61c10e3328c3d2eb3af8882b193c7fe33abe3a"
+    }
+   }
+  },
+  {
+   "pos": "p64",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p64.jpg",
+   "source_sha256": "3f209eb289d81df1404cf64a4fc6e5a9c3c459b82cb2d30134143d3b0d21fe8c",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 12556,
+     "quality": 60,
+     "sha256": "fe793bcfcd9f1812ce363ef6e38eb241148aa47167ddcbbc6fc07a2ec86259da"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 159074,
+     "quality": 80,
+     "sha256": "cca896cf05c2ec75054509c321939065b3fd2082dd1df84f1782ce85c0c73c18"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 489212,
+     "quality": 80,
+     "sha256": "ad810921e0cf39beed985fbb457428c980140f6aa8f12d6c0f3d9cc8e8766b37"
+    }
+   }
+  },
+  {
+   "pos": "p63",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p63.jpg",
+   "source_sha256": "222ae8c4a34427c7777c225f3ad84474bdeb05b066c22446575cc20a5c12fa3f",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 13208,
+     "quality": 60,
+     "sha256": "9d6f678b04380ea04153667d937b8fa7bd0a9bfa2675e9def6d0a602b9a358c7"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 159202,
+     "quality": 80,
+     "sha256": "1c0f4172ce588944659ae2c6dba6c5c9648cdcaa24fc5bde04f5957a485fbd71"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 444122,
+     "quality": 80,
+     "sha256": "7727f8cf2d5152187e1d4b472677afa7efd8074904780311319525b7ec289cdb"
+    }
+   }
+  },
+  {
+   "pos": "p52",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p52.jpg",
+   "source_sha256": "81c3ca2c867c822cdd9d4a80ee21a8d8c219dbeba5642b98db6367477a92a7a4",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 6882,
+     "quality": 60,
+     "sha256": "9121ae22143ddddd8ec9f44a7a0baf08373ef04cc2d4c065f1cccd464b5c5718"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 115312,
+     "quality": 80,
+     "sha256": "d89acaa44ac318df13146397d7845293544be696b2337fb604459e41c6a76e15"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 371240,
+     "quality": 80,
+     "sha256": "57b70320e1778a8a7a6f6cf10af1e695e669ac98c1c1087c4aa3b9aeb027fe23"
+    }
+   }
+  },
+  {
+   "pos": "p51",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p51.jpg",
+   "source_sha256": "ee81f9cf78dae7557f6ff78028c8eead703ffbead3ca41b017ea9ca7c433dcdd",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 7158,
+     "quality": 60,
+     "sha256": "19e63a6cc0c71d4991558fdeab25a9ef876ad61da0d1e5ea1a66b4c92793e84e"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 90878,
+     "quality": 80,
+     "sha256": "e7462521d7169d1bc1001a26cbdf34c54fa2700f4c5aa4a1d65900d19595251c"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 297454,
+     "quality": 80,
+     "sha256": "e6b5eb0590dc57a7e9c438aa4669a61f5735a695ba91a08f03f9924d50022569"
+    }
+   }
+  },
+  {
+   "pos": "p50",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p50.jpg",
+   "source_sha256": "458cbf30a2f5b5ad34071a960c0337aa570eb98b1eae9477f935addf3c6549a5",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 5932,
+     "quality": 60,
+     "sha256": "b7f0d7a35020017b3d0f334ede58e9ff17d2f9bb1ca9e991f26a0feb99b908be"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 59654,
+     "quality": 80,
+     "sha256": "ca448d3a2f79c359a3767cb562ba2eb18613df10a3538a71c4f8687cccf8878f"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 193214,
+     "quality": 80,
+     "sha256": "f568858a9e6cb1edb171006b5adab3662a6302e92a8682270f16ac9d48cb6e3f"
+    }
+   }
+  },
+  {
+   "pos": "p49",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p49.jpg",
+   "source_sha256": "da9e10b3995b66af1887734b9a0d280b989a3174d24e44edae3e5e0503b7f8b7",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 4030,
+     "quality": 60,
+     "sha256": "564216767a109fea40c07215afc331c0804fcbcb7829702d34c015342279fe1f"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 57394,
+     "quality": 80,
+     "sha256": "113bc4eba13d1ae6ca9457a812f3517ef9b53798693155930e2a919adc8ddd49"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 189326,
+     "quality": 80,
+     "sha256": "ea4715bf7a199e5de0c3f175d091819acf3d3247aa533a8202b775d7135b3455"
+    }
+   }
+  },
+  {
+   "pos": "g03",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g03.jpg",
+   "source_sha256": "399c9ae5a0f5cd6a430270b1645d9a83969ad46376fe0569ff8b5c6f39a53d43",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9536,
+     "quality": 60,
+     "sha256": "e1925ce70272b3537da1d89cd0514b29995c7c01943b22f43bae7d0aeb06ec0b"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 120386,
+     "quality": 80,
+     "sha256": "d5932a67be74942f8fbb9d57e477864cf255508e332f1442befd8205b58ebeec"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 388182,
+     "quality": 80,
+     "sha256": "54c6c354f9ec6cc57bc4aa7e26a93bb96ff4a5cec9ec7114c3d03ddcdee4eba2"
+    }
+   }
+  },
+  {
+   "pos": "p48",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p48.jpg",
+   "source_sha256": "0c9c77dcf7e5ef074ae18cc8d457740ed1eb02a7b3603a6fceb1bd66cce9762b",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11022,
+     "quality": 60,
+     "sha256": "12e41e9fe385181cc824dee3aab23225f302897b24a0bf8c848541193fd9ddff"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 121740,
+     "quality": 80,
+     "sha256": "b2cbd95148e19b145e4158414a351d4b73e1a15b3b550a77fcbefb7e3d17b6c8"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 352762,
+     "quality": 80,
+     "sha256": "5fb14149b9a2c64e1a3c6cbbeef35cf56edec7eaf14d4f0465c66f0495150cfd"
+    }
+   }
+  },
+  {
+   "pos": "p39",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p39.jpg",
+   "source_sha256": "6944816762cbbc0de4669cff8555c15dd0d2c10197cd2849677f8bd186ed2a72",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 7894,
+     "quality": 60,
+     "sha256": "d59dc4f307bbe41931977c8806802d888887ebc17c0161edc032b6ec191d524f"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 110756,
+     "quality": 80,
+     "sha256": "7686008dc966701ca4a9c40aea319086e8875c134f89206cb0000adc376ad02d"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 332596,
+     "quality": 80,
+     "sha256": "abab3243c79689b0d0128315ca31cdbac3635ac93b2acd6ab65c3c86c4949b9e"
+    }
+   }
+  },
+  {
+   "pos": "p40",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p40.jpg",
+   "source_sha256": "eb3a85ab226e94490fc51007843b1e7aa98d590d537374bc98c7714144816969",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 6952,
+     "quality": 60,
+     "sha256": "72089e513955f3bbc05d199cc6d1c7582e12305044ff0c08f66a30f20c1c7c19"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 96266,
+     "quality": 80,
+     "sha256": "0ac7b858f6e35d7812c29f3add73d26cbe9d9437965294c2af6e80202b269190"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 300774,
+     "quality": 80,
+     "sha256": "8bee9d06b785fa08db9ef5be3ba38327878b9153b3bb846e12bd0d1a199d3388"
+    }
+   }
+  },
+  {
+   "pos": "p41",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p41.jpg",
+   "source_sha256": "fe41f63651a144ce50271d49c3ec6b499d047d62cfb55fd8b7cb7d3575d96679",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8252,
+     "quality": 60,
+     "sha256": "d53d6e5b8680487a1be05bdef2a93e687839c40640e8e79a0c7702c16405ec4a"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 132852,
+     "quality": 80,
+     "sha256": "853450823bab285d270994b964525dd1cbfffe8afde266cfab7ac4e69773e614"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 389458,
+     "quality": 80,
+     "sha256": "3dd6f487d941e215e82c0c5fa573605ff05f826ef6dce9b34a3a91ab77156edb"
+    }
+   }
+  },
+  {
+   "pos": "p42",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p42.jpg",
+   "source_sha256": "1ad457d062efaadf14949704bfd5e750a9c24b5c54d6ce1d46d2d390db6a39d7",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 13622,
+     "quality": 60,
+     "sha256": "2004efb5981e230310e74b6d43cc60faa47f510ea28dec0508fc9d98bef2ca92"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 212876,
+     "quality": 80,
+     "sha256": "dea66a760d0c734531a5811ee50f61fb15a4299ca7ede9c4e269d8f7ada80242"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 588712,
+     "quality": 80,
+     "sha256": "9acb73b17632f59638350720f19641f4410f0d606778ff9cb1fed55ef8df07f9"
+    }
+   }
+  },
+  {
+   "pos": "p43",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p43.jpg",
+   "source_sha256": "0f7a1150c578a031a5c8214dea4a97f5e609efd2f38b929398d8d34fe4795a5a",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8468,
+     "quality": 60,
+     "sha256": "593d5630d70089c6a4797618d9cca08f90d5ac17ee79b198e9c77c1b5aa946a5"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 117710,
+     "quality": 80,
+     "sha256": "8713a0da4a89a45a07a447d171c6f635f26786c5e7bb1035081e19d5658df028"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 361872,
+     "quality": 80,
+     "sha256": "a1eaa830c733a82796f2aba71fad3a30dcb8a9d1d74ae114191efb03d1889e81"
+    }
+   }
+  },
+  {
+   "pos": "p44",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p44.jpg",
+   "source_sha256": "80ae647dca7051961072dbb3a7bfb1ce1c161ece6a62f05d6a4a9d0fb0a11641",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9310,
+     "quality": 60,
+     "sha256": "ae084f4528c2eb3c635de81325f392ca47f16b9a88d54d16b2375a9bbbc834f9"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 124500,
+     "quality": 80,
+     "sha256": "4f3bd198cd0c0e6e40d8b846f637a12fadec248615049a9eca7ed19f8a1cd757"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 363186,
+     "quality": 80,
+     "sha256": "eb0d06062e5aacbbe1ae13a62b1151ee683b11655f08131c9a888f3298411d51"
+    }
+   }
+  },
+  {
+   "pos": "p45",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p45.jpg",
+   "source_sha256": "203a1af1cef529e38682157642e4ed55d813bee1e57a56418d42892370c3267e",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10240,
+     "quality": 60,
+     "sha256": "1b13e8692ed9ce4f661e353d754c0904e5cef5e6e9ffd63777eb940afb85d565"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 143666,
+     "quality": 80,
+     "sha256": "e13e73c5306d1ff783bea02d390c2872e45a69b3612c2dc0bc6ea9460ecbda3d"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 410258,
+     "quality": 80,
+     "sha256": "1458c438984e43b0b1aa986557789879d1005592bb2f76b5d8c6bde7c9a67e12"
+    }
+   }
+  },
+  {
+   "pos": "p46",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p46.jpg",
+   "source_sha256": "f0f509e63c770f6b18380cc9a872c1f0ebc3bbc3c311f8a487667e06c6fbcb91",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 12532,
+     "quality": 60,
+     "sha256": "3dc786e0e5070f8e62f114661e0bf5a0ca2f2e422ec8716114d82e89d35699a4"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 152886,
+     "quality": 80,
+     "sha256": "48676b9c53674bfde2eff013c398a2265b5703dbdd047976757745ef5a5c8a6b"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 437328,
+     "quality": 80,
+     "sha256": "2be55b5d319ec380be9c69e9cc5bdc80faa9bc4df417fd522e82103f4f278d9d"
+    }
+   }
+  },
+  {
+   "pos": "p47",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p47.jpg",
+   "source_sha256": "eb309dcc9995c387b2a1ea2ce7bc11a5bf1b32c9c5747d6a22f762f34057b298",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 11574,
+     "quality": 60,
+     "sha256": "5a9c1dec47b17021ac57065f30960bc4970459bfb4e4d67c992cdd23958b781d"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 149718,
+     "quality": 80,
+     "sha256": "bcb4078b83496c2edab5ba1bdfd5921e6e01d32f52666669f48906b15d63ce45"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 440508,
+     "quality": 80,
+     "sha256": "5a0a75c2efa304719b9eb8f24af1dc1b75fbf75cdd3d7b4228538bcc97c1a87c"
+    }
+   }
+  },
+  {
+   "pos": "p61",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p61.jpg",
+   "source_sha256": "224872f5573505942c7a10bfca4ea2caae3a04518a5e55a402ad3bd752e96a13",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8042,
+     "quality": 60,
+     "sha256": "6212345978255fdb1dc84559df493d9fe55cd4c417ed80d8d6a8ddc41d39cd31"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 119880,
+     "quality": 80,
+     "sha256": "9f8a186f4d4ff70685e35a0e4b7f3779024bb6e972be145284be39d1675f6a89"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 395620,
+     "quality": 80,
+     "sha256": "5b3e123add3197cc01cbb2dde1112454917d72cb952526582702524428c36973"
+    }
+   }
+  },
+  {
+   "pos": "p62",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p62.jpg",
+   "source_sha256": "bab54c407a89c9675baa935917213b23ced434f822f0f30a808881a08e245625",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9312,
+     "quality": 60,
+     "sha256": "71d9134b6c22bc5f486fb41190432aeb4861bc380a4dae35e3f1dd9e6bcd13b1"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 150162,
+     "quality": 80,
+     "sha256": "5967a314a5cbea82df133ea90dd9c3b4d696f69513bf486217f96dce95f59de4"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 475364,
+     "quality": 80,
+     "sha256": "f9585cb10f89c561d122a5d5ffefba5c077b325efdf048b299231afcd0b96ea7"
+    }
+   }
+  },
+  {
+   "pos": "m02",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m02.jpg",
+   "source_sha256": "d802c44a6736e7ec0a4c6ae448381365d67ce2f2cd3fddd286931b4203e3fe67",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 6248,
+     "quality": 60,
+     "sha256": "545c58fdda689f0695e97e06b09ae8f694a8bad5c7e4bacef3afb2324a20a8a1"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 81304,
+     "quality": 80,
+     "sha256": "defbd9c2221a2b23eefe78a1e8588ddcc5aa2a3771146cb9fd6ae791a81f0990"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 257318,
+     "quality": 80,
+     "sha256": "b2c7f45176ba13688df3919a24131c5437b15b00b74227957d9fc8dfb156d229"
+    }
+   }
+  },
+  {
+   "pos": "m26",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m26.jpg",
+   "source_sha256": "86033b3c398c2e5b669442714d58291845cf4c4f09cd16a6727f50224fb4cf0a",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 7206,
+     "quality": 60,
+     "sha256": "cd3e13b5dbe83e5ad31cae158629bde6fabe709f31d7956750c2714c2e470b3b"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 134680,
+     "quality": 80,
+     "sha256": "3c18eb8930edab9ed54b6bfc9990e4bb7fabf8041f145764b9bc4d59853cafa7"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 413632,
+     "quality": 80,
+     "sha256": "38171ea6936bb7171416474caca16268b4e2f40dee06d9c4b24a394aac63e404"
+    }
+   }
+  },
+  {
+   "pos": "m09",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m09.jpg",
+   "source_sha256": "5b985667acd5c3c8b6ae5a118885ebf794ebd49e29167a6cd78880f7eba4d1d0",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10222,
+     "quality": 60,
+     "sha256": "16d326f8e4ac119126c2f40e950e7f47752d55443941c7a735284e58857bc6d1"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 132208,
+     "quality": 80,
+     "sha256": "9838de97f584f7afbbafa93367f586a7e84b47a2e48ea36089025434a5ef1e16"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 383256,
+     "quality": 80,
+     "sha256": "f1c1e8b9cd3d67a57a06b4a95484c550c2a27b726b0a3e819c72139d416fd276"
+    }
+   }
+  },
+  {
+   "pos": "m10",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m10.jpg",
+   "source_sha256": "e3bbf296e510fac675b969e7ce3bf7fda479d80618fe6ee704ca95ad12b16f84",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10922,
+     "quality": 60,
+     "sha256": "1d35b8309cf97e2d70f8ea2e4aa0dea3da7b6127f5ba145c454f431bda7eacaf"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 136656,
+     "quality": 80,
+     "sha256": "e2b431a411820ea8eaca89e238fc09a74045034fb7ab7665edc79c2000cf587b"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 394738,
+     "quality": 80,
+     "sha256": "c6b6a2170ac0fffce2e73820f50f4e58051e98a92799f8ac35b2ecf0bf369f56"
+    }
+   }
+  },
+  {
+   "pos": "m13",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m13.jpg",
+   "source_sha256": "befe90323425acb580d87778119ad9144e09e2eef1951b67019bdd8fb792bbf4",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 8618,
+     "quality": 60,
+     "sha256": "90cece3af1d31190212153fe72c84932960d6535a1e223fa9f10d2333027b082"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 106942,
+     "quality": 80,
+     "sha256": "2517a96859578f88d3ff81a7559fc7b4bd902666d5fa65d2936a1f62e6733453"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 317484,
+     "quality": 80,
+     "sha256": "30b500c96b5c1025bb1350e263f46636243e10786d94a959bfd1e1293bda5119"
+    }
+   }
+  },
+  {
+   "pos": "m14",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m14.jpg",
+   "source_sha256": "e5c477feb622fa2012c5908f34036501b69bf0e0f26a6d4d9f55f06b568d14c7",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9370,
+     "quality": 60,
+     "sha256": "8012d564bfbcde5d446de6aa87be53dc8be76f42a5b6e3353261ba41fbbef6a8"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 110248,
+     "quality": 80,
+     "sha256": "d5566083ce7e2db0f5bd287973e499f3186c8e4e10ede9adf0880061cc6a5e95"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 344320,
+     "quality": 80,
+     "sha256": "8f067c7585a4bfb3366f5b1dc13c22aa3a45f1a958aac3119d4e41d76acbed4e"
+    }
+   }
+  },
+  {
+   "pos": "m03",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m03.jpg",
+   "source_sha256": "e60290c7effbbcf998a133ec127966e9140558057685322690daf11763c0bf29",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 10698,
+     "quality": 60,
+     "sha256": "0548c116497646309a4789b3715f8bba8fad75142b66254d258bf89709f4511b"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 120186,
+     "quality": 80,
+     "sha256": "84aad2bc0409107de8362c272d3f1d6c516790d935124df0204d3f23ba89be30"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 341910,
+     "quality": 80,
+     "sha256": "9d7248954e61a7d6680f8c81880db0192e9744bc80e82f05358ba0bbe102f798"
+    }
+   }
+  },
+  {
+   "pos": "m08",
+   "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m08.jpg",
+   "source_sha256": "777f5d06bade5fd5139e9b30f326ab501573f4baeb6a99260ed07d9d30e51e66",
+   "source_width": 6912,
+   "source_height": 3456,
+   "year": 2019,
+   "device": "Insta360 ONE",
+   "rights_holder": null,
+   "license_scope": null,
+   "masking_status": "pending",
+   "derivatives": {
+    "thumb": {
+     "width": 512,
+     "height": 256,
+     "bytes": 9490,
+     "quality": 60,
+     "sha256": "88048814aaa4105ab8cc9a8c7ddd5268dc28fd075e869ed08b35c2bab444d774"
+    },
+    "2k": {
+     "width": 2048,
+     "height": 1024,
+     "bytes": 125164,
+     "quality": 80,
+     "sha256": "0f53b3aa6dc6cacbadda40a9e27b81cbef27205f96d6e0469bc26517655a2b87"
+    },
+    "4k": {
+     "width": 4096,
+     "height": 2048,
+     "bytes": 381164,
+     "quality": 80,
+     "sha256": "d4e9c7210f0252bd79176fea423943c6e2b13f334a11f261d742a8369425eb48"
+    }
+   }
+  }
+ ]
+}

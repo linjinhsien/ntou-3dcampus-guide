@@ -7,3 +7,5 @@ web/public/data/
 test-results/
 playwright-report/
 .lighthouseci/
+pano/
+web/public/pano/

@@ -58,6 +58,12 @@
 
 建置讀取 `gate0.json`（記錄 G0-1~G0-8 狀態）。公開建置若 G0-1 或 G0-2 非 `passed`，不複製 `public/pano/` 到產出，前端讀到旗標後顯示「全景整理中」。
 
+### D6：實作調整（2026-12-30）
+
+- 熱點以 MarkersPlugin 放置，yaw 由 `web/src/bearing.js` 計算，不使用 VirtualTourPlugin（取代 D1、D2 中對它的描述）。原因：yaw 需扣除 northOffset，並支援 `yawOverride`；取得 F-05 結論後不需設定任何 PSV 朝向參數。
+- 素材驗證在 draft 模式不要求著作權人、授權範圍與遮蔽狀態；release 模式要求。
+- 衍生圖在 G0 通過前只存在本機 `pano/`（不進 Git，repo 為公開），因此 D4 的「衍生圖放在 repo」延後。本機預覽用 `PANO_PREVIEW=1 npm run build`。
+
 ## Risks / Trade-offs
 
 - [G0-1 授權不通過] → 地圖與資料（W1-W2）仍可上線；全景延後或改用重新拍攝（另提案）。

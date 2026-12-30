@@ -12,7 +12,7 @@ test('地圖載入、署名可見、首屏不請求全景', async ({ page }) => 
   await mapReady(page);
   await expect(page.locator('footer #credit')).toBeVisible();
   await page.waitForLoadState('networkidle');
-  expect(requests.filter((u) => /panorama|web720|\/pano\//i.test(u))).toEqual([]);
+  expect(requests.filter((u) => /panorama|web720|\/pano\/.*\.webp/i.test(u))).toEqual([]);
   expect(requests.filter((u) => u.startsWith('http://') && !u.startsWith('http://localhost'))).toEqual([]);
   mkdirSync('docs/screenshots', { recursive: true });
   await page.screenshot({ path: 'docs/screenshots/w2-desktop.png' });
@@ -54,11 +54,13 @@ test('語言切換涵蓋 77 個景點並於再次造訪保留（BUG-1、BUG-3）
   await page.goto('/');
   const names = () => page.locator('#list button').allTextContents();
   const expected = (key) => spots.map((f) => f.properties[key]).sort();
+  await expect(page.locator('#list button')).toHaveCount(spots.length);
   expect((await names()).sort()).toEqual(expected('name_zh'));
   await page.click('#lang');
   expect((await names()).sort()).toEqual(expected('name_en'));
   await page.reload();
   await expect(page.locator('#title')).toHaveText('NTOU Campus Guide');
+  await expect(page.locator('#list button')).toHaveCount(spots.length);
   await page.click('#lang');
   expect((await names()).sort()).toEqual(expected('name_zh'));
 });
