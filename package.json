@@ -24,7 +24,11 @@
     "preview": "vite preview --port 4173 --strictPort",
     "test:e2e": "playwright test",
     "pano:build": "node scripts/build-panoramas.mjs",
-    "validate:panoramas": "node scripts/validate-panoramas.mjs"
+    "validate:panoramas": "node scripts/validate-panoramas.mjs",
+    "deploy:gen": "node scripts/gen-deploy-files.mjs dist",
+    "scan:mixed": "node scripts/scan-mixed-content.mjs dist",
+    "check:gate0": "node scripts/check-gate0.mjs",
+    "test:apache": "bash scripts/test-apache.sh"
   },
   "devDependencies": {
     "@photo-sphere-viewer/core": "^5.15.1",
