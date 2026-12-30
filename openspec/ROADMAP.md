@@ -145,7 +145,7 @@ spec、design、文案與資料中所有來自外部的事實（校區建築樓�
 | F-16 | Pages 會把 `/x.html` 轉到 `/x`；找不到檔案且無根目錄 `404.html` 時退回根 `index.html`（SPA fallback） | change 5 | 已查證（2026-12-30，高） | https://developers.cloudflare.com/pages/configuration/serving-pages/ |
 | F-17 | 子網域（ntou.edu.tw 的 DNS 不在 Cloudflare）以 CNAME 綁定 Pages 自訂網域的步驟與驗證方式 | change 5 | 已查證，先於 Pages 登錄再設定 CNAME（2026-12-30） | [查核紀錄](../docs/fact-check/add-deploy-and-legacy-redirect.md) |
 | F-18 | 舊站約 30 個系所 `http://` 外連目前是否支援 https | change 5 | 已檢查 33 個入口，29 個可用，4 個待確認（2026-12-30） | [查核紀錄](../docs/fact-check/add-deploy-and-legacy-redirect.md) |
-| F-19 | 舊站地圖圖片 `www.oga.ntou.edu.tw/.../新地圖-2.jpg`、`map_layout_20190730_EG.jpg` 的 https 版本是否可用與授權 | change 5 | 兩圖皆回 200，授權待 G0-3（2026-12-30） | [查核紀錄](../docs/fact-check/add-deploy-and-legacy-redirect.md) |
+| F-19 | 舊站地圖圖片 `www.oga.ntou.edu.tw/.../新地圖-2.jpg`、`map_layout_20190730_EG.jpg` 的 https 版本是否可用與授權 | change 5 | 兩圖本機 200，GitHub 憑證驗證失敗，授權待 G0-3（2026-12-30） | [查核紀錄](../docs/fact-check/add-deploy-and-legacy-redirect.md) |
 
 ## 6. 不在範圍內（整個專案）
 

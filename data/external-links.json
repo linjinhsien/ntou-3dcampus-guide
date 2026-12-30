@@ -10,11 +10,12 @@
         "index2.html:617"
       ],
       "legacy_https_status": 200,
-      "note": "舊圖僅供查核，未取得授權，不納入網站",
+      "note": "本機 200，GitHub Actions 憑證驗證失敗。僅供查核，未取得授權，不納入網站",
       "name": "舊站中文地圖",
       "checked_on": "2026-12-30",
       "status": 200,
-      "https_available": true
+      "https_available": null,
+      "github_curl_exit": 60
     },
     {
       "kind": "map",
@@ -24,11 +25,12 @@
         "index.html:45"
       ],
       "legacy_https_status": 200,
-      "note": "舊圖僅供查核，未取得授權，不納入網站",
+      "note": "本機 200，GitHub Actions 憑證驗證失敗。僅供查核，未取得授權，不納入網站",
       "name": "舊站英文地圖",
       "checked_on": "2026-12-30",
       "status": 200,
-      "https_available": true
+      "https_available": null,
+      "github_curl_exit": 60
     },
     {
       "kind": "site",
@@ -57,7 +59,8 @@
       "name": null,
       "checked_on": "2026-12-30",
       "status": 503,
-      "https_available": null
+      "https_available": null,
+      "github_curl_exit": 28
     },
     {
       "kind": "site",
@@ -339,7 +342,8 @@
       "name": null,
       "checked_on": "2026-12-30",
       "status": 503,
-      "https_available": null
+      "https_available": null,
+      "github_curl_exit": 60
     },
     {
       "kind": "site",
@@ -496,5 +500,6 @@
       "status": 200,
       "https_available": true
     }
-  ]
+  ],
+  "verification_run": "https://github.com/linjinhsien/ntou-3dcampus-guide/actions/runs/52835868917"
 }

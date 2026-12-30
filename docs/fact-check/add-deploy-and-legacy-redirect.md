@@ -33,8 +33,10 @@
 | www.ntou.edu.tw/files/11-1000-996.php?Lang=zh-tw | 404 |
 | www.ntou.edu.tw/files/11-1000-97.php?Lang=zh-tw | 404 |
 
+[GitHub Actions 交叉檢查](https://github.com/linjinhsien/ntou-3dcampus-guide/actions/runs/52835868917)亦確認 29 個單位入口通過、兩個舊頁 404。www.ios 連線逾時（curl 28），www.iag 憑證驗證失敗（curl 60）。清單的 status 是本機結果，github_curl_exit 保留第二次檢測的連線錯誤。
+
 以上四筆的替代網址信心低，需校方確認。503 可能與測試網路有關。沒有足夠證據將任何一筆列為只支援 HTTP。清單僅供稽核，不會將舊網址打包至網站。
 
 ## F-19 地圖圖片
 
-[中文圖](https://www.oga.ntou.edu.tw/wp-content/uploads/2019/08/%E6%96%B0%E5%9C%B0%E5%9C%96-2.jpg)及[英文圖](https://www.oga.ntou.edu.tw/wp-content/uploads/2019/08/map_layout_20190730_EG.jpg)均回傳 HTTPS 200、image/jpeg，可達性信心高。授權仍待 G0-3 確認，兩張圖均未納入建置。
+[中文圖](https://www.oga.ntou.edu.tw/wp-content/uploads/2019/08/%E6%96%B0%E5%9C%B0%E5%9C%96-2.jpg)及[英文圖](https://www.oga.ntou.edu.tw/wp-content/uploads/2019/08/map_layout_20190730_EG.jpg)在本機均回傳 HTTPS 200、image/jpeg，但 GitHub Actions 兩筆皆因 TLS 憑證驗證失敗（curl 60）而無法載入。跨環境可用性信心低，清單保留待確認。授權仍待 G0-3 確認，兩張圖均未納入建置。
