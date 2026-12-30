@@ -3,8 +3,8 @@
 ## 1. Gate 0 前置確認與事實查證
 
 - [ ] 1.1 取得 G0-4（託管合規）、G0-5（網域與 DNS）、G0-6（舊站轉址權限）結論，並據此選定 design D1 的選項 A/B/C，驗證：ROADMAP.md §3 與 `gate0.json` 記錄結論與證據，`docs/deploy.md` 寫明選定選項
-- [ ] 1.2 讀 Cloudflare 官方文件查證 F-14（preview 存取控制）與 F-17（外部 DNS 子網域綁定），記錄於 `docs/fact-check/add-deploy-and-legacy-redirect.md`，驗證：紀錄含官方 URL、查核日期、信心等級
-- [ ] 1.3 逐一以 https 測試約 30 個系所外連與兩張舊地圖圖片（F-18、F-19），必要時以 Felo search / web search 找系所新網址，驗證：`data/external-links.json` 100% 有結果與檢查日期
+- [x] 1.2 讀 Cloudflare 官方文件查證 F-14（preview 存取控制）與 F-17（外部 DNS 子網域綁定），記錄於 `docs/fact-check/add-deploy-and-legacy-redirect.md`，驗證：紀錄含官方 URL、查核日期、信心等級
+- [x] 1.3 逐一以 https 測試約 30 個系所外連與兩張舊地圖圖片（F-18、F-19），必要時以 Felo search / web search 找系所新網址，驗證：`data/external-links.json` 100% 有結果與檢查日期
 
 ## 2. 建置與部署閘門
 
@@ -23,7 +23,7 @@
 - [ ] 4.1 實作建置產出 `http://` 靜態掃描（排除已登錄的外連），驗證：加入一張 http 圖片的測試分支讓 CI 失敗（`scripts/scan-mixed-content.mjs`、單元測試與 CI 步驟已完成，目前 dist 0 個；待失敗測試 PR）
 - [ ] 4.2 E2E 收集主控台混合內容警告（首頁、2 校區、77 景點、全景），驗證：警告數 0
 - [ ] 4.3 由 `deploy/headers.json` 產生 `_headers` 與 Apache `Header set`（CSP、HSTS），驗證：以 curl 檢查兩種環境的回應標頭相同（產生器、單元測試與 Apache 容器已驗證；待 Cloudflare preview）
-- [ ] 4.4 外連改用 https（可用者），其餘標註，並加每月排程重測，驗證：排程工作執行一次並產出報告
+- [ ] 4.4 外連改用 https（可用者），其餘標註，並加每月排程重測，驗證：排程工作執行一次並產出報告（同一工作已由 PR 試跑並上傳報告，本機 31/35、GitHub 29/35 通過，兩張圖憑證結果不一致。待首次月排程驗收）
 
 ## 5. 部署流程、回復與退場
 

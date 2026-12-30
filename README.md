@@ -88,3 +88,9 @@ PANO_PREVIEW=1 npm run build     # 僅限本機預覽；產出含全景，不可
 `npm run build:release` 會忽略 `PANO_PREVIEW=1`，執行 `npm run validate:panoramas -- --release`，並要求 G0-1、G0-2 通過。缺少衍生圖或檔案與 manifest 的 SHA-256 不符時，發布建置失敗。
 
 重新執行 `npm run pano:build` 時，原圖內容改變會清除著作權人與授權範圍，並將遮蔽審核退回 `pending`。若只有衍生圖內容改變，保留原圖授權資料，重新審核遮蔽。校準角度 `northOffset` 須為大於等於 0 且小於 360 的有限數值。
+
+## W5 外連重測
+
+執行 `npm run check:links`（需 curl），以 HTTPS GET 檢查 [35 個目標](data/external-links.json)，輸出 `external-links-report.json`。只跟隨 HTTPS 轉址。網頁須回傳 HTML，兩張舊地圖須回傳 JPEG。清單中的 `https_available: null` 表示尚未確認，禁止據此改回 HTTP。
+
+GitHub Actions 的 **External links** 每月 1 日 01:17 UTC 重測，也可手動執行。變更清單或檢查程式的 PR 會試跑同一工作。報告保留 60 天。個別失敗及清單日期超過 180 天會列入摘要並警告，全部失敗時工作失敗。重測不會覆寫人工查核日期，更新前請核對單位名稱與網址。詳見[查核紀錄](docs/fact-check/add-deploy-and-legacy-redirect.md)。
