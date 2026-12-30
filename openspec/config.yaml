@@ -1,0 +1,32 @@
+schema: spec-driven
+
+context: |
+  Language: zh-TW
+  All artifacts must be written in zh-TW.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  專案：國立臺灣海洋大學 3D 校園導覽重構（取代 2020 年 Unity WebGL 舊站
+  https://3dcampusguide.ntou.edu.tw/index.html 與 index2.html）。
+  完整背景、盤點數據、Gate 0 與 W0-W5 分期見 openspec/ROADMAP.md，所有 change 以其為準。
+
+  硬性約束（所有 artifact 必須遵守）：
+  - 不遷移 Unity 場景：原專案不存在，320MB/390MB data 內的建築模型、NPC 位置、碰撞無法列清單，也不得嘗試反組譯。
+  - Gate 0（授權與託管合規）未通過前，不得公開部署任何含 2019 全景圖的版本（含 preview URL）。
+  - 景點以 spots.json 的 pos 為唯一穩定 ID（77 筆：祥豐 26 / 北寧 31 / 濱海 12 / 馬祖 8）。
+  - 舊站 info_zh/info_en（平均 4.94 字、p37 有錯字）不得作為新站介紹文案，只能作名稱或搜尋別名；介紹文案一律重寫並經審閱。
+  - OSM 建物不可直接拉伸；校內 3D 建物使用獨立的 campus-buildings.geojson（清錯、補樓層），以 ODbL 授權並與校方資料分離。
+  - 馬祖校區位於連江縣北竿鄉坂里村 59 號（約 26.21554, 119.97453），不是南竿；馬祖以同站 2D 底圖 + 8 點全景呈現，廢棄 Build2（390MB）。
+  - 舊站 map.js 格網不可直接轉為全景連結圖（濱海斷 3 孤島、馬祖斷 2 孤島）；改用真實路網 links.json + 每張全景 northOffset 計算 yaw。
+  - 全景原圖 6912x3456 超過部分行動裝置 WebGL 4096 貼圖上限；MVP 不切 tile，輸出 thumb/2k/4k WebP。
+  - 產出必須是純靜態檔案、不依賴特定託管商的專屬執行環境，Cloudflare Pages 不合規時可退回校內靜態主機。
+  - 所有子資源 MUST 使用 https，不得產生混合內容。
+  - 外部事實（樓層、景點介紹、校區資訊、函式庫與託管商行為）不得憑印象寫入；
+    依 ROADMAP.md §5 以 Felo search 優先、其他 web search 備援查證，記錄來源 URL、查核日期、信心等級。
+
+rules:
+  proposal:
+    - 每個 proposal 必須包含對應的 W 分期與量化驗收標準（Acceptance Criteria）
+    - 必須列出 Out of Scope
+  tasks:
+    - 第一組任務必須是該 change 依賴的 Gate 0 前置確認
+    - 每個任務必須寫明驗證方式
