@@ -54,11 +54,13 @@ test('語言切換涵蓋 77 個景點並於再次造訪保留（BUG-1、BUG-3）
   await page.goto('/');
   const names = () => page.locator('#list button').allTextContents();
   const expected = (key) => spots.map((f) => f.properties[key]).sort();
+  await expect(page.locator('#list button')).toHaveCount(spots.length);
   expect((await names()).sort()).toEqual(expected('name_zh'));
   await page.click('#lang');
   expect((await names()).sort()).toEqual(expected('name_en'));
   await page.reload();
   await expect(page.locator('#title')).toHaveText('NTOU Campus Guide');
+  await expect(page.locator('#list button')).toHaveCount(spots.length);
   await page.click('#lang');
   expect((await names()).sort()).toEqual(expected('name_zh'));
 });

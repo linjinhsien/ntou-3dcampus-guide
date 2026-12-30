@@ -176,8 +176,7 @@ async function start() {
   state.spots = (await response.json()).features;
   Object.assign(state, resolveView(params, state.spots));
   const optional = async (path, fallback) => fetch(path).then((r) => (r.ok ? r.json() : fallback)).catch(() => fallback);
-  state.panos = await optional('./pano/index.json', {});
-  state.links = await optional('./data/links.json', state.links);
+  [state.panos, state.links] = await Promise.all([optional('./pano/index.json', {}), optional('./data/links.json', state.links)]);
   const requestedPano = byPos(params.get('pano'));
   if (requestedPano) {
     state.selected = requestedPano.properties.pos;
