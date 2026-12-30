@@ -377,6 +377,20 @@ export function formatProgressTable(summary) {
   return lines.join('\n');
 }
 
+export function validateProjectSpots(spotsGeoJSON, mode = 'draft') {
+  const sourceSpots = JSON.parse(readFileSync(resolve(ROOT, 'data/source/spots.json'), 'utf8'));
+  const campusBoundaries = JSON.parse(readFileSync(resolve(ROOT, 'data/campus-boundaries.geojson'), 'utf8'));
+  const schemaJson = JSON.parse(readFileSync(resolve(ROOT, 'data/schema/spot.schema.json'), 'utf8'));
+
+  return validateSpotDataset({
+    spotsGeoJSON,
+    sourceSpots,
+    campusBoundaries,
+    schemaJson,
+    mode,
+  });
+}
+
 function main() {
   const args = process.argv.slice(2);
   const mode = args.includes('--release') ? 'release' : 'draft';
@@ -384,17 +398,7 @@ function main() {
   const spotsPath = spotsArg ? resolve(process.cwd(), spotsArg.split('=')[1]) : resolve(ROOT, 'data/spots.geojson');
 
   const spotsGeoJSON = JSON.parse(readFileSync(spotsPath, 'utf8'));
-  const sourceSpots = JSON.parse(readFileSync(resolve(ROOT, 'data/source/spots.json'), 'utf8'));
-  const campusBoundaries = JSON.parse(readFileSync(resolve(ROOT, 'data/campus-boundaries.geojson'), 'utf8'));
-  const schemaJson = JSON.parse(readFileSync(resolve(ROOT, 'data/schema/spot.schema.json'), 'utf8'));
-
-  const result = validateSpotDataset({
-    spotsGeoJSON,
-    sourceSpots,
-    campusBoundaries,
-    schemaJson,
-    mode,
-  });
+  const result = validateProjectSpots(spotsGeoJSON, mode);
 
   console.log(`[validate-data] mode=--${mode} file=${spotsPath}`);
   if (result.summary) {

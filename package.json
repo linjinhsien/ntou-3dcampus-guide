@@ -10,6 +10,7 @@
   "scripts": {
     "openspec:validate": "npx @fission-ai/openspec@2.5.0 validate --all --strict",
     "spots:init": "node scripts/convert-spots.mjs",
+    "spots:review": "node scripts/review-spots.mjs",
     "spots:overpass": "node scripts/fetch-overpass-candidates.mjs",
     "spots:export": "node scripts/export-public-spots.mjs",
     "validate:data": "node scripts/validate-data.mjs --draft",
