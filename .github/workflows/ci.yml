@@ -43,8 +43,8 @@ jobs:
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: E2E tests
-        run: npm run test:e2e
+      - name: HTTPS Apache E2E tests
+        run: npm run test:apache
 
       - name: Performance budget (Lighthouse CI)
         run: npm run build && npx -y @lhci/cli@0.15.1 autorun

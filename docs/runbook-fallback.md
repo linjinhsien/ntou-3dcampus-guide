@@ -27,7 +27,7 @@
 - [ ] 回應標頭含 CSP（含 `upgrade-insecure-requests`）與 HSTS
 - [ ] 首頁、兩校區、景點、全景正常，主控台無混合內容警告
 
-可在容器內預演：`./scripts/test-apache.sh`。
+執行 `npm run test:apache` 可在本機 HTTPS 容器預演。詳見 [Apache 驗證](deploy.md#本機-https-apache-驗證)。
 
 ## 回到前一狀態
 

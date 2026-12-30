@@ -9,13 +9,14 @@ import {
 const mapping = JSON.parse(readFileSync('data/legacy-mapping.json', 'utf8'));
 const { headers } = JSON.parse(readFileSync('deploy/headers.json', 'utf8'));
 
-test('_redirects 與 .htaccess 規則數與目標一致，且全為 301', () => {
+test('_redirects 與 .htaccess 已知入口一致，Apache 另有舊路徑備援，且全為 301', () => {
   const cf = toCloudflareRedirects(mapping).split('\n').filter(l => l && !l.startsWith('#'));
   const ap = toHtaccess(mapping, headers).split('\n').filter(l => l.startsWith('RewriteRule '));
   const exact = redirectRules(mapping);
   assert.equal(exact.length, 4);
   assert.equal(cf.length, exact.length + LEGACY_ASSET_DIRS.length * 2);
-  assert.equal(ap.length, exact.length + LEGACY_ASSET_DIRS.length);
+  assert.equal(ap.length, exact.length + LEGACY_ASSET_DIRS.length + 1);
+  assert.match(ap.at(-1), /R=301,L,QSD/);
   assert.ok(cf.every(l => l.endsWith(' 301')));
   assert.ok(ap.every(l => l.includes('R=301')));
   for (const { from, to } of exact) {

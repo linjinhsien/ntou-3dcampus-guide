@@ -36,7 +36,13 @@ export function toHtaccess(mapping, headers) {
   for (const dir of LEGACY_ASSET_DIRS) {
     lines.push(`RewriteRule "^${dir}(/.*)?$" "/" [R=301,L]`);
   }
-  lines.push('ErrorDocument 404 /404.html', '');
+  // 缺少的新站資源保留 404；舊書籤直接轉址，避免先送 404 再由瀏覽器跳轉。
+  lines.push(
+    'RewriteCond %{REQUEST_FILENAME} !-f',
+    'RewriteCond %{REQUEST_FILENAME} !-d',
+    'RewriteRule "^(?!(?:assets|data|pano|\\.well-known)(?:/|$)).+" "/" [R=301,L,QSD]',
+    '',
+  );
   lines.push('<IfModule mod_headers.c>');
   for (const [k, v] of Object.entries(headers)) lines.push(`  Header always set ${k} "${v.replace(/"/g, '\\"')}"`);
   lines.push('</IfModule>');
@@ -49,10 +55,10 @@ export function toCloudflareHeaders(headers) {
   return lines.join('\n') + '\n';
 }
 
-// 未知舊網址：以 404.html 立即導回首頁（Pages 與 Apache 皆適用）。
+// 未知舊網址：以 404.html 立即導回首頁（Pages 備援）。
 export const NOT_FOUND_HTML = `<!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/"><title>海大 3D 校園導覽</title></head>
-<body><p><a href="/">前往海大 3D 校園導覽首頁</a></p><script>location.replace('/');</script></body></html>
+<body><p><a href="/">前往海大 3D 校園導覽首頁</a></p></body></html>
 `;
 
 const ALWAYS = ['G0-1', 'G0-2', 'G0-3', 'G0-5', 'G0-6', 'G0-7', 'G0-8'];

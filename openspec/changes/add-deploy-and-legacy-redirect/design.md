@@ -37,7 +37,7 @@ C 同時是 G0-4 不通過時的退場方案。三個選項的轉址規則都來
 已查證的限制與對策：
 - `_redirects` 不支援依 query 參數比對（F-15），所以 `pos=60` 這類參數修正在前端處理（change 4 的對應表供前端讀取），不寫進 `_redirects`。
 - `_redirects` 不能回 410（F-15），所以 `Build/*`、`Build2/*`、`TemplateData/*` 改為 301 到 `/`。
-- 找不到的路徑會退回根 `index.html`（F-16）。前端收到未知路徑時，以 `history.replaceState` 改回 `/`，達成「未知舊網址導到首頁」；Apache 端用 `ErrorDocument`/`FallbackResource` 做等效行為。
+- Apache 將未知舊路徑以 301 轉回根目錄，避免深層路徑破壞相對資源網址。新站資源目錄保留缺檔 404。Pages 的 `404.html` 目前只提供前端導回首頁的備援，初始狀態碼仍待 preview 驗證。
 - 規則數遠低於 2,000 條上限（F-02）。
 
 ### D3：CSP
