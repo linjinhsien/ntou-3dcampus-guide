@@ -1,4 +1,5 @@
 import './style.css';
+import { campusOf, resolveView } from './campus.js';
 import { UI, pickLang, spotName } from './i18n.js';
 import { searchSpots } from './search.js';
 
@@ -34,6 +35,7 @@ function renderList() {
     heading.textContent = t.campus[campus];
     const ul = document.createElement('ul');
     ul.append(...state.spots.filter((f) => f.properties.campus === campus).map(spotButton));
+    heading.hidden = ul.hidden = campusOf(campus) !== state.campus;
     return [heading, ul];
   }));
 }
@@ -72,6 +74,14 @@ function render() {
   document.documentElement.lang = state.lang === 'en' ? 'en' : 'zh-Hant';
   document.title = t.title;
   $('title').textContent = t.title;
+  $('campuses').setAttribute('aria-label', t.campuses);
+  for (const campus of ['keelung', 'matsu']) {
+    $(campus).textContent = t[campus];
+    $(campus).setAttribute('aria-pressed', String(state.campus === campus));
+  }
+  $('address').hidden = state.campus !== 'matsu';
+  $('address').textContent = t.address;
+  state.map?.setCampus(state.campus);
   $('search').placeholder = t.search;
   $('search').setAttribute('aria-label', t.search);
   $('lang').textContent = t.switchTo;
@@ -89,6 +99,8 @@ function render() {
 
 function updateUrl() {
   const url = new URL(location.href);
+  url.searchParams.delete('pos');
+  url.searchParams.set('campus', state.campus);
   if (state.selected) url.searchParams.set('spot', state.selected);
   else url.searchParams.delete('spot');
   if (url.searchParams.has('lang')) url.searchParams.set('lang', state.lang);
@@ -96,6 +108,7 @@ function updateUrl() {
 }
 
 function select(pos) {
+  state.campus = campusOf(byPos(pos).properties.campus);
   state.selected = pos;
   state.notice = state.notice === 'badSpot' ? null : state.notice;
   $('search').value = '';
@@ -114,10 +127,19 @@ function showList(reason) {
 async function start() {
   const response = await fetch('./data/spots.public.geojson');
   state.spots = (await response.json()).features;
-  const requested = params.get('spot');
-  if (requested) {
-    if (byPos(requested)) state.selected = requested;
-    else state.notice = 'badSpot';
+  Object.assign(state, resolveView(params, state.spots));
+  if (params.has('campus') || params.has('pos') || state.selected) updateUrl();
+  for (const campus of ['keelung', 'matsu']) {
+    $(campus).addEventListener('click', () => {
+      if (state.campus === campus) return;
+      state.campus = campus;
+      state.selected = null;
+      if (state.notice === 'badSpot') state.notice = null;
+      $('search').value = '';
+      $('list').scrollTop = 0;
+      render();
+      updateUrl();
+    });
   }
   $('search').addEventListener('input', renderResults);
   $('close').addEventListener('click', () => { state.selected = null; render(); updateUrl(); });
@@ -132,9 +154,9 @@ async function start() {
   if (!hasWebgl()) return showList('noWebgl');
   try {
     const { createMap } = await import('./map.js');
-    state.map = await createMap({ container: $('map'), spots: state.spots, lang: state.lang, onSelect: select });
+    state.map = await createMap({ container: $('map'), spots: state.spots, campus: state.campus, lang: state.lang, onSelect: select });
     state.map.setLang(state.lang);
-    $('map').dataset.markers = state.map.markerCount;
+    state.map.setCampus(state.campus);
     if (state.selected) state.map.focus(byPos(state.selected));
   } catch (error) {
     console.error(error);

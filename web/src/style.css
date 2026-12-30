@@ -17,3 +17,13 @@ main { position: relative; flex: 1; min-height: 0; }
 #card h2 { margin: 0 32px 4px 0; font-size: 1.1rem; }
 #close { position: absolute; top: 8px; right: 8px; }
 footer { padding: 2px 8px; font-size: 12px; text-align: right; }
+#campuses { display: flex; border: 1px solid #baddee; border-radius: 6px; overflow: hidden; }
+#campuses button { background: transparent; border: 0; color: white; cursor: pointer; }
+#campuses button[aria-pressed="true"] { background: #e0f4ff; color: #053a5f; }
+#campuses button:focus-visible { outline: 2px solid #e8a317; outline-offset: -3px; }
+#address { margin: 0; padding: 4px 8px; color: #053a5f; background: #e0f4ff; font-size: 14px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; }
+  #title { flex: 1; }
+  #search { order: 1; flex-basis: 100%; }
+}

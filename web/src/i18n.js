@@ -2,6 +2,8 @@ export const LANGS = ['zh', 'en'];
 
 export const UI = {
   zh: {
+    campuses: '切換校區', keelung: '基隆', matsu: '馬祖',
+    address: '馬祖校區 · 連江縣北竿鄉坂里村 59 號',
     title: '海大校園導覽', search: '搜尋景點', switchTo: 'English', noResult: '找不到符合的景點',
     badSpot: '找不到該景點', noWebgl: '此瀏覽器無法顯示地圖，改以清單呈現。', mapError: '地圖載入失敗，改以清單呈現。',
     pano: '全景整理中', noCoord: '座標待定位', unverified: '座標尚未複核', close: '關閉',
@@ -9,6 +11,8 @@ export const UI = {
     campus: { xiangfeng: '祥豐校區', beining: '北寧校區', binhai: '濱海校區', matsu: '馬祖校區' },
   },
   en: {
+    campuses: 'Switch campus', keelung: 'Keelung', matsu: 'Matsu',
+    address: 'Matsu Campus · No. 59, Banli Vil., Beigan Township, Lienchiang County',
     title: 'NTOU Campus Guide', search: 'Search places', switchTo: '中文', noResult: 'No matching place',
     badSpot: 'Place not found', noWebgl: 'This browser cannot show the map. Showing a list instead.',
     mapError: 'The map failed to load. Showing a list instead.', pano: 'Panorama in preparation',

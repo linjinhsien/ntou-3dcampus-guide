@@ -10,9 +10,14 @@
 <body>
   <header>
     <h1 id="title">海大校園導覽</h1>
+    <div id="campuses" role="group">
+      <button type="button" id="keelung">基隆</button>
+      <button type="button" id="matsu">馬祖</button>
+    </div>
     <input id="search" type="search" autocomplete="off">
     <button id="lang" type="button">English</button>
   </header>
+  <p id="address" hidden></p>
   <p id="notice" role="status" hidden></p>
   <main>
     <div id="map"></div>

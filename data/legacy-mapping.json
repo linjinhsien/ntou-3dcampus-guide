@@ -1,0 +1,12 @@
+{
+  "paths": {
+    "/": "/",
+    "/index.html": "/?campus=keelung",
+    "/index2.html": "/?campus=matsu",
+    "/index_zh.html": "/?lang=zh",
+    "/index_en.html": "/?lang=en"
+  },
+  "pos": {
+    "60": "p60"
+  }
+}
