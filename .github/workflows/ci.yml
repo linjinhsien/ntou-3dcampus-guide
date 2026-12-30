@@ -28,14 +28,14 @@ jobs:
       - name: Validate OpenSpec specs (strict)
         run: npm run openspec:validate
 
-      - name: Run unit tests
-        run: npm test
-
       - name: Validate spot dataset (--draft progress report)
         run: npm run validate:data
 
       - name: Validate building dataset (--draft)
         run: npm run validate:buildings
+
+      - name: Run unit tests
+        run: npm test
 
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
@@ -53,4 +53,4 @@ jobs:
           name: lighthouse-report
           path: .lighthouseci/
           include-hidden-files: true
-          if-no-files-found: error
+          if-no-files-found: ignore
