@@ -1,0 +1,9 @@
+{
+  "$comment": "安全標頭唯一來源。scripts/gen-deploy-files.mjs 由此產生 Cloudflare _headers 與 Apache .htaccess。底圖來源依 add-map-landing-view（OpenFreeMap）。",
+  "headers": {
+    "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org; font-src 'self' data:; worker-src 'self' blob:; child-src blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests",
+    "Strict-Transport-Security": "max-age=31536000",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  }
+}
