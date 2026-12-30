@@ -39,3 +39,16 @@ npm run spots:export            # 輸出 dist/data/spots.public.geojson（僅含
 - Schema：[`data/schema/spot.schema.json`](data/schema/spot.schema.json)；校區邊界：[`data/campus-boundaries.geojson`](data/campus-boundaries.geojson)
 - 文案規範：[`docs/content-guide.md`](docs/content-guide.md)；事實查證：[`docs/fact-check/`](docs/fact-check/)
 - CI（`.github/workflows/ci.yml`）在 PR 上執行 OpenSpec 驗證、`npm test` 與 `validate:data`（--draft）。
+
+## W2 地圖首屏：本地執行
+
+```bash
+npm ci
+npm run dev                  # 開發伺服器
+npm run build                # 預覽建置 -> dist/（含未複核的 candidate 座標，不可公開部署）
+npm run build:release        # 發布建置：資料與建物需全部查證，否則失敗
+npm run validate:buildings   # campus-buildings.geojson 驗證
+npm run test:e2e             # Playwright（首次需 npx playwright install chromium）
+```
+
+- 效能紀錄：[`docs/performance.md`](docs/performance.md)；查證：[`docs/fact-check/add-map-landing-view.md`](docs/fact-check/add-map-landing-view.md)

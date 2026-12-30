@@ -14,10 +14,20 @@
     "spots:export": "node scripts/export-public-spots.mjs",
     "validate:data": "node scripts/validate-data.mjs --draft",
     "validate:data:release": "node scripts/validate-data.mjs --release",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "buildings:init": "node scripts/init-buildings.mjs",
+    "validate:buildings": "node scripts/validate-buildings.mjs",
+    "dev": "node scripts/prepare-web-data.mjs && vite",
+    "build": "node scripts/prepare-web-data.mjs && vite build",
+    "build:release": "npm run validate:data:release && node scripts/validate-buildings.mjs --release && npm run build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test:e2e": "playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "ajv": "^8.17.1",
-    "ajv-formats": "^3.0.1"
+    "ajv-formats": "^3.0.1",
+    "maplibre-gl": "^5.24.2",
+    "vite": "^8.4.6"
   }
 }

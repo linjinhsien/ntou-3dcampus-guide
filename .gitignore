@@ -3,3 +3,7 @@ dist/
 .cache/
 *.log
 .DS_Store
+web/public/data/
+test-results/
+playwright-report/
+.lighthouseci/

@@ -33,3 +33,15 @@ jobs:
 
       - name: Validate spot dataset (--draft progress report)
         run: npm run validate:data
+
+      - name: Validate building dataset (--draft)
+        run: npm run validate:buildings
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: E2E tests
+        run: npm run test:e2e
+
+      - name: Performance budget (Lighthouse CI)
+        run: npm run build && npx -y @lhci/cli@0.15.1 autorun
