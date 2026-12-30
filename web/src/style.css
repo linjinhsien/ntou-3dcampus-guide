@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; }
+body { display: flex; flex-direction: column; font: 16px/1.5 system-ui, sans-serif; }
+header { display: flex; gap: 8px; align-items: center; padding: 8px; background: #053a5f; color: #fff; }
+h1 { font-size: 1rem; margin: 0; white-space: nowrap; }
+input { flex: 1; min-width: 0; padding: 6px; font: inherit; }
+button { font: inherit; padding: 4px 10px; }
+#notice { margin: 0; padding: 4px 8px; background: #fff3cd; }
+main { position: relative; flex: 1; min-height: 0; }
+#map, #list { position: absolute; inset: 0; }
+#list { overflow: auto; padding: 8px; }
+#results { position: absolute; top: 0; left: 0; right: 0; max-height: 60%; overflow: auto; margin: 0; padding: 0; list-style: none; background: #fff; z-index: 3; }
+#results li, #list li { padding: 6px 8px; }
+#results button, #list button { border: 0; background: none; text-align: left; width: 100%; }
+#card { position: absolute; left: 8px; right: 8px; bottom: 8px; max-width: 360px; padding: 12px; background: #fff; border-radius: 8px; box-shadow: 0 2px 12px #0004; z-index: 2; }
+#card h2 { margin: 0 32px 4px 0; font-size: 1.1rem; }
+#close { position: absolute; top: 8px; right: 8px; }
+footer { padding: 2px 8px; font-size: 12px; text-align: right; }

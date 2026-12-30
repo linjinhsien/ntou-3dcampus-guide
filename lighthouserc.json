@@ -1,0 +1,17 @@
+{
+  "ci": {
+    "collect": {
+      "staticDistDir": "./dist",
+      "numberOfRuns": 3,
+      "settings": { "chromeFlags": "--headless=new --use-gl=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist --no-sandbox", "onlyCategories": ["performance"] }
+    },
+    "assert": {
+      "assertions": {
+        "total-byte-weight": ["error", { "maxNumericValue": 2621440 }],
+        "resource-summary:script:size": ["error", { "maxNumericValue": 358400 }],
+        "largest-contentful-paint": ["error", { "maxNumericValue": 4000 }]
+      }
+    },
+    "upload": { "target": "filesystem", "outputDir": ".lighthouseci/reports" }
+  }
+}

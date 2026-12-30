@@ -1,0 +1,3054 @@
+{
+ "type": "FeatureCollection",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7783139,
+       25.1490136
+      ],
+      [
+       121.7784705,
+       25.1489164
+      ],
+      [
+       121.7783968,
+       25.1488191
+      ],
+      [
+       121.7782402,
+       25.1489164
+      ],
+      [
+       121.7783139,
+       25.1490136
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1002847587",
+    "name_zh": "7-Eleven",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7796563,
+       25.1508913
+      ],
+      [
+       121.7795928,
+       25.1507356
+      ],
+      [
+       121.7797379,
+       25.1506871
+      ],
+      [
+       121.7798771,
+       25.1506405
+      ],
+      [
+       121.7799298,
+       25.1506229
+      ],
+      [
+       121.7801925,
+       25.1505351
+      ],
+      [
+       121.780256,
+       25.1506908
+      ],
+      [
+       121.7796563,
+       25.1508913
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1344684435",
+    "name_zh": "電資暨綜合教學大樓",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7749731,
+       25.1507269
+      ],
+      [
+       121.7751424,
+       25.150632
+      ],
+      [
+       121.7749495,
+       25.1503542
+      ],
+      [
+       121.774777,
+       25.1504547
+      ],
+      [
+       121.7749731,
+       25.1507269
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1484287274",
+    "name_zh": "綜合二館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7751424,
+       25.150632
+      ],
+      [
+       121.7752459,
+       25.1505777
+      ],
+      [
+       121.7750472,
+       25.150299
+      ],
+      [
+       121.7749495,
+       25.1503542
+      ],
+      [
+       121.7751424,
+       25.150632
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1484287823",
+    "name_zh": "五南文化廣場（海洋書坊）",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7768457,
+       25.1500803
+      ],
+      [
+       121.7770144,
+       25.1499768
+      ],
+      [
+       121.7770634,
+       25.1500414
+      ],
+      [
+       121.7772654,
+       25.1499158
+      ],
+      [
+       121.7773479,
+       25.1500246
+      ],
+      [
+       121.7771289,
+       25.1501608
+      ],
+      [
+       121.7770932,
+       25.1501137
+      ],
+      [
+       121.7769369,
+       25.1502098
+      ],
+      [
+       121.7768457,
+       25.1500803
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1488646510",
+    "name_zh": "機械A館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7812318,
+       25.1510607
+      ],
+      [
+       121.7813283,
+       25.1510923
+      ],
+      [
+       121.781339,
+       25.1512016
+      ],
+      [
+       121.7812747,
+       25.1512258
+      ],
+      [
+       121.7812934,
+       25.1513084
+      ],
+      [
+       121.7811593,
+       25.1513472
+      ],
+      [
+       121.7811459,
+       25.151306
+      ],
+      [
+       121.781095,
+       25.1513181
+      ],
+      [
+       121.7810628,
+       25.1512331
+      ],
+      [
+       121.7811808,
+       25.1511894
+      ],
+      [
+       121.7812318,
+       25.1510607
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1488866463",
+    "name_zh": "聲學實驗中心",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7801074,
+       25.1514418
+      ],
+      [
+       121.7805027,
+       25.1513094
+      ],
+      [
+       121.7805644,
+       25.1514603
+      ],
+      [
+       121.7801691,
+       25.1515926
+      ],
+      [
+       121.7801074,
+       25.1514418
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1488866464",
+    "name_zh": "海洋生物培育館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7815564,
+       25.1506762
+      ],
+      [
+       121.7815304,
+       25.1506214
+      ],
+      [
+       121.7819429,
+       25.1504608
+      ],
+      [
+       121.781969,
+       25.1505157
+      ],
+      [
+       121.7815564,
+       25.1506762
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1495010199",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7735027,
+       25.1501542
+      ],
+      [
+       121.7735587,
+       25.1502165
+      ],
+      [
+       121.7736699,
+       25.1501346
+      ],
+      [
+       121.7736139,
+       25.1500723
+      ],
+      [
+       121.7735027,
+       25.1501542
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1495028535",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7736249,
+       25.1498147
+      ],
+      [
+       121.7737616,
+       25.1499534
+      ],
+      [
+       121.7740314,
+       25.1497353
+      ],
+      [
+       121.7738947,
+       25.1495967
+      ],
+      [
+       121.7736249,
+       25.1498147
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1495029475",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7742074,
+       25.1498892
+      ],
+      [
+       121.7741352,
+       25.1497941
+      ],
+      [
+       121.7740803,
+       25.1498283
+      ],
+      [
+       121.7740409,
+       25.1497765
+      ],
+      [
+       121.7741132,
+       25.1497315
+      ],
+      [
+       121.7740661,
+       25.1496695
+      ],
+      [
+       121.7741641,
+       25.1496085
+      ],
+      [
+       121.7743228,
+       25.1498174
+      ],
+      [
+       121.7742074,
+       25.1498892
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1495030738",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7753337,
+       25.1502459
+      ],
+      [
+       121.7754016,
+       25.150198
+      ],
+      [
+       121.7753398,
+       25.1501262
+      ],
+      [
+       121.7752719,
+       25.1501741
+      ],
+      [
+       121.7753337,
+       25.1502459
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1498230143",
+    "name_zh": "7-Eleven",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.779501,
+       25.1500792
+      ],
+      [
+       121.7795126,
+       25.1500771
+      ],
+      [
+       121.7795237,
+       25.1500809
+      ],
+      [
+       121.7795308,
+       25.1500894
+      ],
+      [
+       121.7795319,
+       25.1501
+      ],
+      [
+       121.7795266,
+       25.1501096
+      ],
+      [
+       121.7795165,
+       25.1501151
+      ],
+      [
+       121.7795069,
+       25.1501154
+      ],
+      [
+       121.7794981,
+       25.1501119
+      ],
+      [
+       121.7794919,
+       25.1501053
+      ],
+      [
+       121.7794895,
+       25.1500969
+      ],
+      [
+       121.7794924,
+       25.1500865
+      ],
+      [
+       121.779501,
+       25.1500792
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1519743828",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7744063,
+       25.1491714
+      ],
+      [
+       121.7744007,
+       25.1491809
+      ],
+      [
+       121.7743905,
+       25.1491863
+      ],
+      [
+       121.7743787,
+       25.1491861
+      ],
+      [
+       121.7743694,
+       25.149181
+      ],
+      [
+       121.774364,
+       25.1491725
+      ],
+      [
+       121.7743638,
+       25.1491627
+      ],
+      [
+       121.7743689,
+       25.149154
+      ],
+      [
+       121.774378,
+       25.1491486
+      ],
+      [
+       121.7743888,
+       25.1491479
+      ],
+      [
+       121.7743987,
+       25.149152
+      ],
+      [
+       121.7744055,
+       25.1491608
+      ],
+      [
+       121.7744063,
+       25.1491714
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1519743829",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7752756,
+       25.1489714
+      ],
+      [
+       121.7752884,
+       25.1489694
+      ],
+      [
+       121.7753004,
+       25.1489738
+      ],
+      [
+       121.7753081,
+       25.1489832
+      ],
+      [
+       121.7753092,
+       25.1489949
+      ],
+      [
+       121.7753034,
+       25.1490053
+      ],
+      [
+       121.7752924,
+       25.1490115
+      ],
+      [
+       121.7752814,
+       25.149012
+      ],
+      [
+       121.7752713,
+       25.1490079
+      ],
+      [
+       121.7752644,
+       25.1490001
+      ],
+      [
+       121.7752621,
+       25.1489903
+      ],
+      [
+       121.7752659,
+       25.1489791
+      ],
+      [
+       121.7752756,
+       25.1489714
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1519743830",
+    "name_zh": "男厠",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7801433,
+       25.1499916
+      ],
+      [
+       121.7801563,
+       25.1499922
+      ],
+      [
+       121.7801669,
+       25.1499989
+      ],
+      [
+       121.7801719,
+       25.1500097
+      ],
+      [
+       121.7801698,
+       25.1500213
+      ],
+      [
+       121.7801612,
+       25.15003
+      ],
+      [
+       121.7801487,
+       25.1500333
+      ],
+      [
+       121.7801387,
+       25.1500312
+      ],
+      [
+       121.7801306,
+       25.1500254
+      ],
+      [
+       121.780126,
+       25.150017
+      ],
+      [
+       121.7801259,
+       25.1500077
+      ],
+      [
+       121.7801321,
+       25.1499974
+      ],
+      [
+       121.7801433,
+       25.1499916
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1519743831",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.782209,
+       25.1509736
+      ],
+      [
+       121.7822415,
+       25.1509839
+      ],
+      [
+       121.7822862,
+       25.1509803
+      ],
+      [
+       121.782331,
+       25.150953
+      ],
+      [
+       121.7823375,
+       25.1509302
+      ],
+      [
+       121.7823337,
+       25.1509103
+      ],
+      [
+       121.7823666,
+       25.1509133
+      ],
+      [
+       121.7823763,
+       25.1508957
+      ],
+      [
+       121.7823741,
+       25.1508772
+      ],
+      [
+       121.7823627,
+       25.1508574
+      ],
+      [
+       121.782331,
+       25.1507999
+      ],
+      [
+       121.7822953,
+       25.1508111
+      ],
+      [
+       121.7822794,
+       25.1507672
+      ],
+      [
+       121.7822629,
+       25.1507655
+      ],
+      [
+       121.7822384,
+       25.1507716
+      ],
+      [
+       121.7822244,
+       25.1507838
+      ],
+      [
+       121.7822472,
+       25.1508316
+      ],
+      [
+       121.7822204,
+       25.1508441
+      ],
+      [
+       121.7821794,
+       25.1507963
+      ],
+      [
+       121.7821592,
+       25.1508026
+      ],
+      [
+       121.7821383,
+       25.1508125
+      ],
+      [
+       121.7821285,
+       25.1508242
+      ],
+      [
+       121.7821636,
+       25.1508911
+      ],
+      [
+       121.7821762,
+       25.150915
+      ],
+      [
+       121.7821764,
+       25.150935
+      ],
+      [
+       121.7821784,
+       25.1509555
+      ],
+      [
+       121.7821961,
+       25.1509682
+      ],
+      [
+       121.782209,
+       25.1509736
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1520837769",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7750152,
+       25.1500532
+      ],
+      [
+       121.7747278,
+       25.1497347
+      ],
+      [
+       121.7748706,
+       25.1496395
+      ],
+      [
+       121.7750767,
+       25.1494771
+      ],
+      [
+       121.7753639,
+       25.1497953
+      ],
+      [
+       121.7752071,
+       25.1499113
+      ],
+      [
+       121.7750152,
+       25.1500532
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681559",
+    "name_zh": "人文大樓",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7751522,
+       25.1507024
+      ],
+      [
+       121.7752206,
+       25.1507112
+      ],
+      [
+       121.775289,
+       25.15072
+      ],
+      [
+       121.7754714,
+       25.1506965
+      ],
+      [
+       121.7757156,
+       25.1505933
+      ],
+      [
+       121.7758133,
+       25.1505432
+      ],
+      [
+       121.7756961,
+       25.1504223
+      ],
+      [
+       121.775644,
+       25.1504577
+      ],
+      [
+       121.7755701,
+       25.1503765
+      ],
+      [
+       121.7753815,
+       25.1504917
+      ],
+      [
+       121.7754355,
+       25.1505638
+      ],
+      [
+       121.7753867,
+       25.1506316
+      ],
+      [
+       121.7751645,
+       25.1506282
+      ],
+      [
+       121.7751522,
+       25.1507024
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681561",
+    "name_zh": "綜合研究中心",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7751936,
+       25.1492547
+      ],
+      [
+       121.7753294,
+       25.1491755
+      ],
+      [
+       121.7754671,
+       25.1493687
+      ],
+      [
+       121.7756225,
+       25.1492779
+      ],
+      [
+       121.7757534,
+       25.1494618
+      ],
+      [
+       121.7755411,
+       25.1495858
+      ],
+      [
+       121.7754623,
+       25.1496318
+      ],
+      [
+       121.7751936,
+       25.1492547
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681562",
+    "name_zh": "綜合三館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7756488,
+       25.1497823
+      ],
+      [
+       121.7756754,
+       25.1497653
+      ],
+      [
+       121.7758882,
+       25.1496293
+      ],
+      [
+       121.7759469,
+       25.1496352
+      ],
+      [
+       121.7760483,
+       25.1497601
+      ],
+      [
+       121.7760137,
+       25.1497969
+      ],
+      [
+       121.7757771,
+       25.1499395
+      ],
+      [
+       121.7757049,
+       25.1498511
+      ],
+      [
+       121.7756488,
+       25.1497823
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681563",
+    "name_zh": "會議中心",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7757771,
+       25.1499395
+      ],
+      [
+       121.7759045,
+       25.1501128
+      ],
+      [
+       121.7759859,
+       25.1501128
+      ],
+      [
+       121.7760366,
+       25.1500822
+      ],
+      [
+       121.7762852,
+       25.15042
+      ],
+      [
+       121.7763577,
+       25.1503763
+      ],
+      [
+       121.7764147,
+       25.1503419
+      ],
+      [
+       121.7763658,
+       25.1502755
+      ],
+      [
+       121.7760137,
+       25.1497969
+      ],
+      [
+       121.7757771,
+       25.1499395
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681564",
+    "name_zh": "行政大樓",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.778033,
+       25.1496634
+      ],
+      [
+       121.7779011,
+       25.1495072
+      ],
+      [
+       121.7781685,
+       25.1493285
+      ],
+      [
+       121.7783013,
+       25.1494943
+      ],
+      [
+       121.7781625,
+       25.1495828
+      ],
+      [
+       121.778033,
+       25.1496634
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681565",
+    "name_zh": "操船模擬機室",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7775709,
+       25.1495589
+      ],
+      [
+       121.7772311,
+       25.1497563
+      ],
+      [
+       121.7771511,
+       25.1498028
+      ],
+      [
+       121.776888,
+       25.1494318
+      ],
+      [
+       121.776921,
+       25.1493801
+      ],
+      [
+       121.7769727,
+       25.1492991
+      ],
+      [
+       121.7771779,
+       25.1491694
+      ],
+      [
+       121.7773407,
+       25.1492343
+      ],
+      [
+       121.7775709,
+       25.1495589
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681566",
+    "name_zh": "育樂館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7774144,
+       25.1500236
+      ],
+      [
+       121.7773136,
+       25.1498874
+      ],
+      [
+       121.7779011,
+       25.1495072
+      ],
+      [
+       121.778033,
+       25.1496634
+      ],
+      [
+       121.7780446,
+       25.1496807
+      ],
+      [
+       121.778107,
+       25.1497606
+      ],
+      [
+       121.7778793,
+       25.1499044
+      ],
+      [
+       121.7778042,
+       25.1498067
+      ],
+      [
+       121.7776936,
+       25.1498683
+      ],
+      [
+       121.7774144,
+       25.1500236
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681567",
+    "name_zh": "商船學系系館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7769369,
+       25.1502098
+      ],
+      [
+       121.7768305,
+       25.1502743
+      ],
+      [
+       121.7767945,
+       25.1502213
+      ],
+      [
+       121.7765172,
+       25.1503882
+      ],
+      [
+       121.7764237,
+       25.1502614
+      ],
+      [
+       121.7768043,
+       25.1500196
+      ],
+      [
+       121.7768457,
+       25.1500803
+      ],
+      [
+       121.7769369,
+       25.1502098
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681568",
+    "name_zh": "機械B館和圖資處",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7780131,
+       25.1491548
+      ],
+      [
+       121.7780517,
+       25.1491324
+      ],
+      [
+       121.7781182,
+       25.1492309
+      ],
+      [
+       121.7779802,
+       25.1493131
+      ],
+      [
+       121.7778096,
+       25.1494147
+      ],
+      [
+       121.7779019,
+       25.1494944
+      ],
+      [
+       121.7777972,
+       25.1495627
+      ],
+      [
+       121.7775646,
+       25.1492358
+      ],
+      [
+       121.7773761,
+       25.1492318
+      ],
+      [
+       121.7773785,
+       25.1491206
+      ],
+      [
+       121.7777549,
+       25.1490842
+      ],
+      [
+       121.7777785,
+       25.1491274
+      ],
+      [
+       121.77782,
+       25.1491354
+      ],
+      [
+       121.7778495,
+       25.1491973
+      ],
+      [
+       121.7779179,
+       25.1491949
+      ],
+      [
+       121.7779501,
+       25.149173
+      ],
+      [
+       121.7779756,
+       25.1491779
+      ],
+      [
+       121.7780131,
+       25.1491548
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681569",
+    "name_zh": "延平技術大樓",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7781666,
+       25.1498427
+      ],
+      [
+       121.7783155,
+       25.1497522
+      ],
+      [
+       121.7784324,
+       25.1496788
+      ],
+      [
+       121.7783293,
+       25.1495379
+      ],
+      [
+       121.7783104,
+       25.1495167
+      ],
+      [
+       121.7780446,
+       25.1496807
+      ],
+      [
+       121.778107,
+       25.1497606
+      ],
+      [
+       121.7781666,
+       25.1498427
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681570",
+    "name_zh": "沛華大樓",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7784325,
+       25.1496708
+      ],
+      [
+       121.7786648,
+       25.1495337
+      ],
+      [
+       121.7785717,
+       25.1494046
+      ],
+      [
+       121.7783395,
+       25.1495416
+      ],
+      [
+       121.7784325,
+       25.1496708
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681571",
+    "name_zh": "航管大樓",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7787774,
+       25.149662
+      ],
+      [
+       121.7787122,
+       25.1495588
+      ],
+      [
+       121.7789532,
+       25.1493996
+      ],
+      [
+       121.7792626,
+       25.1494763
+      ],
+      [
+       121.7791714,
+       25.1495971
+      ],
+      [
+       121.7789728,
+       25.1495234
+      ],
+      [
+       121.7787774,
+       25.149662
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681572",
+    "name_zh": "海空大樓",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7786771,
+       25.1488888
+      ],
+      [
+       121.7788886,
+       25.1487732
+      ],
+      [
+       121.7793348,
+       25.1490231
+      ],
+      [
+       121.7793714,
+       25.1490697
+      ],
+      [
+       121.7793776,
+       25.1493626
+      ],
+      [
+       121.7793118,
+       25.1494382
+      ],
+      [
+       121.7789207,
+       25.149198
+      ],
+      [
+       121.7787186,
+       25.1490738
+      ],
+      [
+       121.7787262,
+       25.1489623
+      ],
+      [
+       121.7786771,
+       25.1488888
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681573",
+    "name_zh": "游泳池",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7785332,
+       25.1486142
+      ],
+      [
+       121.7787994,
+       25.1484586
+      ],
+      [
+       121.7788451,
+       25.1485227
+      ],
+      [
+       121.7786906,
+       25.148613
+      ],
+      [
+       121.7787393,
+       25.1486813
+      ],
+      [
+       121.7786996,
+       25.1487045
+      ],
+      [
+       121.7784649,
+       25.1488416
+      ],
+      [
+       121.7783903,
+       25.1487371
+      ],
+      [
+       121.778553,
+       25.148642
+      ],
+      [
+       121.7785332,
+       25.1486142
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681574",
+    "name_zh": "男二舍",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7789882,
+       25.1484602
+      ],
+      [
+       121.7790926,
+       25.1486058
+      ],
+      [
+       121.779042,
+       25.1486624
+      ],
+      [
+       121.7789741,
+       25.1487384
+      ],
+      [
+       121.7792711,
+       25.1489204
+      ],
+      [
+       121.7793543,
+       25.1488026
+      ],
+      [
+       121.779147,
+       25.1486704
+      ],
+      [
+       121.7792473,
+       25.1486023
+      ],
+      [
+       121.7790936,
+       25.1483898
+      ],
+      [
+       121.7789882,
+       25.1484602
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681576",
+    "name_zh": "男三女二舍",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7752285,
+       25.149068
+      ],
+      [
+       121.775033,
+       25.1488478
+      ],
+      [
+       121.7752524,
+       25.1486883
+      ],
+      [
+       121.7754478,
+       25.1489084
+      ],
+      [
+       121.7752285,
+       25.149068
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681578",
+    "name_zh": "第一餐廳FRB",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7754722,
+       25.1487465
+      ],
+      [
+       121.7755818,
+       25.1486748
+      ],
+      [
+       121.7754741,
+       25.1485398
+      ],
+      [
+       121.7755639,
+       25.1485727
+      ],
+      [
+       121.7756867,
+       25.1482975
+      ],
+      [
+       121.7756032,
+       25.148267
+      ],
+      [
+       121.7756564,
+       25.1481476
+      ],
+      [
+       121.7755314,
+       25.148102
+      ],
+      [
+       121.7753258,
+       25.1485631
+      ],
+      [
+       121.7754722,
+       25.1487465
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367681579",
+    "name_zh": "男一舍",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7742902,
+       25.1500264
+      ],
+      [
+       121.7742183,
+       25.1499379
+      ],
+      [
+       121.7746965,
+       25.1496191
+      ],
+      [
+       121.7743852,
+       25.1492365
+      ],
+      [
+       121.7735559,
+       25.1497828
+      ],
+      [
+       121.7735209,
+       25.1497402
+      ],
+      [
+       121.7734917,
+       25.1497046
+      ],
+      [
+       121.7744202,
+       25.1490858
+      ],
+      [
+       121.7746138,
+       25.1493238
+      ],
+      [
+       121.7748706,
+       25.1496395
+      ],
+      [
+       121.7747278,
+       25.1497347
+      ],
+      [
+       121.7742902,
+       25.1500264
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832837",
+    "name_zh": "海事大樓",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7733773,
+       25.1494807
+      ],
+      [
+       121.7738204,
+       25.1491718
+      ],
+      [
+       121.7737576,
+       25.149098
+      ],
+      [
+       121.7733145,
+       25.1494069
+      ],
+      [
+       121.7733773,
+       25.1494807
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832838",
+    "name_zh": "海洋環境化學與生態研究所",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7729709,
+       25.1497465
+      ],
+      [
+       121.7728384,
+       25.1495844
+      ],
+      [
+       121.7732125,
+       25.1493339
+      ],
+      [
+       121.773345,
+       25.149496
+      ],
+      [
+       121.7729709,
+       25.1497465
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832839",
+    "name_zh": "綜合一館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.773495,
+       25.1500573
+      ],
+      [
+       121.7731805,
+       25.1497081
+      ],
+      [
+       121.7732968,
+       25.1496222
+      ],
+      [
+       121.7734487,
+       25.1497909
+      ],
+      [
+       121.7736113,
+       25.1499714
+      ],
+      [
+       121.773495,
+       25.1500573
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832840",
+    "name_zh": "海洋環境資訊系系館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7721793,
+       25.1497597
+      ],
+      [
+       121.7722675,
+       25.149692
+      ],
+      [
+       121.7723541,
+       25.1496256
+      ],
+      [
+       121.7720546,
+       25.1493057
+      ],
+      [
+       121.7718798,
+       25.1494397
+      ],
+      [
+       121.7721793,
+       25.1497597
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832842",
+    "name_zh": "環漁系館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7724237,
+       25.1506646
+      ],
+      [
+       121.7726716,
+       25.1506829
+      ],
+      [
+       121.7727165,
+       25.1501323
+      ],
+      [
+       121.7725247,
+       25.1498447
+      ],
+      [
+       121.7724301,
+       25.1499415
+      ],
+      [
+       121.7724456,
+       25.1502113
+      ],
+      [
+       121.7724237,
+       25.1506646
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832843",
+    "name_zh": "生命科學院館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7727002,
+       25.1508059
+      ],
+      [
+       121.7730765,
+       25.1506757
+      ],
+      [
+       121.7732886,
+       25.1506023
+      ],
+      [
+       121.7733155,
+       25.1506659
+      ],
+      [
+       121.7733504,
+       25.1507497
+      ],
+      [
+       121.7731645,
+       25.1508129
+      ],
+      [
+       121.772762,
+       25.1509523
+      ],
+      [
+       121.7727002,
+       25.1508059
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832844",
+    "name_zh": "食品工程館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7732035,
+       25.1509444
+      ],
+      [
+       121.7731791,
+       25.1508857
+      ],
+      [
+       121.7731928,
+       25.1508811
+      ],
+      [
+       121.7731645,
+       25.1508129
+      ],
+      [
+       121.7733504,
+       25.1507497
+      ],
+      [
+       121.7734089,
+       25.1508906
+      ],
+      [
+       121.7733338,
+       25.1509162
+      ],
+      [
+       121.7733279,
+       25.1509021
+      ],
+      [
+       121.7732035,
+       25.1509444
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832845",
+    "name_zh": "陸生動物實驗中心",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7735944,
+       25.150808
+      ],
+      [
+       121.7735011,
+       25.1506756
+      ],
+      [
+       121.7734618,
+       25.1506199
+      ],
+      [
+       121.7738641,
+       25.1503875
+      ],
+      [
+       121.7739968,
+       25.1505755
+      ],
+      [
+       121.7735944,
+       25.150808
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832846",
+    "name_zh": "食品科學學系館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7793456,
+       25.1512149
+      ],
+      [
+       121.7795253,
+       25.1511295
+      ],
+      [
+       121.7794373,
+       25.1509775
+      ],
+      [
+       121.7793455,
+       25.150819
+      ],
+      [
+       121.7791657,
+       25.1509044
+      ],
+      [
+       121.7793456,
+       25.1512149
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832847",
+    "name_zh": "水生動物實驗中心",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7798667,
+       25.151105
+      ],
+      [
+       121.7801557,
+       25.1510169
+      ],
+      [
+       121.7804731,
+       25.1509202
+      ],
+      [
+       121.7804517,
+       25.1508622
+      ],
+      [
+       121.7804146,
+       25.1507629
+      ],
+      [
+       121.7798082,
+       25.1509477
+      ],
+      [
+       121.7798667,
+       25.151105
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832849",
+    "name_zh": "電機二館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7809685,
+       25.1505791
+      ],
+      [
+       121.7810413,
+       25.15073
+      ],
+      [
+       121.781144,
+       25.1506894
+      ],
+      [
+       121.7812525,
+       25.1506465
+      ],
+      [
+       121.7811769,
+       25.1504897
+      ],
+      [
+       121.7814247,
+       25.1503918
+      ],
+      [
+       121.7814934,
+       25.1505343
+      ],
+      [
+       121.7816622,
+       25.1504677
+      ],
+      [
+       121.7814906,
+       25.1501116
+      ],
+      [
+       121.7806132,
+       25.1504706
+      ],
+      [
+       121.7807132,
+       25.1506846
+      ],
+      [
+       121.7809685,
+       25.1505791
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832850",
+    "name_zh": "工學院",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7819915,
+       25.1505039
+      ],
+      [
+       121.7825184,
+       25.1503108
+      ],
+      [
+       121.7824926,
+       25.1502531
+      ],
+      [
+       121.7822914,
+       25.1498033
+      ],
+      [
+       121.7817645,
+       25.1499965
+      ],
+      [
+       121.7819915,
+       25.1505039
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832851",
+    "name_zh": "海洋工程綜合試驗館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7825942,
+       25.1503027
+      ],
+      [
+       121.782562,
+       25.1502295
+      ],
+      [
+       121.7825346,
+       25.1501674
+      ],
+      [
+       121.7828293,
+       25.1500611
+      ],
+      [
+       121.782781,
+       25.1499514
+      ],
+      [
+       121.7829188,
+       25.1499017
+      ],
+      [
+       121.7830267,
+       25.1501467
+      ],
+      [
+       121.7825942,
+       25.1503027
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832852",
+    "name_zh": "河工二館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.782781,
+       25.1499514
+      ],
+      [
+       121.7829188,
+       25.1499017
+      ],
+      [
+       121.783221,
+       25.1497875
+      ],
+      [
+       121.7831357,
+       25.1496
+      ],
+      [
+       121.7826957,
+       25.1497639
+      ],
+      [
+       121.782781,
+       25.1499514
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832853",
+    "name_zh": "大型空蝕水槽實驗室",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7757835,
+       25.1507398
+      ],
+      [
+       121.7759843,
+       25.1506032
+      ],
+      [
+       121.7759276,
+       25.1505349
+      ],
+      [
+       121.7757269,
+       25.1506716
+      ],
+      [
+       121.7757835,
+       25.1507398
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367832868",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7793865,
+       25.1503158
+      ],
+      [
+       121.7795237,
+       25.150274
+      ],
+      [
+       121.7797334,
+       25.1502102
+      ],
+      [
+       121.779618,
+       25.1498996
+      ],
+      [
+       121.7792671,
+       25.1500064
+      ],
+      [
+       121.7792495,
+       25.1499589
+      ],
+      [
+       121.7791544,
+       25.1499879
+      ],
+      [
+       121.7791878,
+       25.1500777
+      ],
+      [
+       121.7792175,
+       25.1500686
+      ],
+      [
+       121.7792534,
+       25.1501652
+      ],
+      [
+       121.7792937,
+       25.1502738
+      ],
+      [
+       121.7792814,
+       25.1502775
+      ],
+      [
+       121.7793048,
+       25.1503407
+      ],
+      [
+       121.7793865,
+       25.1503158
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367900184",
+    "name_zh": "體育館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7797712,
+       25.1499558
+      ],
+      [
+       121.7799172,
+       25.1499134
+      ],
+      [
+       121.7802196,
+       25.1499288
+      ],
+      [
+       121.780259,
+       25.1500315
+      ],
+      [
+       121.7803135,
+       25.1501734
+      ],
+      [
+       121.7799012,
+       25.1503221
+      ],
+      [
+       121.7797712,
+       25.1499558
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/367903052",
+    "name_zh": "學生活動中心",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": 3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7737884,
+       25.1487471
+      ],
+      [
+       121.7738211,
+       25.1484649
+      ],
+      [
+       121.7739705,
+       25.1484712
+      ],
+      [
+       121.7739425,
+       25.1486794
+      ],
+      [
+       121.7740254,
+       25.1486361
+      ],
+      [
+       121.7741118,
+       25.1487407
+      ],
+      [
+       121.7740165,
+       25.1487992
+      ],
+      [
+       121.773883,
+       25.1488813
+      ],
+      [
+       121.7738725,
+       25.1488686
+      ],
+      [
+       121.7737884,
+       25.1487471
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/375214244",
+    "name_zh": "女一舍",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7805873,
+       25.150861
+      ],
+      [
+       121.7805715,
+       25.1508271
+      ],
+      [
+       121.7804364,
+       25.1505383
+      ],
+      [
+       121.7806132,
+       25.1504706
+      ],
+      [
+       121.7807132,
+       25.1506846
+      ],
+      [
+       121.780764,
+       25.1507934
+      ],
+      [
+       121.7805873,
+       25.150861
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/603542079",
+    "name_zh": "電機一館",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  }
+ ]
+}

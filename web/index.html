@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="國立臺灣海洋大學 3D 校園導覽">
+  <link rel="icon" href="data:,">
+  <title>海大校園導覽</title>
+</head>
+<body>
+  <header>
+    <h1 id="title">海大校園導覽</h1>
+    <input id="search" type="search" autocomplete="off">
+    <button id="lang" type="button">English</button>
+  </header>
+  <p id="notice" role="status" hidden></p>
+  <main>
+    <div id="map"></div>
+    <section id="list" hidden></section>
+    <ul id="results" hidden></ul>
+    <article id="card" hidden>
+      <button id="close" type="button">×</button>
+      <h2 id="card-name"></h2>
+      <p id="card-campus"></p>
+      <p id="card-desc" hidden></p>
+      <p id="card-coord" hidden></p>
+      <button id="card-pano" type="button" disabled></button>
+    </article>
+  </main>
+  <footer>
+    <a id="credit" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+    · <a href="https://openmaptiles.org/">© OpenMapTiles</a>
+    · <a href="https://openfreemap.org/">OpenFreeMap</a>
+    · <a href="./data/LICENSE-ODbL.md">ODbL</a>
+    · <a href="./data/campus-buildings.geojson">buildings data</a>
+  </footer>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
