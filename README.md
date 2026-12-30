@@ -74,3 +74,13 @@ npm run test:e2e             # Playwright（首次需 npx playwright install chr
 以 `/?campus=matsu` 開啟馬祖北竿 2D 地圖，或在基隆搜尋馬祖景點。切換校區保留語言，分享連結的景點優先於校區。無 WebGL 時，清單只顯示目前校區，搜尋仍涵蓋 77 點。
 
 馬祖 8 點目前缺少拍攝座標，地圖暫以校區範圍定位。可搜尋景點並開啟景點卡，全景入口仍停用。詳見[舊站對應表](docs/legacy-mapping.md)。
+
+## W3 全景：本地執行
+
+```bash
+npm run pano:build               # 下載原圖並產生 thumb/2k/4k 到 pano/（不進 Git）
+npm run validate:panoramas       # manifest 與 links.json 驗證（--release 加上授權、遮蔽、校準、連通）
+PANO_PREVIEW=1 npm run build     # 僅限本機預覽；產出含全景，不可部署或分享
+```
+
+一般建置在 `gate0.json` 的 G0-1、G0-2 未通過前不含任何全景圖。

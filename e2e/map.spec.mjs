@@ -12,7 +12,7 @@ test('地圖載入、署名可見、首屏不請求全景', async ({ page }) => 
   await mapReady(page);
   await expect(page.locator('footer #credit')).toBeVisible();
   await page.waitForLoadState('networkidle');
-  expect(requests.filter((u) => /panorama|web720|\/pano\//i.test(u))).toEqual([]);
+  expect(requests.filter((u) => /panorama|web720|\/pano\/.*\.webp/i.test(u))).toEqual([]);
   expect(requests.filter((u) => u.startsWith('http://') && !u.startsWith('http://localhost'))).toEqual([]);
   mkdirSync('docs/screenshots', { recursive: true });
   await page.screenshot({ path: 'docs/screenshots/w2-desktop.png' });

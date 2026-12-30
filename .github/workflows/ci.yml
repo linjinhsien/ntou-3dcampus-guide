@@ -34,6 +34,9 @@ jobs:
       - name: Validate building dataset (--draft)
         run: npm run validate:buildings
 
+      - name: Validate panorama manifest and links (--draft)
+        run: npm run validate:panoramas
+
       - name: Run unit tests
         run: npm test
 
