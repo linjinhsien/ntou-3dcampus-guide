@@ -1,4 +1,6 @@
 // 使用 v5：v6 的主程式與 worker 各含一份共用碼，gzip 合計約 407 KB，超過 350 KB 預算。
+import { campusOf } from './campus.js';
+import boundaries from '../../data/campus-boundaries.geojson?raw';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
@@ -9,27 +11,21 @@ const METERS_PER_LEVEL = 3.5;
 // 底圖自帶的 OSM 建物與 POI 圖層一律移除：建物只能來自站內 campus-buildings.geojson。
 const DROPPED_SOURCE_LAYERS = new Set(['building', 'poi']);
 
-export async function createMap({ container, spots, lang, onSelect }) {
-  const response = await fetch(STYLE_URL);
-  if (!response.ok) throw new Error(`style HTTP ${response.status}`);
-  const style = await response.json();
-  style.layers = style.layers.filter((l) => !DROPPED_SOURCE_LAYERS.has(l['source-layer']));
-
-  const located = spots.filter((f) => f.geometry && f.properties.campus !== 'matsu');
+function campusView(spots, campus) {
+  const features = spots.filter(f => f.geometry && campusOf(f.properties.campus) === campus);
   const bounds = new LngLatBounds();
-  for (const f of located) bounds.extend(f.geometry.coordinates);
+  for (const f of features) bounds.extend(f.geometry.coordinates);
+  // 未完成定位時使用已查證的校區範圍，不製造景點座標。
+  if (features.length < 2) {
+    for (const f of JSON.parse(boundaries).features) {
+      if (campusOf(f.properties.campus) !== campus) continue;
+      for (const point of f.geometry.coordinates[0]) bounds.extend(point);
+    }
+  }
+  return { data: { type: 'FeatureCollection', features }, bounds, pitch: campus === 'matsu' ? 0 : 45 };
+}
 
-  const map = new Map({
-    container,
-    style,
-    bounds,
-    fitBoundsOptions: { padding: 40 },
-    pitch: 45,
-    attributionControl: false,
-  });
-  map.addControl(new NavigationControl());
-  await new Promise((resolve) => map.once('load', resolve));
-
+function addBuildings(map) {
   map.addSource('buildings', { type: 'geojson', data: './data/campus-buildings.geojson' });
   map.addLayer({
     id: 'campus-buildings',
@@ -41,9 +37,28 @@ export async function createMap({ container, spots, lang, onSelect }) {
       'fill-extrusion-color': ['case', ['==', ['get', 'levels'], null], '#c9c9c9', '#8fb3c9'],
       'fill-extrusion-opacity': 0.85,
     },
-  });
+  }, 'clusters');
+}
 
-  map.addSource('spots', { type: 'geojson', data: { type: 'FeatureCollection', features: located }, cluster: true, clusterRadius: 30, clusterMaxZoom: 16 });
+export async function createMap({ container, spots, campus, lang, onSelect }) {
+  const response = await fetch(STYLE_URL);
+  if (!response.ok) throw new Error(`style HTTP ${response.status}`);
+  const style = await response.json();
+  style.layers = style.layers.filter((l) => !DROPPED_SOURCE_LAYERS.has(l['source-layer']));
+
+  const initial = campusView(spots, campus);
+  const map = new Map({
+    container,
+    style,
+    bounds: initial.bounds,
+    fitBoundsOptions: { padding: 40 },
+    pitch: initial.pitch,
+    attributionControl: false,
+  });
+  map.addControl(new NavigationControl());
+  await new Promise((resolve) => map.once('load', resolve));
+
+  map.addSource('spots', { type: 'geojson', data: initial.data, cluster: true, clusterRadius: 30, clusterMaxZoom: 16 });
   map.addLayer({ id: 'clusters', type: 'circle', source: 'spots', filter: ['has', 'point_count'], paint: { 'circle-color': '#053a5f', 'circle-radius': 16 } });
   map.addLayer({
     id: 'cluster-count', type: 'symbol', source: 'spots', filter: ['has', 'point_count'],
@@ -63,15 +78,38 @@ export async function createMap({ container, spots, lang, onSelect }) {
     paint: { 'text-halo-color': '#fff', 'text-halo-width': 1.5 },
   });
 
+  function applyView(view) {
+    const matsu = campus === 'matsu';
+    map.setMaxPitch(matsu ? 0 : 60);
+    if (!matsu && !map.getLayer('campus-buildings')) addBuildings(map);
+    if (map.getLayer('campus-buildings')) {
+      map.setLayoutProperty('campus-buildings', 'visibility', matsu ? 'none' : 'visible');
+    }
+    container.dataset.markers = view.data.features.length;
+    container.dataset.campus = campus;
+  }
+  applyView(initial);
+  map.on('idle', () => { container.dataset.idleCampus = campus; });
+
   map.on('click', 'spots', (e) => onSelect(e.features[0].properties.pos));
   map.on('click', 'clusters', async (e) => {
+    const clickedCampus = campus;
     const [cluster] = e.features;
     const zoom = await map.getSource('spots').getClusterExpansionZoom(cluster.properties.cluster_id);
+    if (clickedCampus !== campus) return;
     map.easeTo({ center: cluster.geometry.coordinates, zoom });
   });
 
   return {
-    markerCount: located.length,
+    setCampus(next) {
+      if (campus === next) return;
+      map.stop();
+      campus = next;
+      const view = campusView(spots, campus);
+      applyView(view);
+      map.getSource('spots').setData(view.data);
+      map.fitBounds(view.bounds, { padding: 40, pitch: view.pitch, duration: 0 });
+    },
     setLang: (next) => map.setLayoutProperty('spot-labels', 'text-field', ['get', `name_${next}`]),
     focus: (feature) => feature.geometry && map.easeTo({ center: feature.geometry.coordinates, zoom: 18 }),
   };

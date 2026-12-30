@@ -40,6 +40,22 @@ npm run spots:export            # 輸出 dist/data/spots.public.geojson（僅含
 - 文案規範：[`docs/content-guide.md`](docs/content-guide.md)；事實查證：[`docs/fact-check/`](docs/fact-check/)
 - CI（`.github/workflows/ci.yml`）在 PR 上執行 OpenSpec 驗證、`npm test` 與 `validate:data`（--draft）。
 
+### 每校區一個定位 PR
+
+先執行 `npm run --silent spots:review -- list xiangfeng`。其他校區代號為 `beining`、`binhai`、`matsu`。清單依序列出景點代碼、名稱、狀態、經緯度、定位者、複核者、依據與舊站全景網址。清單不會下載全景。
+
+1. 定位者對照全景與校園圖，或到現場確認拍攝位置。OSM 候選點可能是建物中心，須另行判斷。記錄可供另一人辨認的地標及相對位置。
+2. 使用下方 `place` 指令，影像判讀用 `manual-imagery`，現場定位用 `manual-survey`。經度在前，緯度在後，兩者至少六位小數。每次定位都會清除原複核者，回到 `placed`。
+3. 提交該校區的 `data/spots.geojson` 變更，在 PR 附點位截圖或連結。另一人取得同一分支後獨立核對全景與點位，確認後以自己的代號執行 `verify`，並提交結果。若有疑義，在 PR 留言並保持 `placed`。代號由操作人填寫，須透過 PR 確認身分。
+4. 執行 `npm run validate:data` 核對進度。每次寫入前都會驗證整份資料。校區錯誤、座標越界、複核值與目前座標不符或同一代號自審時，原檔保持不變。
+
+以下為參數格式，請將尖括號與內容換成實際資料。
+
+```text
+npm run spots:review -- place <校區> <pos> <經度> <緯度> <定位者> <來源> "<定位依據>"
+npm run spots:review -- verify <校區> <pos> <經度> <緯度> <複核者>
+```
+
 ## W2 地圖首屏：本地執行
 
 ```bash
@@ -52,3 +68,9 @@ npm run test:e2e             # Playwright（首次需 npx playwright install chr
 ```
 
 - 效能紀錄：[`docs/performance.md`](docs/performance.md)；查證：[`docs/fact-check/add-map-landing-view.md`](docs/fact-check/add-map-landing-view.md)
+
+## W4 校區切換預覽
+
+以 `/?campus=matsu` 開啟馬祖北竿 2D 地圖，或在基隆搜尋馬祖景點。切換校區保留語言，分享連結的景點優先於校區。無 WebGL 時，清單只顯示目前校區，搜尋仍涵蓋 77 點。
+
+馬祖 8 點目前缺少拍攝座標，地圖暫以校區範圍定位。可搜尋景點並開啟景點卡，全景入口仍停用。詳見[舊站對應表](docs/legacy-mapping.md)。
