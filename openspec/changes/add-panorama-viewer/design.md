@@ -35,9 +35,10 @@
   }
   ```
   `edges` 為無向邊；建置時展開為雙向連結。
-- 熱點方位：`yaw = bearing(from, to) - northOffset`，`bearing` 由兩點 `verified` 座標計算。
+- 定義與角度慣例：`northOffset` 為全景水平中心（`yaw = 0°`）所朝向的真北地理方位角（範圍 `[0°, 360°)`，由真北順時針起算，與 XMP `GPano:PoseHeadingDegrees` 同義）；全景水平角 `yaw` 以影像水平中心為 `0°`、向右（順時針）為正。
+- 熱點方位：`yaw = ((bearing(from, to) - northOffset) % 360 + 360) % 360`（或正規化至 `(-180°, 180°]`），其中 `bearing` 由兩點 `verified` 座標計算（真北 `0°`，順時針）。例如全景中心朝西（`northOffset = 270°`）時，正北目標（`bearing = 0°`）的熱點落在 `yaw = 90°`（影像中心右側 90°）。
 - 在 PSV 中，northOffset 要對應到 `panoData.poseHeading` 或 `sphereCorrection.pan`，確切語意待 F-05 查證；兩者擇一，不影響 `links.json` 格式。
-- 校準方法：在全景中找一個已知座標的地標（建物角、校門），以地圖量出該地標相對拍攝點的方位角，再讀出其在全景中的水平位置，兩者相減得 northOffset。每張記錄參考地標。
+- 校準方法：在全景中找一個已知座標的地標（建物角、校門），以地圖量出該地標相對拍攝點的地理方位角 `landmarkBearing`（真北 `0°`，順時針），再讀出其在全景中的水平角 `landmarkYaw`（中心 `0°`、向右為正），以 `northOffset = ((landmarkBearing - landmarkYaw) % 360 + 360) % 360` 計算。每張記錄參考地標。
 - 誤差來源：座標誤差 10 公尺、目標距離 30 公尺時，方向誤差約 18°。因此 AC5 的 ≤ 10° 只對距離 ≥ 60 公尺的連結自動成立；近距離連結允許在 `edges` 加 `yawOverride`，並需記錄理由。
 
 ### D3：連結圖建立

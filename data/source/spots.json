@@ -1,0 +1,1535 @@
+[
+  {
+    "pos": "p12",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "祥豐校門",
+    "name_en": "Hsiang-Feng School Entrance",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p12.jpg",
+    "info_zh": "祥豐校門",
+    "info_en": "Hsiang-Feng School Entrance",
+    "npc_tlabel": 70,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p01",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "男一舍(龍岡生態園區)",
+    "name_en": "Men's Dorm 1(Lung-Gang Ecological Park)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p01.jpg",
+    "info_zh": "男生第一宿舍(龍岡生態園區)",
+    "info_en": "Men's Dorm 1(Lung-Gang Ecological Park)",
+    "npc_tlabel": 28,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p02",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "第一餐廳(夢泉商場)",
+    "name_en": "1st Restaurant(Fantasy-Fountain Restaurant)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p02.jpg",
+    "info_zh": "夢泉商場",
+    "info_en": "Fantasy-Fountain Restaurant",
+    "npc_tlabel": 30,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p59",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "夢泉",
+    "name_en": "Fantasy Fountain",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p59.jpg",
+    "info_zh": "夢泉",
+    "info_en": "Fantasy Fountain",
+    "npc_tlabel": 33,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p04",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "海事大樓乙棟",
+    "name_en": "Marine Science Building B",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p04.jpg",
+    "info_zh": "海事大樓乙棟",
+    "info_en": "Marine Science Building B",
+    "npc_tlabel": 38,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p54",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "創校紀念公園",
+    "name_en": "Founding Memorial Park",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p54.jpg",
+    "info_zh": "創校紀念公園",
+    "info_en": "Founding Memorial Park",
+    "npc_tlabel": 40,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p05",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "女一舍",
+    "name_en": "Women's Dorm 1",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p05.jpg",
+    "info_zh": "女生第一宿舍",
+    "info_en": "Women's Dorm 1",
+    "npc_tlabel": 36,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p06",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "環態所館",
+    "name_en": "Institute of Marine Environment and Ecology",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p06.jpg",
+    "info_zh": "環態所館",
+    "info_en": "Institute of Marine Environment and Ecology",
+    "npc_tlabel": 43,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p07",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "海洋系館",
+    "name_en": "Dept. of Marine Environmental Informatics",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p07.jpg",
+    "info_zh": "海洋系館",
+    "info_en": "Dept. of Marine Environmental Informatics",
+    "npc_tlabel": 46,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p09",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "綜合一館",
+    "name_en": "General Purpose Building 1",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p09.jpg",
+    "info_zh": "綜合一館",
+    "info_en": "General Purpose Building 1",
+    "npc_tlabel": 45,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p10",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "漁學館",
+    "name_en": "Fisheries Science Building",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p10.jpg",
+    "info_zh": "漁學館",
+    "info_en": "Fisheries Science Building",
+    "npc_tlabel": 49,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p11",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "生命科學院",
+    "name_en": "College of Life Science",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p11.jpg",
+    "info_zh": "生科院",
+    "info_en": "College of Life Science",
+    "npc_tlabel": 50,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p13",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "食品工程館",
+    "name_en": "Food Engineering Building",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p13.jpg",
+    "info_zh": "食品工程館",
+    "info_en": "Food Engineering Building",
+    "npc_tlabel": 51,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p14",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "食安所",
+    "name_en": "Institute of Food Safety and Risk Management Building",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p14.jpg",
+    "info_zh": "食安所",
+    "info_en": "Institute of Food Safety and Risk Management Building",
+    "npc_tlabel": 47,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p15",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "食科系館",
+    "name_en": "Dept. of Food Science",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p15.jpg",
+    "info_zh": "食科系館",
+    "info_en": "Dept. of Food Science",
+    "npc_tlabel": 6,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p24",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "人文社會學院",
+    "name_en": "Humanities Building",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p24.jpg",
+    "info_zh": "人社院",
+    "info_en": "Humanities Building",
+    "npc_tlabel": 34,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "g02",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "十字路口",
+    "name_en": "CrossRoads",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g02.jpg",
+    "info_zh": "十字路口",
+    "info_en": "CrossRoads",
+    "npc_tlabel": 69,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p69",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "排球場",
+    "name_en": "Volleyball Court",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p69.jpg",
+    "info_zh": "排球場",
+    "info_en": "Volleyball Court",
+    "npc_tlabel": 48,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p68",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "網球場",
+    "name_en": "Tennis Court",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p68.jpg",
+    "info_zh": "網球場",
+    "info_en": "Tennis Court",
+    "npc_tlabel": null,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js"
+    ]
+  },
+  {
+    "pos": "p67",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "陸生動物研究中心",
+    "name_en": "Terrestrial Animal Experimental Center",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p67.jpg",
+    "info_zh": "陸生動物研究中心",
+    "info_en": "Terrestrial Animal Experimental Center",
+    "npc_tlabel": 52,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p60",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "養殖溫室",
+    "name_en": "Aquaculture Center",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p60.jpg",
+    "info_zh": "養殖溫室",
+    "info_en": "Aquaculture Center",
+    "npc_tlabel": 44,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p58",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "綜合三館",
+    "name_en": "General Purpose Building 3",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p58.jpg",
+    "info_zh": "綜合三館",
+    "info_en": "General Purpose Building 3",
+    "npc_tlabel": 31,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p57",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "射箭場",
+    "name_en": "Archery Range",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p57.jpg",
+    "info_zh": "射箭場",
+    "info_en": "Archery Range",
+    "npc_tlabel": 29,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p56",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "海事大樓丙棟",
+    "name_en": "Marine Science Building C",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p56.jpg",
+    "info_zh": "海事大樓丙棟",
+    "info_en": "Marine Science Building C",
+    "npc_tlabel": 41,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p55",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "校史博物館",
+    "name_en": "NTOU History Museum",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p55.jpg",
+    "info_zh": "校史博物館",
+    "info_en": "NTOU History Museum",
+    "npc_tlabel": 42,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p53",
+    "campus": "xiangfeng",
+    "legacy_floor": "Xiangfeng_school",
+    "name_zh": "海事大樓甲棟",
+    "name_en": "Marine Science Building A",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p53.jpg",
+    "info_zh": "海事大樓甲棟",
+    "info_en": "Marine Science Building A",
+    "npc_tlabel": 39,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "g01",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "濱海校門",
+    "name_en": "Binhai School Entrance",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g01.jpg",
+    "info_zh": "濱海校門",
+    "info_en": "Binhai School Entrance",
+    "npc_tlabel": null,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p16",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "綜合二館",
+    "name_en": "General Purpose Building2",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p16.jpg",
+    "info_zh": "綜合二館",
+    "info_en": "General Purpose Building2",
+    "npc_tlabel": 5,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p17",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "圖書館",
+    "name_en": "Library",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p17.jpg",
+    "info_zh": "圖書館",
+    "info_en": "Library",
+    "npc_tlabel": 3,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p18",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "五南書局",
+    "name_en": "Bookstore",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p18.jpg",
+    "info_zh": "五南書局",
+    "info_en": "Bookstore",
+    "npc_tlabel": 67,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p19",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "綜合研究中心",
+    "name_en": "General Research Center",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p19.jpg",
+    "info_zh": "綜合研究中心",
+    "info_en": "General Research Center",
+    "npc_tlabel": 4,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p20",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "郵局",
+    "name_en": "Post office",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p20.jpg",
+    "info_zh": "郵局",
+    "info_en": "Post office",
+    "npc_tlabel": 66,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p21",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "行政大樓",
+    "name_en": "Administration Building",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p21.jpg",
+    "info_zh": "行政大樓",
+    "info_en": "Administration Building",
+    "npc_tlabel": 1,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p23",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "海洋廳",
+    "name_en": "Ocean Hall",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p23.jpg",
+    "info_zh": "海洋廳",
+    "info_en": "Ocean Hall",
+    "npc_tlabel": 68,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p25",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "機械B館(電算中心)",
+    "name_en": "Mechanical and Mechatronic Engineering Building B(Computer center)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p25.jpg",
+    "info_zh": "機械B館(電算中心)",
+    "info_en": "Mechanical and Mechatronic Engineering Building B(Computer center)",
+    "npc_tlabel": 8,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p26",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "機械A館",
+    "name_en": "Mechanical and Mechatronic Engineering Building A",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p26.jpg",
+    "info_zh": "機械A館",
+    "info_en": "Mechanical and Mechatronic Engineering Building A",
+    "npc_tlabel": 9,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p27",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "育樂館",
+    "name_en": "Recreation Building",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p27.jpg",
+    "info_zh": "育樂館",
+    "info_en": "Recreation Building",
+    "npc_tlabel": 10,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p28",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "商船系館",
+    "name_en": "Dept. of Merchant Marine",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p28.jpg",
+    "info_zh": "商船系館",
+    "info_en": "Dept. of Merchant Marine",
+    "npc_tlabel": 11,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p29",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "延平大樓",
+    "name_en": "Yen-Ping Technology Building",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p29.jpg",
+    "info_zh": "延平大樓",
+    "info_en": "Yen-Ping Technology Building",
+    "npc_tlabel": 12,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p30",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "男二舍",
+    "name_en": "Men's Dorm 2",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p30.jpg",
+    "info_zh": "男生第二宿舍",
+    "info_en": "Men's Dorm 2",
+    "npc_tlabel": 21,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p31",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "游泳運動中心",
+    "name_en": "Swimming Sport Center",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p31.jpg",
+    "info_zh": "游泳運動中心",
+    "info_en": "Swimming Sport Center",
+    "npc_tlabel": 18,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p32",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "海空大樓",
+    "name_en": "Hai-Kong Building",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p32.jpg",
+    "info_zh": "海空大樓",
+    "info_en": "Hai-Kong Building",
+    "npc_tlabel": 17,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p33",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "航管系館",
+    "name_en": "Dept. of Shipping and Transportation Management",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p33.jpg",
+    "info_zh": "航管系館",
+    "info_en": "Dept. of Shipping and Transportation Management",
+    "npc_tlabel": 15,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p34",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "輪機系實習工廠",
+    "name_en": "Marine Engineering Factory",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p34.jpg",
+    "info_zh": "輪機系實習工廠",
+    "info_en": "Marine Engineering Factory",
+    "npc_tlabel": 13,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p35",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "男三女二舍",
+    "name_en": "Men's Dorm 3 and Women's Dorm 2",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p35.jpg",
+    "info_zh": "男三女二舍",
+    "info_en": "Men's Dorm 3 and Women's Dorm 2",
+    "npc_tlabel": 19,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p36",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "體育館(運動場)",
+    "name_en": "Gymnasium(Sports Field)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p36.jpg",
+    "info_zh": "體育館(運動場)",
+    "info_en": "Gymnasium(Sports Field)",
+    "npc_tlabel": 23,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p37",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "學生活動中心",
+    "name_en": "Student Activity Center",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p37.jpg",
+    "info_zh": "學生運動中心",
+    "info_en": "Student Activity Center",
+    "npc_tlabel": 22,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p70",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "彩繪玻璃通道",
+    "name_en": "Underpass",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p70.jpg",
+    "info_zh": "彩繪玻璃通道",
+    "info_en": "Underpass",
+    "npc_tlabel": 73,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html"
+    ]
+  },
+  {
+    "pos": "p66",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "宏廣書屋",
+    "name_en": "NTOU Hung Kuang Bookstore",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p66.jpg",
+    "info_zh": "宏廣書屋",
+    "info_en": "NTOU Hung Kuang Bookstore",
+    "npc_tlabel": 71,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html"
+    ]
+  },
+  {
+    "pos": "p65",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "海事廣場",
+    "name_en": "Marine Science Square(海事廣場)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p65.jpg",
+    "info_zh": "海事廣場",
+    "info_en": "Marine Science Square(海事廣場)",
+    "npc_tlabel": 72,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html"
+    ]
+  },
+  {
+    "pos": "p64",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "勇泉",
+    "name_en": "Brave Fountain",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p64.jpg",
+    "info_zh": "勇泉",
+    "info_en": "Brave Fountain",
+    "npc_tlabel": 16,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p63",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "第二餐廳(勇泉商場)",
+    "name_en": "2nd Restaurant(Brave-Fountain Restaurant)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p63.jpg",
+    "info_zh": "第二餐廳(勇泉商場)",
+    "info_en": "2nd Restaurant(Brave-Fountain Restaurant)",
+    "npc_tlabel": 20,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p52",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "小艇碼頭",
+    "name_en": "Ocean Pier",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p52.jpg",
+    "info_zh": "小艇碼頭",
+    "info_en": "Ocean Pier",
+    "npc_tlabel": 27,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p51",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "海洋夢想基地",
+    "name_en": "Ocean Dream Hub",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p51.jpg",
+    "info_zh": "海洋夢想基地",
+    "info_en": "Ocean Dream Hub",
+    "npc_tlabel": 26,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p50",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "籃球場",
+    "name_en": "Basketball Court",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p50.jpg",
+    "info_zh": "籃球場",
+    "info_en": "Basketball Court",
+    "npc_tlabel": 25,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p49",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "運動場",
+    "name_en": "Sports Field",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p49.jpg",
+    "info_zh": "運動場",
+    "info_en": "Sports Field",
+    "npc_tlabel": 24,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "g03",
+    "campus": "beining",
+    "legacy_floor": "sea_school",
+    "name_zh": "沛華大樓",
+    "name_en": "Ivy Wang Hall",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g03.jpg",
+    "info_zh": "沛華大樓",
+    "info_en": "Ivy Wang Hall",
+    "npc_tlabel": 14,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html"
+    ]
+  },
+  {
+    "pos": "p48",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "資工系館(電機二館)",
+    "name_en": "Dept. of Computer Science and Engineering(Electrical Engineering Building 2)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p48.jpg",
+    "info_zh": "資工系館(電機二館)",
+    "info_en": "Dept. of Computer Science and Engineering(Electrical Engineering Building 2)",
+    "npc_tlabel": 63,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p39",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "水生動物中心",
+    "name_en": "Aquatic Animal Center",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p39.jpg",
+    "info_zh": "水生動物實驗中心",
+    "info_en": "Aquatic Animal Center",
+    "npc_tlabel": 65,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p40",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "沙灘排球場",
+    "name_en": "Beach Volleyball Court",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p40.jpg",
+    "info_zh": "沙灘排球場",
+    "info_en": "Beach Volleyball Court",
+    "npc_tlabel": 59,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p41",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "壘球場",
+    "name_en": "Softball Field",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p41.jpg",
+    "info_zh": "壘球場",
+    "info_en": "Softball Field",
+    "npc_tlabel": 57,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p42",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "河工二館",
+    "name_en": "Harbor and River Engineering Building 2",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p42.jpg",
+    "info_zh": "河工二館",
+    "info_en": "Harbor and River Engineering Building 2",
+    "npc_tlabel": 54,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p43",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "海洋工程綜合實驗館",
+    "name_en": "Ocean Engineering Laboratory",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p43.jpg",
+    "info_zh": "海洋工程綜合實驗館",
+    "info_en": "Ocean Engineering Laboratory",
+    "npc_tlabel": 56,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p44",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "河工一館",
+    "name_en": "Harbor and River Engineering Building 1",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p44.jpg",
+    "info_zh": "河工一館",
+    "info_en": "Harbor and River Engineering Building 1",
+    "npc_tlabel": 58,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p45",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "造船系館",
+    "name_en": "Dept. of Systems Engineering and Naval Architecture",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p45.jpg",
+    "info_zh": "造船系館",
+    "info_en": "Dept. of Systems Engineering and Naval Architecture",
+    "npc_tlabel": 60,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p46",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "工學院/第三餐廳",
+    "name_en": "College of Engineering/3rd Restaurant",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p46.jpg",
+    "info_zh": "工學院/第三餐廳",
+    "info_en": "College of Engineering/3rd Restaurant",
+    "npc_tlabel": 61,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p47",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "電機一館",
+    "name_en": "Electrical Engineering Building 1",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p47.jpg",
+    "info_zh": "電機一館",
+    "info_en": "Electrical Engineering Building 1",
+    "npc_tlabel": 62,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p61",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "雨水公園",
+    "name_en": "NTOU Rainwater Park",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p61.jpg",
+    "info_zh": "雨水公園",
+    "info_en": "NTOU Rainwater Park",
+    "npc_tlabel": 55,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "p62",
+    "campus": "binhai",
+    "legacy_floor": "engineering_school",
+    "name_zh": "大型空蝕水槽實驗室",
+    "name_en": "Large Cavitation Tunnel Laboratory",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p62.jpg",
+    "info_zh": "大型空蝕水槽實驗室",
+    "info_en": "Large Cavitation Tunnel Laboratory",
+    "npc_tlabel": 53,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "m02",
+    "campus": "matsu",
+    "legacy_floor": "mazu_school",
+    "name_zh": "正門",
+    "name_en": "Main entrance",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m02.jpg",
+    "info_zh": "正門",
+    "info_en": "Main entrance",
+    "npc_tlabel": 80,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "m26",
+    "campus": "matsu",
+    "legacy_floor": "mazu_school",
+    "name_zh": "學生餐廳(1F)",
+    "name_en": "Student restaurant(1F)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m26.jpg",
+    "info_zh": "學生餐廳(1F)",
+    "info_en": "Student restaurant(1F)",
+    "npc_tlabel": 86,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "m09",
+    "campus": "matsu",
+    "legacy_floor": "mazu_school",
+    "name_zh": "籃球場",
+    "name_en": "Basketball court",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m09.jpg",
+    "info_zh": "籃球場",
+    "info_en": "Basketball court",
+    "npc_tlabel": 88,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "m10",
+    "campus": "matsu",
+    "legacy_floor": "mazu_school",
+    "name_zh": "活動中心(行政處)",
+    "name_en": "Activity center(Administrative office)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m10.jpg",
+    "info_zh": "活動中心(行政處)",
+    "info_en": "Activity center(Administrative office)",
+    "npc_tlabel": 87,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "m13",
+    "campus": "matsu",
+    "legacy_floor": "mazu_school",
+    "name_zh": "旗臺",
+    "name_en": "Flag stand",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m13.jpg",
+    "info_zh": "旗臺",
+    "info_en": "Flag stand",
+    "npc_tlabel": 83,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "m14",
+    "campus": "matsu",
+    "legacy_floor": "mazu_school",
+    "name_zh": "教室(交誼廳)",
+    "name_en": "Classroom(Lounge)",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m14.jpg",
+    "info_zh": "教室(交誼廳)",
+    "info_en": "Classroom(Lounge)",
+    "npc_tlabel": 85,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "m03",
+    "campus": "matsu",
+    "legacy_floor": "mazu_school",
+    "name_zh": "學生宿舍",
+    "name_en": "Students' dormitory",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m03.jpg",
+    "info_zh": "學生宿舍",
+    "info_en": "Students' dormitory",
+    "npc_tlabel": 84,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  },
+  {
+    "pos": "m08",
+    "campus": "matsu",
+    "legacy_floor": "mazu_school",
+    "name_zh": "教職員宿舍",
+    "name_en": "Teachers' dormitory",
+    "pano_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m08.jpg",
+    "info_zh": "教職員宿舍",
+    "info_en": "Teachers' dormitory",
+    "npc_tlabel": 89,
+    "sources": [
+      "index_zh.html",
+      "index_en.html",
+      "web720/map_data.js",
+      "web720/information.js",
+      "web720/map.js",
+      "index.html",
+      "index2.html"
+    ]
+  }
+]

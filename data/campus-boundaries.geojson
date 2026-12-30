@@ -1,0 +1,108 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "campus": "xiangfeng",
+        "name_zh": "祥豐校區",
+        "name_en": "Hsiang-Feng Campus",
+        "source": "Derived from OpenStreetMap relation/5473923 (way/220816325 west section, excluding NTOU Affiliated Senior High School)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [121.771750, 25.150850],
+            [121.771750, 25.149250],
+            [121.772350, 25.148900],
+            [121.773250, 25.148450],
+            [121.773800, 25.148150],
+            [121.775850, 25.148050],
+            [121.775800, 25.149200],
+            [121.775550, 25.149650],
+            [121.774750, 25.150100],
+            [121.774550, 25.151050],
+            [121.772300, 25.151050],
+            [121.771750, 25.150850]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "campus": "beining",
+        "name_zh": "北寧校區",
+        "name_en": "Beining Campus",
+        "source": "Derived from OpenStreetMap relation/5473923 (way/220816325 east section) and way/704093649 (NTOU Small Boat Pier)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [121.774550, 25.151050],
+            [121.774750, 25.150100],
+            [121.775550, 25.149650],
+            [121.775800, 25.149200],
+            [121.775850, 25.148050],
+            [121.779650, 25.148150],
+            [121.780850, 25.149650],
+            [121.780750, 25.150450],
+            [121.778650, 25.150550],
+            [121.776550, 25.150950],
+            [121.776500, 25.152600],
+            [121.775000, 25.152600],
+            [121.775050, 25.151050],
+            [121.774550, 25.151050]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "campus": "binhai",
+        "name_zh": "濱海校區",
+        "name_en": "Binhai Campus",
+        "source": "Derived from OpenStreetMap relation/5473923 (way/197748876 coastal engineering campus)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [121.778600, 25.150550],
+            [121.780750, 25.150200],
+            [121.782950, 25.149550],
+            [121.783550, 25.149750],
+            [121.783550, 25.151450],
+            [121.781200, 25.152100],
+            [121.778950, 25.152100],
+            [121.778600, 25.150550]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "campus": "matsu",
+        "name_zh": "馬祖校區（北竿坂里）",
+        "name_en": "Matsu Campus (Beigan Banli)",
+        "source": "Derived from OpenStreetMap way/237174204 (No. 59, Banli Vil., Beigan Township, Lienchiang County) and adjacent Banli campus facilities"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [119.973650, 26.214850],
+            [119.975250, 26.214850],
+            [119.975350, 26.216650],
+            [119.973650, 26.216650],
+            [119.973650, 26.214850]
+          ]
+        ]
+      }
+    }
+  ]
+}

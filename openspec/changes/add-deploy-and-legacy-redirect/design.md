@@ -63,7 +63,7 @@ upgrade-insecure-requests
 ### D5：部署流程
 
 - PR：CI 跑全部檢查；Cloudflare 產生 preview，以 Cloudflare Access 限制（F-14 待查證設定方式）。若 Access 不可用，改為關閉自動 preview，只用本地預覽。
-- `main`：CI 檢查 + `gate0.json` 全部 `passed` 後才部署 production。
+- `main`：CI 檢查 + 部署閘門依目標託管檢查 `gate0.json`（G0-1~G0-3、G0-5~G0-8 皆 `passed`；Cloudflare 目標要求 G0-4 為 `passed`，校內 Apache 目標允許 G0-4 為 `passed` 或 `fallback_on_campus`，禁止 `pending`）後才部署 production。
 - 回復：使用 Pages 的 rollback（F-03）；校內主機保留前一版目錄，以符號連結切換。
 - `docs/runbook-fallback.md`：DNS TTL 事先降到 300 秒、校內主機部署指令、驗證清單、預估時間。
 

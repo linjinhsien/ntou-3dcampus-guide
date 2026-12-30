@@ -8,7 +8,7 @@
 
 ## 2. 建置與部署閘門
 
-- [ ] 2.1 建立 `gate0.json` 與讀取它的部署閘門，驗證：任一項為 `pending` 時，模擬 production 部署步驟失敗並列出項目
+- [ ] 2.1 建立 `gate0.json` 與依目標託管（`cloudflare` / `on-campus`）讀取它的部署閘門，驗證：任一項為 `pending` 時兩種目標皆失敗並列出項目；G0-4 為 `fallback_on_campus` 且其餘為 `passed` 時，`cloudflare` 失敗而 `on-campus` 通過
 - [ ] 2.2 在 CI 串接部署前檢查（資料、建物、全景素材、連結、效能、混合內容），驗證：刻意讓其中一項失敗時部署步驟不執行
 - [ ] 2.3 確認建置產出可在一般 Apache 靜態主機運作，驗證：在本地 Apache 容器中 E2E 測試全部通過
 

@@ -1,0 +1,23 @@
+{
+  "name": "ntou-3dcampus-guide",
+  "version": "0.1.0",
+  "private": true,
+  "description": "國立臺灣海洋大學 3D 校園導覽重構（靜態地圖與全景導覽）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "openspec:validate": "npx @fission-ai/openspec@2.5.0 validate --all --strict",
+    "spots:init": "node scripts/convert-spots.mjs",
+    "spots:overpass": "node scripts/fetch-overpass-candidates.mjs",
+    "spots:export": "node scripts/export-public-spots.mjs",
+    "validate:data": "node scripts/validate-data.mjs --draft",
+    "validate:data:release": "node scripts/validate-data.mjs --release",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

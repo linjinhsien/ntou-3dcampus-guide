@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://3dcampusguide.ntou.edu.tw/schema/spot.schema.json",
+  "title": "NTOU Campus Guide Spot Feature",
+  "description": "國立臺灣海洋大學校園導覽單一景點 GeoJSON Feature Schema（對應 add-spot-data-layer design D2）",
+  "$ref": "#/$defs/SpotFeature",
+  "$defs": {
+    "TrimmedNonEmptyString": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S(.*\\S)?$"
+    },
+    "NullableTrimmedString": {
+      "anyOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/TrimmedNonEmptyString" }
+      ]
+    },
+    "PointGeometry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "coordinates"],
+      "properties": {
+        "type": { "const": "Point" },
+        "coordinates": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "prefixItems": [
+            { "type": "number", "minimum": -180, "maximum": 180 },
+            { "type": "number", "minimum": -90, "maximum": 90 }
+          ],
+          "items": false
+        }
+      }
+    },
+    "SpotProperties": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pos",
+        "campus",
+        "name_zh",
+        "name_en",
+        "aliases",
+        "desc_zh",
+        "desc_en",
+        "desc_status",
+        "pano",
+        "coord_status",
+        "coord_source",
+        "coord_by",
+        "coord_checked_by",
+        "coord_note",
+        "desc_sources",
+        "legacy"
+      ],
+      "properties": {
+        "pos": {
+          "type": "string",
+          "pattern": "^[a-z][0-9]{2}$"
+        },
+        "campus": {
+          "type": "string",
+          "enum": ["xiangfeng", "beining", "binhai", "matsu"]
+        },
+        "name_zh": { "$ref": "#/$defs/TrimmedNonEmptyString" },
+        "name_en": { "$ref": "#/$defs/TrimmedNonEmptyString" },
+        "aliases": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/TrimmedNonEmptyString" }
+        },
+        "desc_zh": { "$ref": "#/$defs/NullableTrimmedString" },
+        "desc_en": { "$ref": "#/$defs/NullableTrimmedString" },
+        "desc_status": {
+          "type": "string",
+          "enum": ["missing", "draft", "approved"]
+        },
+        "pano": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source_url", "id"],
+          "properties": {
+            "source_url": {
+              "type": "string",
+              "pattern": "^(https://\\S+|/\\S+)$"
+            },
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][0-9]{2}$"
+            }
+          }
+        },
+        "coord_status": {
+          "type": "string",
+          "enum": ["missing", "candidate", "placed", "verified"]
+        },
+        "coord_source": {
+          "type": ["string", "null"],
+          "enum": ["manual-imagery", "manual-survey", "overpass-candidate", null]
+        },
+        "coord_by": { "$ref": "#/$defs/NullableTrimmedString" },
+        "coord_checked_by": { "$ref": "#/$defs/NullableTrimmedString" },
+        "coord_note": { "$ref": "#/$defs/NullableTrimmedString" },
+        "desc_sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["url", "checked_on"],
+            "properties": {
+              "url": {
+                "type": "string",
+                "pattern": "^https://\\S+$"
+              },
+              "checked_on": {
+                "type": "string",
+                "format": "date",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              }
+            }
+          }
+        },
+        "legacy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["npc_tlabel"],
+          "properties": {
+            "npc_tlabel": {
+              "anyOf": [
+                { "type": "null" },
+                { "type": "integer", "minimum": 0 }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "SpotFeature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "geometry", "properties"],
+      "properties": {
+        "type": { "const": "Feature" },
+        "geometry": {
+          "anyOf": [
+            { "type": "null" },
+            { "$ref": "#/$defs/PointGeometry" }
+          ]
+        },
+        "properties": { "$ref": "#/$defs/SpotProperties" }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "properties": {
+                "properties": { "coord_status": { "const": "missing" } }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "geometry": { "type": "null" },
+              "properties": {
+                "properties": { "coord_source": { "type": "null" } }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "properties": {
+                "properties": {
+                  "coord_status": { "enum": ["candidate", "placed", "verified"] }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "geometry": { "$ref": "#/$defs/PointGeometry" },
+              "properties": {
+                "properties": {
+                  "coord_source": {
+                    "type": "string",
+                    "enum": ["manual-imagery", "manual-survey", "overpass-candidate"]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "properties": {
+                "properties": { "coord_status": { "const": "placed" } }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "properties": {
+                "properties": {
+                  "coord_source": { "enum": ["manual-imagery", "manual-survey"] },
+                  "coord_by": { "$ref": "#/$defs/TrimmedNonEmptyString" },
+                  "coord_note": { "$ref": "#/$defs/TrimmedNonEmptyString" }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "properties": {
+                "properties": { "coord_status": { "const": "verified" } }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "properties": {
+                "properties": {
+                  "coord_source": { "enum": ["manual-imagery", "manual-survey"] },
+                  "coord_by": { "$ref": "#/$defs/TrimmedNonEmptyString" },
+                  "coord_checked_by": { "$ref": "#/$defs/TrimmedNonEmptyString" },
+                  "coord_note": { "$ref": "#/$defs/TrimmedNonEmptyString" }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "properties": {
+                "properties": { "desc_status": { "const": "approved" } }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "properties": {
+                "properties": {
+                  "desc_zh": { "$ref": "#/$defs/TrimmedNonEmptyString" },
+                  "desc_en": { "$ref": "#/$defs/TrimmedNonEmptyString" },
+                  "desc_sources": { "type": "array", "minItems": 1 }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "SpotFeatureCollection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "features"],
+      "properties": {
+        "type": { "const": "FeatureCollection" },
+        "features": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/SpotFeature" }
+        }
+      }
+    }
+  }
+}
