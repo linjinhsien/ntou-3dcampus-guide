@@ -10,18 +10,18 @@
 
 - [x] 2.1 建立 `gate0.json` 與依目標託管（`cloudflare` / `on-campus`）讀取它的部署閘門，驗證：任一項為 `pending` 時兩種目標皆失敗並列出項目；G0-4 為 `fallback_on_campus` 且其餘為 `passed` 時，`cloudflare` 失敗而 `on-campus` 通過
 - [ ] 2.2 在 CI 串接部署前檢查（資料、建物、全景素材、連結、效能、混合內容），驗證：刻意讓其中一項失敗時部署步驟不執行（CI 已加入 `deploy:gen` 與 `scan:mixed`，待部署 workflow 與失敗測試 PR）
-- [ ] 2.3 確認建置產出可在一般 Apache 靜態主機運作，驗證：在本地 Apache 容器中 E2E 測試全部通過（`scripts/test-apache.sh` 已驗證轉址、404 與標頭；待 Playwright E2E）
+- [x] 2.3 確認建置產出可在一般 Apache 靜態主機運作，驗證：在本地 Apache 容器中 E2E 測試全部通過（`npm run test:apache` 在本機 httpd:2.4 HTTPS 容器通過 22/22 項 Playwright 測試）
 
 ## 3. 轉址
 
 - [x] 3.1 由 `data/legacy-mapping.json` 產生 `_redirects`（全部 301）與 `.htaccess`，驗證：單元測試比對兩種產出的規則數與內容一致（`node --test tests/deploy.test.mjs` 通過，Apache 容器已實測 `/` 不迴圈且 `?pos=60` 保留）
-- [ ] 3.2 `Build/*`、`Build2/*`、`TemplateData/*` 轉到首頁，未知路徑由前端改回 `/`，驗證：E2E 測試請求這些路徑與 3 個隨機舊網址，最終都在首頁（Apache 容器已驗證 301 與 `404.html` 導回首頁；待 Playwright E2E）
-- [ ] 3.3 撰寫轉址自動測試（逐條檢查 301 與最終網址），驗證：在 preview 與 Apache 測試環境都通過（Apache 腳本已完成；待 preview 環境）
+- [ ] 3.2 `Build/*`、`Build2/*`、`TemplateData/*` 轉到首頁，未知路徑由前端改回 `/`，驗證：E2E 測試請求這些路徑與 3 個隨機舊網址，最終都在首頁（Apache HTTPS 已驗證 301 與最終網址；Pages 仍待受控 preview 驗證初始狀態碼）
+- [ ] 3.3 撰寫轉址自動測試（逐條檢查 301 與最終網址），驗證：在 preview 與 Apache 測試環境都通過（`e2e/apache.spec.mjs` 已在 Apache 逐條驗證 301、Location、最終 200 和瀏覽器網址，待 preview 環境）
 
 ## 4. 混合內容與安全標頭
 
 - [ ] 4.1 實作建置產出 `http://` 靜態掃描（排除已登錄的外連），驗證：加入一張 http 圖片的測試分支讓 CI 失敗（`scripts/scan-mixed-content.mjs`、單元測試與 CI 步驟已完成，目前 dist 0 個；待失敗測試 PR）
-- [ ] 4.2 E2E 收集主控台混合內容警告（首頁、2 校區、77 景點、全景），驗證：警告數 0
+- [x] 4.2 E2E 收集主控台混合內容警告（首頁、2 校區、77 景點、全景），驗證：警告數 0（本機 HTTPS Apache 驗證 77/77 景點及合成全景，主控台、CDP 混合內容事件與 HTTP 請求皆為 0。正式環境 AC3 尚未驗收）
 - [ ] 4.3 由 `deploy/headers.json` 產生 `_headers` 與 Apache `Header set`（CSP、HSTS），驗證：以 curl 檢查兩種環境的回應標頭相同（產生器、單元測試與 Apache 容器已驗證；待 Cloudflare preview）
 - [ ] 4.4 外連改用 https（可用者），其餘標註，並加每月排程重測，驗證：排程工作執行一次並產出報告（同一工作已由 PR 試跑並上傳報告，本機 31/35、GitHub 29/35 通過，兩張圖憑證結果不一致。待首次月排程驗收）
 
