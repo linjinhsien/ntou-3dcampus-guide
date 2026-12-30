@@ -62,7 +62,7 @@ npm run spots:review -- verify <校區> <pos> <經度> <緯度> <複核者>
 npm ci
 npm run dev                  # 開發伺服器
 npm run build                # 預覽建置 -> dist/（含未複核的 candidate 座標，不可公開部署）
-npm run build:release        # 發布建置：資料與建物需全部查證，否則失敗
+npm run build:release        # 發布建置：驗證景點、建物、全景素材、授權與熱點連結
 npm run validate:buildings   # campus-buildings.geojson 驗證
 npm run test:e2e             # Playwright（首次需 npx playwright install chromium）
 ```
@@ -84,3 +84,7 @@ PANO_PREVIEW=1 npm run build     # 僅限本機預覽；產出含全景，不可
 ```
 
 一般建置在 `gate0.json` 的 G0-1、G0-2 未通過前不含任何全景圖。
+
+`npm run build:release` 會忽略 `PANO_PREVIEW=1`，執行 `npm run validate:panoramas -- --release`，並要求 G0-1、G0-2 通過。缺少衍生圖或檔案與 manifest 的 SHA-256 不符時，發布建置失敗。
+
+重新執行 `npm run pano:build` 時，原圖內容改變會清除著作權人與授權範圍，並將遮蔽審核退回 `pending`。若只有衍生圖內容改變，保留原圖授權資料，重新審核遮蔽。校準角度 `northOffset` 須為大於等於 0 且小於 360 的有限數值。

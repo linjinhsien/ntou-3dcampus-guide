@@ -71,3 +71,17 @@ test('77 張全景都有拍攝年份標註', async ({ page }) => {
     await expect(page.locator('#pano-note'), properties.pos).toContainText('2019 年拍攝');
   }
 });
+
+test('切換校區時關閉全景並清除舊景點與分享參數', async ({ page }) => {
+  await fake(page);
+  await page.goto('/?pano=p12&lang=en');
+  await expect(page.locator('#pano-view canvas').first()).toBeVisible();
+  await page.click('#matsu');
+  await expect(page.locator('#pano')).toBeHidden();
+  await expect(page.locator('#pano-view canvas')).toHaveCount(0);
+  await expect(page.locator('#card')).toBeHidden();
+  await expect(page).toHaveURL('/?lang=en&campus=matsu');
+  await page.reload();
+  await expect(page.locator('#matsu')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#pano')).toBeHidden();
+});

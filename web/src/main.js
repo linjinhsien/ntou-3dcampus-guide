@@ -138,8 +138,7 @@ async function renderPano() {
 }
 
 function openPano(pos) {
-  state.pano = pos;
-  select(pos);
+  select(pos, true);
 }
 
 function updateUrl() {
@@ -154,7 +153,8 @@ function updateUrl() {
   history.replaceState(null, '', url);
 }
 
-function select(pos) {
+function select(pos, panorama = false) {
+  state.pano = panorama ? pos : null;
   state.campus = campusOf(byPos(pos).properties.campus);
   state.selected = pos;
   state.notice = state.notice === 'badSpot' ? null : state.notice;
@@ -196,6 +196,7 @@ async function start() {
     $(campus).addEventListener('click', () => {
       if (state.campus === campus) return;
       state.campus = campus;
+      state.pano = null;
       state.selected = null;
       if (state.notice === 'badSpot') state.notice = null;
       $('search').value = '';

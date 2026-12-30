@@ -36,18 +36,23 @@ for (const { pos, pano } of spots) {
       writeFileSync(`pano/derived/${pos}-${level}.webp`, out.data);
       derivatives[level] = { width: out.info.width, height: out.info.height, bytes: out.data.length, quality: out.quality, sha256: sha(out.data) };
     }
+    const sourceHash = sha(source);
     const old = previous.get(pos);
+    const sameSource = old?.source_sha256 === sourceHash;
+    const sameImages = sameSource && Object.keys(LEVELS).every(
+      level => old.derivatives?.[level]?.sha256 === derivatives[level].sha256
+    );
     previous.set(pos, {
       pos,
       source_url: pano.source_url,
-      source_sha256: sha(source),
+      source_sha256: sourceHash,
       source_width: meta.width,
       source_height: meta.height,
       year: 2019,
       device: 'Insta360 ONE',
-      rights_holder: old?.rights_holder ?? null,
-      license_scope: old?.license_scope ?? null,
-      masking_status: old?.masking_status ?? 'pending',
+      rights_holder: sameSource ? old.rights_holder ?? null : null,
+      license_scope: sameSource ? old.license_scope ?? null : null,
+      masking_status: sameImages ? old.masking_status ?? 'pending' : 'pending',
       derivatives,
     });
     console.log(pos, Object.values(derivatives).map((d) => `${Math.round(d.bytes / 1000)}KB@q${d.quality}`).join(' '));

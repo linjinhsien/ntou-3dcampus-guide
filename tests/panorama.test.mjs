@@ -49,3 +49,11 @@ test('熱點 yaw = 方位角 - northOffset', () => {
   assert.equal(Math.round(north.yaw), 270);
   assert.deepEqual(hotspots({ nodes: {}, edges: [['a', 'b']] }, spots, 'a'), []);
 });
+
+test('northOffset 只允許 [0, 360) 的有限數值', () => {
+  const errors = northOffset => validateLinks({ nodes: { a: { ...node, northOffset } }, edges: [] }, spots);
+  for (const angle of [0, 359.999]) assert.deepEqual(errors(angle), []);
+  for (const angle of [-1, 360, 361, NaN, Infinity, '90', null]) {
+    assert.deepEqual(errors(angle), [{ rule: 'invalid-north-offset', detail: 'a' }]);
+  }
+});

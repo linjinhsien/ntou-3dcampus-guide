@@ -21,7 +21,10 @@ export function validateLinks(links, spots, { release = false } = {}) {
   }
   for (const [pos, node] of Object.entries(links.nodes)) {
     if (!campusByPos.has(pos)) errors.push({ rule: 'unknown-node', detail: pos });
-    if (!Number.isFinite(node.northOffset) || !node.calibration || !node.calibrated_by) errors.push({ rule: 'incomplete-calibration', detail: pos });
+    if (!Number.isFinite(node.northOffset) || node.northOffset < 0 || node.northOffset >= 360) {
+      errors.push({ rule: 'invalid-north-offset', detail: pos });
+    }
+    if (!node.calibration || !node.calibrated_by) errors.push({ rule: 'incomplete-calibration', detail: pos });
     if (node.checked_by && node.checked_by === node.calibrated_by) errors.push({ rule: 'same-checker', detail: pos });
   }
   if (!release) return errors;
