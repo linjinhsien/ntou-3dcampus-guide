@@ -1,0 +1,500 @@
+{
+  "links": [
+    {
+      "kind": "map",
+      "legacy_url": "http://www.oga.ntou.edu.tw/wp-content/uploads/2019/08/%E6%96%B0%E5%9C%B0%E5%9C%96-2.jpg",
+      "url": "https://www.oga.ntou.edu.tw/wp-content/uploads/2019/08/%E6%96%B0%E5%9C%B0%E5%9C%96-2.jpg",
+      "sources": [
+        "index.html:43",
+        "index.html:645",
+        "index2.html:617"
+      ],
+      "legacy_https_status": 200,
+      "note": "舊圖僅供查核，未取得授權，不納入網站",
+      "name": "舊站中文地圖",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "map",
+      "legacy_url": "http://www.oga.ntou.edu.tw/wp-content/uploads/2019/08/map_layout_20190730_EG.jpg",
+      "url": "https://www.oga.ntou.edu.tw/wp-content/uploads/2019/08/map_layout_20190730_EG.jpg",
+      "sources": [
+        "index.html:45"
+      ],
+      "legacy_https_status": 200,
+      "note": "舊圖僅供查核，未取得授權，不納入網站",
+      "name": "舊站英文地圖",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.dbb.ntou.edu.tw/bin/home.php",
+      "url": "https://dbb.ntou.edu.tw/",
+      "sources": [
+        "index.html:540",
+        "index2.html:512"
+      ],
+      "legacy_https_status": 503,
+      "name": "生命科學暨生物科技學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.ios.ntou.edu.tw/",
+      "url": "https://www.ios.ntou.edu.tw/",
+      "sources": [
+        "index.html:543",
+        "index2.html:515"
+      ],
+      "legacy_https_status": 503,
+      "note": "舊站網址待校方確認，暫不提供外連",
+      "name": null,
+      "checked_on": "2026-12-30",
+      "status": 503,
+      "https_available": null
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.imb.ntou.edu.tw/bin/home.php",
+      "url": "https://imb.ntou.edu.tw/",
+      "sources": [
+        "index.html:546",
+        "index2.html:518"
+      ],
+      "legacy_https_status": 503,
+      "name": "海洋生物研究所",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.fs.ntou.edu.tw/bin/home.php",
+      "url": "https://fs.ntou.edu.tw/",
+      "sources": [
+        "index.html:549",
+        "index2.html:521"
+      ],
+      "legacy_https_status": null,
+      "name": "國立臺灣海洋大學食品科學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.me.ntou.edu.tw/",
+      "url": "https://me.ntou.edu.tw/",
+      "sources": [
+        "index.html:552",
+        "index2.html:524"
+      ],
+      "legacy_https_status": 503,
+      "name": "機械與機電工程學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.mmd.ntou.edu.tw/",
+      "url": "https://mmd.ntou.edu.tw/",
+      "sources": [
+        "index.html:555",
+        "index2.html:527"
+      ],
+      "legacy_https_status": 503,
+      "name": "商船學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.dme.ntou.edu.tw/",
+      "url": "https://dme.ntou.edu.tw/",
+      "sources": [
+        "index.html:558",
+        "index2.html:530"
+      ],
+      "legacy_https_status": 503,
+      "name": "輪機工程學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.cnce.ntou.edu.tw/bin/home.php",
+      "url": "https://cnce.ntou.edu.tw/",
+      "sources": [
+        "index.html:561",
+        "index2.html:533"
+      ],
+      "legacy_https_status": null,
+      "name": "國立臺灣海洋大學通訊與導航工程學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.dstm.ntou.edu.tw/bin/home.php",
+      "url": "https://dstm.ntou.edu.tw/",
+      "sources": [
+        "index.html:564",
+        "index2.html:536"
+      ],
+      "legacy_https_status": 503,
+      "name": "航運管理學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.ils.ntou.edu.tw/",
+      "url": "https://ils.ntou.edu.tw/",
+      "sources": [
+        "index.html:567",
+        "index2.html:539"
+      ],
+      "legacy_https_status": 503,
+      "name": "海洋法律研究所",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://dotm.ntou.edu.tw/bin/home.php",
+      "url": "https://dotm.ntou.edu.tw/",
+      "sources": [
+        "index.html:570",
+        "index2.html:542"
+      ],
+      "legacy_https_status": 404,
+      "name": "海洋觀光管理學士學位學程(學系)",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.dolp.ntou.edu.tw/bin/home.php",
+      "url": "https://dolp.ntou.edu.tw/",
+      "sources": [
+        "index.html:573",
+        "index2.html:545"
+      ],
+      "legacy_https_status": 503,
+      "name": "海洋法政學士學位學程(系)",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.gpop.ntou.edu.tw/bin/home.php",
+      "url": "https://gpop.ntou.edu.tw/",
+      "sources": [
+        "index.html:576",
+        "index2.html:548"
+      ],
+      "legacy_https_status": 503,
+      "name": "海洋政策碩士學位學程(研究所)",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.oom.ntou.edu.tw/",
+      "url": "https://oom.ntou.edu.tw/",
+      "sources": [
+        "index.html:579",
+        "index2.html:551"
+      ],
+      "legacy_https_status": null,
+      "name": "海洋經營管理學士學位學程",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "https://www.ntou.edu.tw/files/11-1000-996.php?Lang=zh-tw",
+      "url": "https://www.ntou.edu.tw/files/11-1000-996.php?Lang=zh-tw",
+      "sources": [
+        "index.html:582",
+        "index2.html:554"
+      ],
+      "legacy_https_status": 404,
+      "note": "舊站網址待校方確認，暫不提供外連",
+      "name": null,
+      "checked_on": "2026-12-30",
+      "status": 404,
+      "https_available": null
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://langiae.ntou.edu.tw/bin/home.php",
+      "url": "https://langiae.ntou.edu.tw/",
+      "sources": [
+        "index.html:585",
+        "index2.html:557"
+      ],
+      "legacy_https_status": 404,
+      "name": "國立臺灣海洋大學 應用英語研究所",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.edu.ntou.edu.tw/",
+      "url": "https://edu.ntou.edu.tw/",
+      "sources": [
+        "index.html:588",
+        "index2.html:560"
+      ],
+      "legacy_https_status": null,
+      "name": "國立臺灣海洋大學教育研究所",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://ccdi.ntou.edu.tw/bin/home.php",
+      "url": "https://ccdi.ntou.edu.tw/",
+      "sources": [
+        "index.html:591",
+        "index2.html:563"
+      ],
+      "legacy_https_status": 404,
+      "name": "海洋文創設計產業學士學位學程(系)",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.iae.ntou.edu.tw/",
+      "url": "https://iae.ntou.edu.tw/",
+      "sources": [
+        "index.html:594",
+        "index2.html:566"
+      ],
+      "legacy_https_status": 503,
+      "name": "應用經濟研究所 - 國立臺灣海洋大學應用經濟研究所全球資訊網",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.ifsrm.ntou.edu.tw/bin/home.php",
+      "url": "https://ifsrm.ntou.edu.tw/",
+      "sources": [
+        "index.html:597",
+        "index2.html:569"
+      ],
+      "legacy_https_status": null,
+      "name": "食品安全與風險管理研究所",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.imee.ntou.edu.tw/imece/index.php",
+      "url": "https://imee.ntou.edu.tw/",
+      "sources": [
+        "index.html:600",
+        "index2.html:572"
+      ],
+      "legacy_https_status": 503,
+      "name": "海洋環境與生態研究所",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.iag.ntou.edu.tw/bin/home.php",
+      "url": "https://www.iag.ntou.edu.tw/bin/home.php",
+      "sources": [
+        "index.html:603",
+        "index2.html:575"
+      ],
+      "legacy_https_status": 503,
+      "note": "舊站網址待校方確認，暫不提供外連",
+      "name": null,
+      "checked_on": "2026-12-30",
+      "status": 503,
+      "https_available": null
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://imarm.ntou.edu.tw/",
+      "url": "https://imarm.ntou.edu.tw/",
+      "sources": [
+        "index.html:606",
+        "index2.html:578"
+      ],
+      "legacy_https_status": 200,
+      "name": "海洋事務與資源管理研究所",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.mei.ntou.edu.tw/bin/home.php",
+      "url": "https://mei.ntou.edu.tw/",
+      "sources": [
+        "index.html:609",
+        "index2.html:581"
+      ],
+      "legacy_https_status": 503,
+      "name": "海洋環境資訊系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.fd.ntou.edu.tw/",
+      "url": "https://fd.ntou.edu.tw/",
+      "sources": [
+        "index.html:612",
+        "index2.html:584"
+      ],
+      "legacy_https_status": 503,
+      "name": "環境生物與漁業科學學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.aqua.ntou.edu.tw/tw/",
+      "url": "https://aqua.ntou.edu.tw/",
+      "sources": [
+        "index.html:615",
+        "index2.html:587"
+      ],
+      "legacy_https_status": 503,
+      "name": "國立臺灣海洋大學 水產養殖學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.hre.ntou.edu.tw/zh-tw/",
+      "url": "https://hreweb.ntou.edu.tw/",
+      "sources": [
+        "index.html:618",
+        "index2.html:590"
+      ],
+      "legacy_https_status": 503,
+      "name": "HRE,NTOU / 河海工程學系, 國立臺灣海洋大學",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.se.ntou.edu.tw/",
+      "url": "https://se.ntou.edu.tw/",
+      "sources": [
+        "index.html:621",
+        "index2.html:593"
+      ],
+      "legacy_https_status": 503,
+      "name": "系統工程暨造船學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.ee.ntou.edu.tw/",
+      "url": "https://ee.ntou.edu.tw/",
+      "sources": [
+        "index.html:624",
+        "index2.html:596"
+      ],
+      "legacy_https_status": null,
+      "name": "電機工程學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "https://www.cse.ntou.edu.tw/",
+      "url": "https://cse.ntou.edu.tw/",
+      "sources": [
+        "index.html:627",
+        "index2.html:599"
+      ],
+      "legacy_https_status": 503,
+      "name": "資訊工程學系",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "https://www.ntou.edu.tw/files/11-1000-97.php?Lang=zh-tw",
+      "url": "https://www.ntou.edu.tw/files/11-1000-97.php?Lang=zh-tw",
+      "sources": [
+        "index.html:630",
+        "index2.html:602"
+      ],
+      "legacy_https_status": 404,
+      "note": "舊站網址待校方確認，暫不提供外連",
+      "name": null,
+      "checked_on": "2026-12-30",
+      "status": 404,
+      "https_available": null
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://li.ntou.edu.tw/",
+      "url": "https://li.ntou.edu.tw/",
+      "sources": [
+        "index.html:633",
+        "index2.html:605"
+      ],
+      "legacy_https_status": 200,
+      "name": "圖書暨資訊處",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    },
+    {
+      "kind": "site",
+      "legacy_url": "http://www.tlo.ntou.edu.tw/",
+      "url": "https://tlo.ntou.edu.tw/",
+      "sources": [
+        "index.html:636",
+        "index2.html:608"
+      ],
+      "legacy_https_status": 503,
+      "name": "國立臺灣海洋大學產學營運總中心",
+      "checked_on": "2026-12-30",
+      "status": 200,
+      "https_available": true
+    }
+  ]
+}

@@ -9,3 +9,4 @@ playwright-report/
 .lighthouseci/
 pano/
 web/public/pano/
+/external-links-report.json

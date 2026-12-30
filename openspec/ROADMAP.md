@@ -140,12 +140,12 @@ spec、design、文案與資料中所有來自外部的事實（校區建築樓�
 | F-11 | 馬祖校區地址（連江縣北竿鄉坂里村 59 號）與座標 | change 1、4 | 已查證（2026-12-30，高） | 見 `docs/fact-check/add-spot-data-layer.md`（`matsu.ntou.edu.tw`、`bmb.ntou.edu.tw`、OSM `way/237174204`） |
 | F-12 | 77 個景點介紹文案引用的事實（建物年份、用途、系所） | change 1 | 待查證（逐點） | 官網或校方確認，記錄在文案 PR |
 | F-13 | OSM 資料（ODbL）衍生資料庫的署名與分享要求 | change 2 | 待查證 | https://www.openstreetmap.org/copyright 與 ODbL 全文 |
-| F-14 | Cloudflare Pages preview 部署的存取控制方式（Access） | change 5 | 待查證 | Cloudflare 官方文件 |
+| F-14 | Cloudflare Pages preview 部署的存取控制方式（Access） | change 5 | 已查證，僅保護預覽網址（2026-12-30） | [查核紀錄](../docs/fact-check/add-deploy-and-legacy-redirect.md) |
 | F-15 | `_redirects` 預設狀態碼 302（需明寫 301）；不支援依 query 參數比對；不支援 404/410 等非轉址狀態碼；轉址優先於靜態檔案 | change 5 | 已查證（2026-12-30，高） | https://developers.cloudflare.com/pages/configuration/redirects/ |
 | F-16 | Pages 會把 `/x.html` 轉到 `/x`；找不到檔案且無根目錄 `404.html` 時退回根 `index.html`（SPA fallback） | change 5 | 已查證（2026-12-30，高） | https://developers.cloudflare.com/pages/configuration/serving-pages/ |
-| F-17 | 子網域（ntou.edu.tw 的 DNS 不在 Cloudflare）以 CNAME 綁定 Pages 自訂網域的步驟與驗證方式 | change 5 | 待查證 | Cloudflare Pages custom domains 官方文件 |
-| F-18 | 舊站約 30 個系所 `http://` 外連目前是否支援 https | change 5 | 待查證（逐一以 curl 檢查並記錄日期） | 實測結果 |
-| F-19 | 舊站地圖圖片 `www.oga.ntou.edu.tw/.../新地圖-2.jpg`、`map_layout_20190730_EG.jpg` 的 https 版本是否可用與授權 | change 5 | 部分查證（2026-12-30：https 第一張回 HTTP 200，第二張未取得回應，需重測） | 實測結果 + G0-3 |
+| F-17 | 子網域（ntou.edu.tw 的 DNS 不在 Cloudflare）以 CNAME 綁定 Pages 自訂網域的步驟與驗證方式 | change 5 | 已查證，先於 Pages 登錄再設定 CNAME（2026-12-30） | [查核紀錄](../docs/fact-check/add-deploy-and-legacy-redirect.md) |
+| F-18 | 舊站約 30 個系所 `http://` 外連目前是否支援 https | change 5 | 已檢查 33 個入口，29 個可用，4 個待確認（2026-12-30） | [查核紀錄](../docs/fact-check/add-deploy-and-legacy-redirect.md) |
+| F-19 | 舊站地圖圖片 `www.oga.ntou.edu.tw/.../新地圖-2.jpg`、`map_layout_20190730_EG.jpg` 的 https 版本是否可用與授權 | change 5 | 兩圖皆回 200，授權待 G0-3（2026-12-30） | [查核紀錄](../docs/fact-check/add-deploy-and-legacy-redirect.md) |
 
 ## 6. 不在範圍內（整個專案）
 
