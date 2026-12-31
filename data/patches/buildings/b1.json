@@ -1,0 +1,171 @@
+{
+  "group": "b1",
+  "generated_on": "2026-12-31",
+  "entries": [
+    {
+      "osm_id": "way/367832849",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [
+        {
+          "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+          "quote": "電機2館(EE2)電話分機",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+          "quote": "吳宗達 6251 EE2-632",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "查無總樓層，只有下限線索：電機系官方「電機2館(EE2)電話分機」表列出教室、實驗室與教師研究室，房號為 B01/B03（地下）、107…、2xx、3xx、4xx、5xx、6xx，最高為 EE2-632（6 樓），表中無 7xx。此僅能證明地上至少 6 層，未能排除 7 樓以上或確認地上總樓層數；依 docs/fact-check/building-levels-todo.md 規則維持 null，待現場或向總務處確認。OSM 曾被改成 20 層，已排除不採用。"
+    },
+    {
+      "osm_id": "way/603542079",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [
+        {
+          "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+          "quote": "電機1館(EE1)電話分機",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+          "quote": "許益捷 6218 EE1-610",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "查無總樓層，只有下限線索：同一官方頁「電機1館(EE1)電話分機」列出 EE1 的教室、實驗室、機房與教師研究室，房號 101～620，最高為 6 樓（EE1-610、實驗室 620），無 7xx。此僅能證明地上至少 6 層，未能排除 7 樓以上或確認地上總樓層數；依 docs/fact-check/building-levels-todo.md 規則維持 null，待現場或向總務處確認。另 106-1 行政會議紀錄提及「電機 1 館 5、6 樓陽台」（前人已查，未重新核對原文），僅作旁證。"
+    },
+    {
+      "osm_id": "way/367832850",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "查無總樓層。已查：ce.ntou.edu.tw（工學院）首頁與地理位置頁（p/412-1056-7469）只寫「工學院館」無樓層；總務處清潔表（ga.ntou.edu.tw/p/412-1015-7381）只寫「工學院：各樓層男、女廁所」；飲水機表列「工學館 B1」（僅 B1，非總樓層）；水質檢驗報告採樣點「工學院B1」。關鍵字：工學院館、工學館、樓、地上、地下。總務處房屋表（114R-02）列建號 491-39 河工一館為 6 層，但無法確認是否對應本多邊形（或鄰近 way/1495010199），不採用。需向營繕組取得使用執照或現場確認。"
+    },
+    {
+      "osm_id": "way/367832851",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "查無總樓層。已查：總務處清潔表只列「海工館：各樓層男、女廁所」；飲水機表列「海洋工程綜合實驗館 1台(1樓)」（僅 1 樓）；se.ntou.edu.tw 與 ce.ntou.edu.tw 的研究中心頁未寫樓層。關鍵字：海工館、海洋工程綜合試驗館／實驗館、樓、層。需現場確認。"
+    },
+    {
+      "osm_id": "way/367832853",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "官方來源互相矛盾，依規則不填。(1) 延平水下科技中心「大型空蝕水槽簡介」（https://se.ntou.edu.tw/p/405-1058-69347,c8037.php?Lang=zh-tw）寫「實驗室本體為地下兩層、地面四層之建築物」；(2) 總務處清潔表（https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw）項次二七「水下噪音暨流體動力中心(地下二層、地上三層)」；飲水機表列「空蝕水槽 3樓」。兩者同屬 ntou.edu.tw，無法判定哪個正確（可能是計入或不計入頂部設備層，須現場確認）。"
+    },
+    {
+      "osm_id": "way/1488866463",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "查無。已查：se.ntou.edu.tw（系統工程暨造船學系，含應用聲學研究所）各頁、ce.ntou.edu.tw、總務處清潔表與飲水機表，皆未出現「聲學實驗中心」或「昭奎樓」的樓層資訊。關鍵字：聲學實驗中心、昭奎樓、應用聲學研究所、樓、層。需現場確認。"
+    },
+    {
+      "osm_id": "way/1488646510",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "查無總樓層，只有下限線索。me.ntou.edu.tw 官方頁：師資陣容（p/412-1057-7946）列「機械A館409」（何靖國）、「機械A館3215」等；研究(實驗)室（p/412-1057-7492）列 A101～A406，實驗室最高 A406。由此至少 4 層，但這些只是機械系自用空間，無法確定是否更高或有無其他單位使用，故不填。需現場確認。"
+    },
+    {
+      "osm_id": "way/367681568",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "查無總樓層，只有下限線索。圖書暨資訊處官網（li.ntou.edu.tw）寫「機械B館四樓(可從行政大樓進出)」；me.ntou.edu.tw 研究(實驗)室頁列 B121～B328，師資頁列「機械B館325-2」。由此至少 4 層，但未見樓頂資訊，故不填。本棟為「機械B館和圖資處」合併多邊形，高度可能不一，需現場確認。"
+    },
+    {
+      "osm_id": "way/367681567",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "查無總樓層，只有下限線索。mmd.ntou.edu.tw（商船學系）研究(實驗)室頁（p/412-1051-7492）列研究室 R205、R304、R406B、R504、R603、R706B，最高為 7 樓（R706B）；飲水機表列商船系館 2、5、6 樓。由此至少 7 層，但這是系內自用的部分房間，並非完整房號表，無法確定 7 樓即最高層，故不填。需現場確認。"
+    },
+    {
+      "osm_id": "way/367681565",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "查無。已查：mmd.ntou.edu.tw 儀器設備頁（p/412-1051-7494）只列「多功能操船模擬系統」等設備，未寫所在建物與樓層；總務處清潔表與飲水機表無此建物。關鍵字：操船模擬機室、多功能操船模擬系統、樓。需現場確認。"
+    },
+    {
+      "osm_id": "way/367681569",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "官方來源互相矛盾，依規則不填。(1) 總務處清潔表（https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw）項次四「延平技術大樓(一至十樓及地下室)」，飲水機表列 1、2、4、5、8、9、10 樓；(2) 共同教育中心公告（https://gec.ntou.edu.tw/p/404-1027-68300.php?Lang=zh-tw）寫「延平技術大樓11樓1102」。至少一處已有 11 樓房號，但清潔表只到 10 樓，無法判定地上為 10 或 11 層（或 11 樓為突出的頂層空間）。需現場確認。"
+    }
+  ]
+}
