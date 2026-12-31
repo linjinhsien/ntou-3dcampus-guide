@@ -20,6 +20,7 @@
     "validate:buildings": "node scripts/validate-buildings.mjs",
     "dev": "node scripts/prepare-web-data.mjs && vite",
     "build": "node scripts/prepare-web-data.mjs && vite build",
+    "build:pages:preview": "node scripts/build-pages-preview.mjs",
     "build:release": "npm run validate:data:release && node scripts/validate-buildings.mjs --release && npm run validate:panoramas -- --release && node scripts/prepare-web-data.mjs --release && vite build",
     "preview": "vite preview --port 4173 --strictPort",
     "test:e2e": "playwright test",

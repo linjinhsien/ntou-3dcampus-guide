@@ -14,6 +14,12 @@ node scripts/check-gate0.mjs --target=cloudflare   # 或 --target=on-campus
 
 `dist/` 為純靜態檔案，Cloudflare Pages 與一般 Apache 皆可直接使用。轉址與標頭只來自 [`data/legacy-mapping.json`](../data/legacy-mapping.json) 與 [`deploy/headers.json`](../deploy/headers.json)，兩種格式由同一個腳本產生。
 
+## Pages 離線預覽包
+
+執行 `npm run build:pages:preview`。只有命令成功時才使用 `.cache/pages-preview/` 的內容。此命令驗證草稿資料、建物、全景清單與連結，產生 Pages 轉址與標頭，再掃描混合內容。即使設定 `PANO_PREVIEW=1`，全景索引仍為空。輸出不含 Apache 的 `.htaccess`，也不覆寫 `dist/`。
+
+此命令供本機與 GitHub CI 驗收，會拒絕在 Cloudflare Pages 建置環境執行。離線檢查無法確認線上 Access、301 或安全標頭。預覽須先啟用存取控制，正式部署仍須通過 Gate 0。
+
 ## 閘門
 
 | 目標 | G0-4 | 其餘（G0-1~3、5~8） |

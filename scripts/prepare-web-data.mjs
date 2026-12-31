@@ -15,7 +15,8 @@ copyFileSync('data/links.json', `${out}/links.json`);
 const manifest = read('data/panorama-manifest.json');
 const release = process.argv.includes('--release');
 const localPreview = !release && process.env.PANO_PREVIEW === '1';
-const allowed = publishablePositions(manifest, read('gate0.json'), { localPreview });
+const allowed = !release && process.argv.includes('--no-panoramas') ? []
+  : publishablePositions(manifest, read('gate0.json'), { localPreview });
 rmSync('web/public/pano', { recursive: true, force: true });
 mkdirSync('web/public/pano', { recursive: true });
 if (release && allowed.length !== manifest.items.length) {

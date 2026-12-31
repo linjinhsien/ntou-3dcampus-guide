@@ -52,6 +52,9 @@ jobs:
       - name: Generate deploy files and scan mixed content
         run: npm run deploy:gen && npm run scan:mixed
 
+      - name: Verify offline Pages preview without panoramas
+        run: npm run build:pages:preview
+
       - name: Upload Lighthouse report
         if: always()
         uses: actions/upload-artifact@v4
