@@ -94,3 +94,12 @@ PANO_PREVIEW=1 npm run build     # 僅限本機預覽；產出含全景，不可
 執行 `npm run check:links`（需 curl），以 HTTPS GET 檢查 [35 個目標](data/external-links.json)，輸出 `external-links-report.json`。只跟隨 HTTPS 轉址。網頁須回傳 HTML，兩張舊地圖須回傳 JPEG。清單中的 `https_available: null` 表示尚未確認，禁止據此改回 HTTP。
 
 GitHub Actions 的 **External links** 每月 1 日 01:17 UTC 重測，也可手動執行。變更清單或檢查程式的 PR 會試跑同一工作。報告保留 60 天。個別失敗及清單日期超過 180 天會列入摘要並警告，全部失敗時工作失敗。重測不會覆寫人工查核日期，更新前請核對單位名稱與網址。詳見[查核紀錄](docs/fact-check/add-deploy-and-legacy-redirect.md)。
+
+## 定位工具
+
+安裝相依套件後執行 `npm run locator`，在同一台電腦開啟終端機列出的 `http://127.0.0.1:<port>`。按 Ctrl+C 停止。工具只在本機執行，底圖會向 OpenFreeMap 取圖，舊站原圖只在點擊連結後開啟。
+
+1. 選校區和景點，左側可拖曳本機 `pano/derived/<pos>-2k.webp` 全景。缺圖時用舊站原圖比對。橘色 OSM 候選只供參考。
+2. 在地圖點選實際拍攝位置，確認綠色落點，填寫定位者代號、方式及依據後儲存。校區外超過 30 公尺會被拒絕。
+3. 另一位複核者選取「待複核」景點，比對原座標、定位者與依據後輸入自己的代號確認。需要修正可選「重新定位」。已複核點重新儲存會撤銷複核。
+4. 「下一個未完成」在同校區循環尋找未複核景點。每次寫入 `data/spots.geojson` 前，原檔備份至 `.cache/spots-<時間戳>-<UUID>.geojson`。要復原時先停止工具，核對備份後再還原並執行 `npm run validate:data`。
