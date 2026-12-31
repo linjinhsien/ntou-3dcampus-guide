@@ -1,0 +1,164 @@
+{
+  "group": "b3",
+  "generated_on": "2026-12-31",
+  "entries": [
+    {
+      "osm_id": "way/367681578",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [
+        {
+          "url": "https://olife.ntou.edu.tw/?p=rd&n=1",
+          "quote": "第一餐廳(夢泉商場)",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ccdi.ntou.edu.tw/p/412-1066-85.php?Lang=zh-tw",
+          "quote": "北寧路2號夢泉商場三樓",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "2台(2、3樓)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "對應：官方餐飲資訊網（olife.ntou.edu.tw，總務處事務組）把「第一餐廳」與「夢泉商場」並列為同一處，景點 p02「第一餐廳(夢泉商場)」即此棟；海洋廳不在此棟（海洋廳屬會議中心 way/367681563，清潔範圍表「展示廳、海洋廳(一至四樓)」）。樓層：文創系聯絡頁地址寫「夢泉商場三樓」、飲水機表列第一餐廳 2、3 樓，只證明至少 3 層（下界），沒有任何官方頁寫出地上總樓層數，故維持 null。已試：ga.ntou.edu.tw 清潔範圍表與飲水機表、olife 全站商家頁（只寫所在地點，無樓層）、web 搜尋「第一餐廳 夢泉商場 樓／招標」均無總樓層。需現場確認。"
+    },
+    {
+      "osm_id": "way/367681573",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+          "quote": "體育室、游泳池：一樓男、女更衣室、二樓廁所",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "清潔範圍表只列一樓更衣室與二樓廁所，且「體育室、游泳池」合併一列，只能得知至少 2 層（下界），不是總樓層。體育室場館頁（peadmin.ntou.edu.tw 游泳池、場館租借）只有開放時間與收費，無樓層。飲水機表游泳池 1 台未標樓層。維持 null。需現場確認。"
+    },
+    {
+      "osm_id": "way/367900184",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+          "quote": "體育館新建大樓(一至三樓)",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/482215815.pdf",
+          "quote": "北寧 2 3 鋼筋混凝土 6.6 體育館(2 台)",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "4台(1~2樓各2台)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "來源衝突，不採用任何單一數字。來源 A（官方）：總務處清潔範圍表項次「體育館新建大樓(一至三樓)」，且總務處 114R-02 契約書房屋表建號 491-55「體育館」樓層數欄為 3（PDF 第 1 頁；以 pypdf 抽出的文字，欄位為「2 3 鋼筋混凝土」，其中 2 為門牌號、3 為樓層數）。來源 B（非官方，不可作為來源）：承造商世正開發頁面稱合建工程「地下1層、地上7層」，用途為「體育館及學生活動中心」，2006-01 完工，即一棟樓同時含兩種用途；官方清潔表另列「活動中心新建大樓(一至七樓及地下室)」。兩者矛盾處：若 OSM 兩個相鄰多邊形（兩者邊界相接，各約 55×45 m）其實是同一棟 7 層合建樓的兩翼，則體育館多邊形可能是 3 層低翼；若是兩棟獨立建物，則 3 層成立。官方資料沒有說明兩者關係，OSM hint 4 也與兩種說法都不符。傾向 3，但無法由官方資料證實對應此多邊形，依規定 null。官方只有下界：飲水機表體育館 1~2 樓。需現場確認兩個多邊形是否同一棟、各自地上層數。"
+    },
+    {
+      "osm_id": "way/367903052",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+          "quote": "活動中心新建大樓(一至七樓及地下室)",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://r022.ntou.edu.tw/var/file/23/1023/img/1091/323606962.pdf",
+          "quote": "地上三樓多功能展演廳",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "7台(B1~6樓各1台)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "來源衝突，不採用任何單一數字。來源 A（官方）：總務處清潔範圍表「活動中心新建大樓(一至七樓及地下室)」，飲水機表活動中心 B1~6 樓各 1 台（至少 6 層）。來源 B（官方）：學務處學生活動中心場地管理及借用規則第二條只列地下一樓、地上二樓、三樓的可借用場地，OSM hint 也是 3。B 講的是可借用空間，不是總樓層，與 A 不一定矛盾，但無法由此判定整棟層數。來源 C（非官方，不可作為來源）：世正開發稱「地下1層、地上7層」合建樓，用途為體育館及學生活動中心。清潔表「一至七樓」也未明載「地上七層」，且該表曾被以保守原則拒絕用於綜合一館。傾向 7，但無法由官方資料證實，且與相鄰體育館多邊形（way/367900184）是否同一棟未定，依規定 null。需現場確認。"
+    },
+    {
+      "osm_id": "way/1484287823",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "olife.ntou.edu.tw 商家頁「五南文化廣場」所在地點寫「宏廣書屋」，無樓層，景點 p18「五南書局」別名含五南文化廣場、海洋書坊。已試：olife 全站、ga.ntou.edu.tw 清潔範圍表與飲水機表、web 搜尋「海洋書坊／五南文化廣場 樓」，均無樓層資料。維持 null。需現場確認。"
+    },
+    {
+      "osm_id": "way/1002847587",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "位於游泳池西側（約 25.14892,121.77835；既有待查清單稱為男二舍旁的超商建物）。與 way/1498230143 是不同位置的兩家，請勿混用。官方餐飲資訊網只提到「統一超商 海大商城」、圖書館 1 樓「7-ELEVEN X8 無人商店」與留言「夢泉7-11」，均未標樓層，也無法對應到此多邊形。已試：olife.ntou.edu.tw、ga.ntou.edu.tw 兩張表、web 搜尋，均無樓層。觀察（非來源）：外框約 23×22 m，可能是單層，但不得填 levels。維持 null，需現場確認。"
+    },
+    {
+      "osm_id": "way/1498230143",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "位於綜合二館／五南文化廣場一帶（約 25.15019,121.77534），外框約 13×13 m，與 way/1002847587 是不同位置的兩家。官方資料未標此處樓層，也無法判定它是「夢泉7-11」、統一超商海大商城或其他店。已試：olife.ntou.edu.tw、ga.ntou.edu.tw 兩張表、web 搜尋，均無樓層。觀察（非來源）：外框小，可能是單層，但不得填 levels。維持 null，需現場確認。"
+    },
+    {
+      "osm_id": "way/1519743830",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "外框約 5×5 m，位於第一餐廳 FRB 多邊形的邊緣（約 25.14899,121.77528）。ga.ntou.edu.tw 清潔範圍表與飲水機表、olife.ntou.edu.tw 均無此廁所的資料。觀察（非來源）：外框小，可能是單層附屬廁所，但不得填 levels。維持 null，需現場確認。"
+    }
+  ]
+}
