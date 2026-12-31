@@ -40,6 +40,7 @@
 
 - **校外納入 `way/1495014006`（木蘭海洋海事教育大樓／Mulan Maritime Education Building）**：中心位於 `relation/5473923` 邊界外（中正路 613 巷與 621 巷之間，`lat=[25.151338, 25.151794], lng=[121.771439, 121.771927]`，1,269 m²），但列於海大官方基隆主校區地圖 #54；學務處官網明載「地下 1 層、地上 7 層」（<https://stu.ntou.edu.tw/p/404-1023-97417.php?Lang=zh-tw>），已顯式納入 `data/campus-buildings.geojson`（基隆第 57 棟，總計 **64 棟**；`osm_levels_hint: 6`、`levels: 7`）。
 - **校外設施點位 `node/12309892859`／`node/12309892863`（第五宿舍／國際學生宿舍）**：基隆市中正區祥豐街 277 號及 279 號（`25.144343, 121.766475` / `25.144398, 121.766471`），學務處官網明載「地面一到五層樓的獨棟建築物」（<https://stu.ntou.edu.tw/p/404-1023-45219.php?Lang=zh-tw>）。因目前 OSM 尚無該棟 `way["building"]` 多邊形，依規範不捏造假多邊形，改以獨立的純 OSM ODbL 門牌點位檔 `data/campus-facilities.geojson` 呈現，待日後 OSM 補繪多邊形後再移入 `campus-buildings.geojson`。
+  - **更新（2026-12-31）**：應使用者要求，已在 `campus-buildings.geojson` 以 `osm_id: estimate/keelung-dorm5` 新增**估計外形**（`footprint_source: estimated`，約 14×11 m 矩形，以兩個門牌點中點為中心，非實測、非 OSM 多邊形）擠出 5 層。原門牌點檔保留，但同名時不再另畫點與標籤。OSM 補繪後應改用該 way 並刪除估計 Feature。
 - `way/1488866466`（`機械與工程學系系館`，`building=yes`）：中心 `[121.773226, 25.151390]` 位於北寧路北側、`relation/5473923` 邊界外，**未納入**。
 - `way/367832849`（`電機二館`）：OSM 歷史紀錄顯示 `NoHead001` 於 2026-04-01（`changeset/180714229`）至 2026-05-22（`changeset/183017461`）將 `building:levels` 依序改為 `6 → 7 → 100 → 20`，明顯不可信，已在 `data/campus-buildings.geojson` 維持 `levels: null` 與 `osm_levels_hint: null`。
 

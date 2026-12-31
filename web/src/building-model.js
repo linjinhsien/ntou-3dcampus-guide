@@ -3,13 +3,19 @@ export const METERS_PER_LEVEL = 3.5;
 export const LABEL_DEDUP_METERS = 25;
 // 缺樓層資料的建物以此預設層數擠出，只供顯示，不得寫回 data 的 levels。
 export const DEFAULT_UNKNOWN_LEVELS = 3;
-export const COLORS = { verified: '#8fb3c9', 'lower-bound': '#d9b86c', 'unknown-default': '#c58fd6', pier: '#9fc3d1' };
+export const COLORS = { verified: '#8fb3c9', 'lower-bound': '#d9b86c', 'unknown-default': '#c58fd6', pier: '#9fc3d1', minor: '#b8b8c0', underground: '#0b3a8c' };
+// 地下設施（例：空蝕水槽）的亮青邊框與水紋線色。
+export const WATER_EDGE = '#22e5ff';
 
 const hasLevels = (p) => p.levels !== null && p.levels !== undefined;
 const validMin = (n) => Number.isInteger(n) && n >= 1 && n <= 15;
 
 export function classifyBuilding(props) {
   if (props.kind === 'pier') return 'pier';
+  // 廁所等附屬設施與疑似誤標的多邊形：只畫平面，不擠出，也不以預設高度示意。
+  if (props.kind === 'minor') return 'minor';
+  // 地下設施：地上層數照常擠出，另以深藍半透明與亮青水紋邊框標示其地下部分（underground_levels）。
+  if (hasLevels(props) && Number.isInteger(props.underground_levels) && props.underground_levels > 0) return 'underground';
   if (hasLevels(props)) return 'verified';
   if (validMin(props.levels_min)) return 'lower-bound';
   return 'unknown-default';
@@ -17,9 +23,9 @@ export function classifyBuilding(props) {
 
 export function renderHeightMeters(props) {
   const kind = classifyBuilding(props);
-  if (kind === 'pier') return 0;
+  if (kind === 'pier' || kind === 'minor') return 0;
   if (typeof props.height_m === 'number' && Number.isFinite(props.height_m)) return props.height_m;
-  if (kind === 'verified') return props.levels * METERS_PER_LEVEL;
+  if (kind === 'verified' || kind === 'underground') return props.levels * METERS_PER_LEVEL;
   if (kind === 'lower-bound') return props.levels_min * METERS_PER_LEVEL;
   return DEFAULT_UNKNOWN_LEVELS * METERS_PER_LEVEL;
 }
@@ -102,6 +108,8 @@ export function buildingLabelData(buildingsData, facilities, viewFeatures, campu
     if (f.geometry?.coordinates) spotCoords.push(f.geometry.coordinates);
   }
   const features = [];
+  // 已有建物多邊形的設施點不再另畫點與標籤，避免同名重複。
+  const polygonNames = new Set((buildingsData.features ?? []).filter((f) => f.properties.campus === campus).map((f) => f.properties.name_zh));
   for (const f of buildingsData.features ?? []) {
     const p = f.properties;
     if (p.campus !== campus || (!p.name_zh && !p.name_en)) continue;
@@ -129,7 +137,7 @@ export function buildingLabelData(buildingsData, facilities, viewFeatures, campu
   }
   for (const f of facilities.features ?? []) {
     const p = f.properties;
-    if (p.campus !== campus) continue;
+    if (p.campus !== campus || polygonNames.has(p.name_zh)) continue;
     features.push({
       type: 'Feature',
       geometry: f.geometry,

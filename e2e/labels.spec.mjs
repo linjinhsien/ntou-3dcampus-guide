@@ -174,7 +174,7 @@ test.describe('假資料：下限樓層與碼頭', () => {
     expect(px.empty, `empty ${px.empty}`).not.toEqual(px.pier);
   });
 
-  test('圖例：預設收合，展開後四種說明；中英文；375px 不遮住導覽控制', async ({ page }) => {
+  test('圖例：預設收合，展開後各類說明；中英文；375px 不遮住導覽控制', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 740 });
     await open(page, '&campus=keelung');
     const legend = page.locator('#legend');
@@ -183,7 +183,7 @@ test.describe('假資料：下限樓層與碼頭', () => {
     await expect(legend.locator('li').first()).toBeHidden();
     await expect(legend.locator('summary')).toHaveText('圖例');
     await legend.locator('summary').click();
-    await expect(legend.locator('li')).toHaveText(['已查證樓層', '至少 N 層（實際可能更高）', '樓層未查證（以預設高度示意，非實際）', '碼頭／水上平台（平面）']);
+    await expect(legend.locator('li')).toHaveText(['已查證樓層', '至少 N 層（實際可能更高）', '樓層未查證（以預設高度示意，非實際）', '碼頭／水上平台（平面）', '廁所等附屬設施（平面，不擠出）', '地下設施：空蝕水槽（地下2層，地上4層）']);
     const box = await legend.boundingBox();
     const nav = await page.locator('.maplibregl-ctrl-top-right').boundingBox();
     expect(box.x).toBeGreaterThanOrEqual(0);
@@ -191,7 +191,7 @@ test.describe('假資料：下限樓層與碼頭', () => {
     await page.screenshot({ path: 'docs/screenshots/legend-375-zh.png' });
     await page.click('#lang');
     await expect(legend.locator('summary')).toHaveText('Legend');
-    await expect(legend.locator('li')).toHaveText(['Verified floors', 'At least N floors (may be taller)', 'Floors unverified (default height, illustrative)', 'Pier / floating platform (flat)']);
+    await expect(legend.locator('li')).toHaveText(['Verified floors', 'At least N floors (may be taller)', 'Floors unverified (default height, illustrative)', 'Pier / floating platform (flat)', 'Restrooms and minor structures (flat)', 'Underground facility: Cavitation Tunnel (2 floors below ground, 4 above)']);
     await page.screenshot({ path: 'docs/screenshots/legend-375-en.png' });
   });
 
