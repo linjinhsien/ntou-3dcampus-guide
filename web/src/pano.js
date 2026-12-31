@@ -11,7 +11,7 @@ function maxTextureSize() {
   return gl ? gl.getParameter(gl.MAX_TEXTURE_SIZE) : 0;
 }
 
-export function openPanorama({ container, pos, caption, links, nameOf, onLink, onError }) {
+export function openPanorama({ container, pos, caption, links, nameOf, onLink, onError, preloaded2k }) {
   const url = (level) => `./pano/${pos}-${level}.webp`;
   const viewer = new Viewer({
     container,
@@ -33,9 +33,14 @@ export function openPanorama({ container, pos, caption, links, nameOf, onLink, o
   });
   viewer.getPlugin(MarkersPlugin).addEventListener('select-marker', ({ marker }) => onLink(marker.id));
   let destroyed = false;
+  let blobUrl;
   (async () => {
     try {
-      await viewer.setPanorama(url('2k'));
+      // preloaded2k：主程式與本區塊並行下載的 2k blob URL（Promise）；沒有時照舊請求。
+      const preloaded = await preloaded2k;
+      blobUrl = preloaded;
+      if (destroyed) { if (blobUrl) URL.revokeObjectURL(blobUrl); return; }
+      await viewer.setPanorama(preloaded ?? url('2k'));
       if (!destroyed && pick4k(maxTextureSize(), navigator.connection?.saveData)) {
         // 4k 升級失敗時保留 2k 畫面。
         await viewer.setPanorama(url('4k'), { showLoader: false, transition: false }).catch(() => {});
@@ -44,5 +49,5 @@ export function openPanorama({ container, pos, caption, links, nameOf, onLink, o
       if (!destroyed) onError();
     }
   })();
-  return { destroy() { destroyed = true; viewer.destroy(); } };
+  return { destroy() { destroyed = true; viewer.destroy(); if (blobUrl) URL.revokeObjectURL(blobUrl); } };
 }
