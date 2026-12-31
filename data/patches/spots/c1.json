@@ -17,12 +17,7 @@
     },
     {
       "pos": "p14",
-      "coordinates": [
-        121.773586,
-        25.150144
-      ],
-      "coord_status": "candidate",
-      "coord_source": "overpass-candidate",
+      "coordinates": null,
       "match": {
         "type": "way",
         "id": 1495028535,
@@ -46,8 +41,12 @@
           "checked_on": "2026-12-31"
         }
       ],
-      "confidence": "medium",
-      "note": "OSM 物件無名稱與 tag，對應全靠地圖位置推算（擬合殘差最大約 25 m，同區建物間距約 30 m）。全景 p14 能看到紅磚舊樓與路口，但沒有看到食安所招牌，未能獨立確認。ntou.edu.tw 導引頁寫「海事大樓113室」，與食安所自家官網「食安所館」不一致，位置請人確認。"
+      "confidence": "low",
+      "note": "【協調者降為 low，不套用】位置是以示意地圖擬合推算，對應的 OSM 建物無名稱，且與相鄰建物可能互換；官方來源亦有矛盾。仍列出推算座標（suggested_coordinates）供人用全景確認。原註記：OSM 物件無名稱與 tag，對應全靠地圖位置推算（擬合殘差最大約 25 m，同區建物間距約 30 m）。全景 p14 能看到紅磚舊樓與路口，但沒有看到食安所招牌，未能獨立確認。ntou.edu.tw 導引頁寫「海事大樓113室」，與食安所自家官網「食安所館」不一致，位置請人確認。",
+      "suggested_coordinates": [
+        121.773586,
+        25.150144
+      ]
     },
     {
       "pos": "g02",
@@ -87,12 +86,7 @@
     },
     {
       "pos": "p60",
-      "coordinates": [
-        121.773828,
-        25.149775
-      ],
-      "coord_status": "candidate",
-      "coord_source": "overpass-candidate",
+      "coordinates": null,
       "match": {
         "type": "way",
         "id": 1495029475,
@@ -111,8 +105,12 @@
           "checked_on": "2026-12-31"
         }
       ],
-      "confidence": "medium",
-      "note": "OSM 建物無名稱（41×39 m、2 層）。與 p55 校史博物館的候選建物（way/1495030738）是相鄰的兩棟，兩者有可能互換，請人以全景確認。全景 p60 的招牌未拍到。"
+      "confidence": "low",
+      "note": "【協調者降為 low，不套用】位置是以示意地圖擬合推算，對應的 OSM 建物無名稱，且與相鄰建物可能互換；官方來源亦有矛盾。仍列出推算座標（suggested_coordinates）供人用全景確認。原註記：OSM 建物無名稱（41×39 m、2 層）。與 p55 校史博物館的候選建物（way/1495030738）是相鄰的兩棟，兩者有可能互換，請人以全景確認。全景 p60 的招牌未拍到。",
+      "suggested_coordinates": [
+        121.773828,
+        25.149775
+      ]
     },
     {
       "pos": "p57",
@@ -129,12 +127,7 @@
     },
     {
       "pos": "p55",
-      "coordinates": [
-        121.774179,
-        25.149755
-      ],
-      "coord_status": "candidate",
-      "coord_source": "overpass-candidate",
+      "coordinates": null,
       "match": {
         "type": "way",
         "id": 1495030738,
@@ -153,8 +146,12 @@
           "checked_on": "2026-12-31"
         }
       ],
-      "confidence": "medium",
-      "note": "OSM 建物無名稱（28×31 m、2 層）。與 p60 的候選互為相鄰，請人以全景確認。全景 p55 的招牌字樣在畫面中偏小，是以辨識結果而非逐字讀出為準。"
+      "confidence": "low",
+      "note": "【協調者降為 low，不套用】位置是以示意地圖擬合推算，對應的 OSM 建物無名稱，且與相鄰建物可能互換；官方來源亦有矛盾。仍列出推算座標（suggested_coordinates）供人用全景確認。原註記：OSM 建物無名稱（28×31 m、2 層）。與 p60 的候選互為相鄰，請人以全景確認。全景 p55 的招牌字樣在畫面中偏小，是以辨識結果而非逐字讀出為準。",
+      "suggested_coordinates": [
+        121.774179,
+        25.149755
+      ]
     },
     {
       "pos": "p40",
@@ -167,7 +164,7 @@
       "match": {
         "type": "way",
         "id": 1495004812,
-        "name": "",
+        "name": "（OSM 無名稱：leisure=pitch, sport=beachvolleyball）",
         "method": "OSM leisure=pitch + sport=beachvolleyball + surface=sand，是濱海校區唯一的沙灘排球場物件；官方校園地圖 #59 沙灘排球場（B4）在 #57 壘球場與 #67 聲學實驗中心之間，OSM 聲學實驗中心（way/1488866463）緊鄰此場。全景 p40 為沙地與球網，背景為海堤與海面"
       },
       "evidence": [

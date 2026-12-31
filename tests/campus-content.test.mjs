@@ -44,10 +44,10 @@ test('30 筆雙語草稿已同步至 spots.geojson 為 draft、符合文案規�
   assert.equal(exported.features.filter(f => f.properties.desc_zh || f.properties.desc_en).length, 0);
 });
 
-test('樓層卡採嚴格雙向 1 對 1 對應（17 筆）並拒絕多景點共用同一棟建物', () => {
+test('樓層卡採嚴格雙向 1 對 1 對應（18 筆）並拒絕多景點共用同一棟建物', () => {
   const exported = sanitizeSpotsForPublicBuild(spots, buildings);
   const withBuilding = exported.features.filter(f => f.properties.building !== null);
-  assert.equal(withBuilding.length, 17);
+  assert.equal(withBuilding.length, 18);
 
   const get = pos => exported.features.find(f => f.properties.pos === pos).properties.building;
   // 精確同名
@@ -58,6 +58,8 @@ test('樓層卡採嚴格雙向 1 對 1 對應（17 筆）並拒絕多景點共�
   assert.equal(get('p24').levels, 7);
   assert.equal(get('p33').levels, 7);
   assert.equal(get('p01').levels, 5);
+  // 綜合一館：官方清潔分區表列「一至四樓」並有 401 室（medium，見 docs/fact-check/patch-b2.md）
+  assert.equal(get('p09').levels, 4);
 
   const copy = structuredClone(buildings);
   const find = pos => sanitizeSpotsForPublicBuild(spots, copy).features

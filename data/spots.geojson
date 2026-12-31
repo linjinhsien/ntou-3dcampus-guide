@@ -608,7 +608,13 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.772982,
+          25.150131
+        ]
+      },
       "properties": {
         "pos": "p69",
         "campus": "xiangfeng",
@@ -622,11 +628,11 @@
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p69.jpg",
           "id": "p69"
         },
-        "coord_status": "missing",
-        "coord_source": null,
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
         "coord_by": null,
         "coord_checked_by": null,
-        "coord_note": null,
+        "coord_note": "修補檔 c1：比對 OSM way/367832841「網球場」；方法：官方校園地圖 #48「排球場、網球場」（H3）為同一個編號、同一片場地；OSM 只標了 sport=tennis 的 pitch，排球場沒有獨立物件。全景 p69 為紅綠色硬地球場，後方為紅磚大樓；依據：https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg「48 排球場、網球場 H3」；候選座標，待人工依全景確認拍攝點",
         "desc_sources": [],
         "legacy": {
           "npc_tlabel": 48
@@ -973,7 +979,13 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.775425,
+          25.150336
+        ]
+      },
       "properties": {
         "pos": "p17",
         "campus": "beining",
@@ -987,11 +999,11 @@
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p17.jpg",
           "id": "p17"
         },
-        "coord_status": "missing",
-        "coord_source": null,
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
         "coord_by": null,
         "coord_checked_by": null,
-        "coord_note": null,
+        "coord_note": "修補檔 c2：比對 OSM relation/20275576「圖書館」；方法：OSM 名稱 圖書館（ref LIB）；官方校區平面圖 #3 圖書館 G3 位在綜合研究中心(#4)、宏廣書屋(#6)、郵局(#7)一帶，與該 relation 位置相符；全景 p17 為同一棟弧形混凝土建物。座標為 3 條 outer way 接成單一外環後的面積質心；依據：https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg「圖書館 (1樓 便利商店) G3」；候選座標，待人工依全景確認拍攝點",
         "desc_sources": [
           {
             "url": "https://r028.ntou.edu.tw/p/412-1029-6874.php?Lang=en",
@@ -1837,7 +1849,13 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.779121,
+          25.148669
+        ]
+      },
       "properties": {
         "pos": "p63",
         "campus": "beining",
@@ -1854,11 +1872,11 @@
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p63.jpg",
           "id": "p63"
         },
-        "coord_status": "missing",
-        "coord_source": null,
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
         "coord_by": null,
         "coord_checked_by": null,
-        "coord_note": null,
+        "coord_note": "修補檔 c2：比對 OSM way/367681576「男三女二舍」；方法：官方學務處頁面說明第二餐廳(湧泉商場)位於第四宿舍地下一樓；全景 p63 見「海大勇泉商場」招牌設在弧形宿舍入口。官方平面圖 #19 第四宿舍 D1，以圖例標記反推約 121.7793, 25.1487，最近的 OSM 宿舍是 男三女二舍（約 15 m），另一棟男二舍 way/367681574 在西側約 50 m；依據：https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=zh-tw「地下一樓設有第二餐廳(湧泉商場)」；候選座標，待人工依全景確認拍攝點",
         "desc_sources": [
           {
             "url": "https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=zh-tw",
@@ -1948,7 +1966,13 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.777256,
+          25.150796
+        ]
+      },
       "properties": {
         "pos": "p50",
         "campus": "beining",
@@ -1962,11 +1986,11 @@
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p50.jpg",
           "id": "p50"
         },
-        "coord_status": "missing",
-        "coord_source": null,
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
         "coord_by": null,
         "coord_checked_by": null,
-        "coord_note": null,
+        "coord_note": "修補檔 c2：比對 OSM way/367681582「（無名稱）leisure=pitch sport=basketball」；方法：OSM 校內唯一的 sport=basketball 球場；官方平面圖 #25 籃球場 E4 以標記反推為 121.77730, 25.15077，與該球場相距約 5 m；全景 p50 為多組籃框的紅藍球場，右側有鷹形雕塑，對應 OSM 的 朱銘「海鷗」雕塑 node/8405679191（121.776714, 25.150769）緊鄰此球場；依據：https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg「籃球場 E4」；候選座標，待人工依全景確認拍攝點",
         "desc_sources": [],
         "legacy": {
           "npc_tlabel": 25
@@ -1975,7 +1999,13 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.778299,
+          25.150461
+        ]
+      },
       "properties": {
         "pos": "p49",
         "campus": "beining",
@@ -1989,11 +2019,11 @@
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p49.jpg",
           "id": "p49"
         },
-        "coord_status": "missing",
-        "coord_source": null,
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
         "coord_by": null,
         "coord_checked_by": null,
-        "coord_note": null,
+        "coord_note": "修補檔 c2：比對 OSM relation/5475719「濱海運動場」；方法：OSM leisure=track 名稱 濱海運動場（ref SPF001）；官方平面圖 #24 運動場 D4 為橢圓田徑場，位置與其相符（標記擬合時作為錨點）；全景 p49 為人工草皮球場並有跑道環繞；依據：https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg「運動場 D4」；候選座標，待人工依全景確認拍攝點",
         "desc_sources": [
           {
             "url": "https://peadmin.ntou.edu.tw/p/412-1012-2897.php?Lang=zh-tw",
@@ -2127,7 +2157,13 @@
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.781664,
+          25.151078
+        ]
+      },
       "properties": {
         "pos": "p40",
         "campus": "binhai",
@@ -2141,11 +2177,11 @@
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p40.jpg",
           "id": "p40"
         },
-        "coord_status": "missing",
-        "coord_source": null,
+        "coord_status": "candidate",
+        "coord_source": "overpass-candidate",
         "coord_by": null,
         "coord_checked_by": null,
-        "coord_note": null,
+        "coord_note": "修補檔 c1：比對 OSM way/1495004812「（OSM 無名稱：leisure=pitch, sport=beachvolleyball）」；方法：OSM leisure=pitch + sport=beachvolleyball + surface=sand，是濱海校區唯一的沙灘排球場物件；官方校園地圖 #59 沙灘排球場（B4）在 #57 壘球場與 #67 聲學實驗中心之間，OSM 聲學實驗中心（way/1488866463）緊鄰此場。全景 p40 為沙地與球網，背景為海堤與海面；依據：https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg「59 沙灘排球場 B4」；候選座標，待人工依全景確認拍攝點",
         "desc_sources": [
           {
             "url": "https://mei.ntou.edu.tw/var/file/79/1079/img/629/606180283.pdf",

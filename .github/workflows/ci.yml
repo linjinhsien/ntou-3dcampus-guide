@@ -37,6 +37,9 @@ jobs:
       - name: Check dependency licenses
         run: npm run check:licenses
 
+      - name: Check data patches are valid and already applied
+        run: npm run patches:check
+
       - name: Validate panorama manifest and links (--draft)
         run: npm run validate:panoramas
 

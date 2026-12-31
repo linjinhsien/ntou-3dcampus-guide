@@ -43,7 +43,7 @@ export function validatePatch(patch, buildings, targetIds = TARGET_IDS) {
     if (seen.has(e.osm_id)) tag('duplicate');
     seen.add(e.osm_id);
     if (!(e.osm_id in buildings)) tag('unknown-building');
-    else if (buildings[e.osm_id] !== null) tag('already-named');
+    else if (buildings[e.osm_id] !== null && buildings[e.osm_id] !== e.name_zh) tag('already-named');
     for (const k of ['name_zh', 'name_en']) if (e[k] !== null && (typeof e[k] !== 'string' || !e[k].trim())) tag(`${k}-type`);
     if (!Array.isArray(e.name_evidence)) tag('name_evidence-type');
     if (!Array.isArray(e.evidence)) tag('evidence-type');
@@ -79,10 +79,15 @@ test('(a) 修補檔存在且結構符合 PATCH-FORMAT', () => {
   assert.deepEqual(errs, []);
 });
 
-test('(b) 9 個 osm_id 各出現一次、存在於建物檔且目前無名稱', () => {
+test('(b) 9 個 osm_id 各出現一次、存在於建物檔且無名稱或已套用本修補', () => {
   const p = load();
   assert.deepEqual(p.entries.map((e) => e.osm_id).sort(), [...TARGET_IDS].sort());
-  for (const id of TARGET_IDS) { assert.ok(id in buildings, id); assert.equal(buildings[id], null, id); }
+  for (const id of TARGET_IDS) {
+    assert.ok(id in buildings, id);
+    const entry = p.entries.find((e) => e.osm_id === id);
+    // 尚未套用為 null；已套用（apply-patches）則等於本條目的名稱。
+    assert.ok(buildings[id] === null || buildings[id] === entry.name_zh, id);
+  }
 });
 
 test('(c) 有名稱的條目具官方原文證據', () => {

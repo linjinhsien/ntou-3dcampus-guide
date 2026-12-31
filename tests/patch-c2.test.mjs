@@ -43,7 +43,13 @@ export function checkEntry(e, nullGeomPos, boundary) {
   return errs;
 }
 
-const nullSet = new Set(spots.filter((f) => f.geometry === null).map((f) => f.properties.pos));
+// 「尚未套用（geometry 為 null）」或「已套用本修補（座標等於條目座標）」的 pos。
+const entryByPos = new Map(patch.entries.map((e) => [e.pos, e]));
+const nullSet = new Set(spots.filter((f) => {
+  if (f.geometry === null) return true;
+  const e = entryByPos.get(f.properties.pos);
+  return Boolean(e) && JSON.stringify(f.geometry.coordinates) === JSON.stringify(e.coordinates);
+}).map((f) => f.properties.pos));
 const good = {
   pos: 'p17', coordinates: [121.775425, 25.150336], coord_status: 'candidate', coord_source: 'overpass-candidate',
   match: { type: 'relation', id: 20275576, name: '圖書館', method: 'x' },
@@ -53,11 +59,11 @@ const good = {
 const nullEntry = { pos: 'p34', coordinates: null, confidence: 'low', note: '已查 OSM 無對應物件' };
 
 // ---- 實際資料 ----
-test('(a) 10 個 pos 各一筆，且目前 geometry 為 null', () => {
+test('(a) 10 個 pos 各一筆，且 geometry 為 null 或已套用本修補', () => {
   assert.equal(patch.group, 'c2');
   assert.match(patch.generated_on, DATE);
   assert.deepEqual(patch.entries.map((e) => e.pos).sort(), [...POS].sort());
-  for (const p of POS) assert.ok(nullSet.has(p), `${p} 的 geometry 應為 null`);
+  for (const p of POS) assert.ok(nullSet.has(p), `${p} 的 geometry 應為 null 或已套用本修補`);
 });
 
 test('(b)(c)(d) 每一筆符合規則', () => {

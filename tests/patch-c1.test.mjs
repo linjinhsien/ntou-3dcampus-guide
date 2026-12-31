@@ -22,7 +22,10 @@ const nonEmpty = (s) => typeof s === 'string' && s.trim().length > 0;
 export function checkEntry(entry, ctx) {
   const errs = [];
   const { campus, boundary, currentGeometry } = ctx;
-  if (currentGeometry !== null) errs.push('spots.geojson geometry is not null');
+  // 尚未套用：geometry 為 null；已套用（apply-patches）：座標等於本條目的座標。
+  const applied = currentGeometry !== null && Array.isArray(entry.coordinates)
+    && JSON.stringify(currentGeometry.coordinates) === JSON.stringify(entry.coordinates);
+  if (currentGeometry !== null && !applied) errs.push('spots.geojson geometry is not null');
   if (!nonEmpty(entry.pos)) errs.push('pos missing');
   if ('coord_by' in entry) errs.push('coord_by must not appear');
   if ('coord_checked_by' in entry) errs.push('coord_checked_by must not appear');
@@ -89,7 +92,7 @@ function ctxFor(pos) {
 
 // ---------- real data ----------
 
-test('(a) 12 entries, one per pos, all currently geometry null', () => {
+test('(a) 12 entries, one per pos, geometry null or already applied', () => {
   const patch = loadPatch();
   assert.equal(patch.group, 'c1');
   assert.ok(isIsoDate(patch.generated_on));
@@ -97,7 +100,9 @@ test('(a) 12 entries, one per pos, all currently geometry null', () => {
   assert.deepEqual([...patch.entries.map((e) => e.pos)].sort(), [...POS_LIST].sort());
   for (const e of patch.entries) {
     assert.ok(spotByPos.has(e.pos), `${e.pos} exists in spots.geojson`);
-    assert.equal(spotByPos.get(e.pos).geometry, null, `${e.pos} geometry is null`);
+    const g = spotByPos.get(e.pos).geometry;
+    const applied = g !== null && JSON.stringify(g.coordinates) === JSON.stringify(e.coordinates);
+    assert.ok(g === null || applied, `${e.pos} geometry is null or already applied from this patch`);
   }
 });
 

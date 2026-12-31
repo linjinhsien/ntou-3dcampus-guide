@@ -2307,11 +2307,11 @@
     "campus": "keelung",
     "name_zh": "綜合一館",
     "name_en": null,
-    "levels": null,
+    "levels": 4,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },
@@ -2959,8 +2959,8 @@
    "properties": {
     "osm_id": "way/367832868",
     "campus": "keelung",
-    "name_zh": null,
-    "name_en": null,
+    "name_zh": "郵局",
+    "name_en": "Post Office",
     "levels": null,
     "height_m": null,
     "levels_source": null,
