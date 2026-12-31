@@ -28,6 +28,7 @@
 
 5.2–5.5 使用 README「每校區一個定位 PR」的 `spots:review` 指令。已由 `tests/review-spots.test.mjs` 驗證清單筆數、定位與獨立複核流程、錯誤時保留原檔。各校區仍以真實人工複核筆數驗收。
 
+- [x] 5.0 本機定位輔助工具 `tools/locator`，重用 spots:review 與 validate-data 的規則，驗證：單元測試涵蓋「同人複核被拒」「校區外座標被拒」「南竿座標被拒」，且 `npm test` 通過（tests/locator.test.mjs 三項通過，npm test 46/46 通過，操作截圖見 tools/locator/screenshots/）
 - [x] 5.1 以 Overpass 產生候選座標並標為 `candidate`，驗證：`--draft` 進度表顯示候選數（預期約 43/69；實測 2026-12-30 為 47/69：祥豐 19、北寧 21、濱海 7）
 - [ ] 5.2 祥豐 26 點人工定位與複核（一個 PR），驗證：`--draft` 顯示祥豐 26/26 verified
 - [ ] 5.3 北寧 31 點人工定位與複核（一個 PR），驗證：北寧 31/31 verified

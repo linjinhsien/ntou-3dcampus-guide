@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>景點定位工作台 · 海大</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><strong>海大　/　景點定位工作台</strong><span>僅限本機 · 人工複核</span></header>
+<main>
+<aside>
+<label>校區<select id="campus"></select></label>
+<p id="progress"></p>
+<button id="next">下一個未完成 ↓</button>
+<nav aria-label="校區景點"></nav>
+</aside>
+<article>
+<h1 id="title"></h1>
+<div class="views">
+<section><h2>01　比對全景</h2>
+<div id="photo"></div>
+<a id="original" target="_blank" rel="noreferrer">開啟舊站原圖 ↗</a>
+</section>
+<section><h2>02　確認拍攝位置 <button id="fit">校區全貌</button></h2>
+<div id="map"></div>
+<p id="legend">橘色為 OSM 候選，藍色為人工定位，綠色為新落點。</p>
+</section>
+</div>
+<div id="record"></div>
+<form id="place">
+<h2>儲存定位</h2>
+<output id="coords">請在地圖點選拍攝位置</output>
+<label>定位者代號<input name="actor" required autocomplete="off"></label>
+<label>定位方式<select name="source"><option value="manual-imagery">影像比對</option><option value="manual-survey">現場勘查</option></select></label>
+<label class="wide">定位依據<input name="note" required placeholder="例如路口、建築物及視線方向"></label>
+<button disabled>儲存定位</button>
+</form>
+<form id="verify" hidden>
+<h2>獨立複核</h2>
+<label>複核者代號<input name="actor" required autocomplete="off"></label>
+<button>確認原座標並複核</button><button type="button" id="adjust">重新定位</button>
+</form>
+<p id="message" role="status"></p>
+</article>
+</main>
+<script type="module" src="./app.js"></script>
+</body></html>
