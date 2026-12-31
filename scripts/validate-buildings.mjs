@@ -23,7 +23,8 @@ export function validateBuildings(collection, { release = false } = {}) {
       fail('affiliated-school');
     }
     if (p.levels === null) {
-      if (release) fail('missing-levels');
+      // kind: "pier"（小艇碼頭）為平面外形、不拉伸，免樓層（見 data/buildings-exclusions.md）。
+      if (release && p.kind !== 'pier') fail('missing-levels');
       continue;
     }
     if (!Number.isInteger(p.levels) || p.levels < 1) fail('invalid-levels');
