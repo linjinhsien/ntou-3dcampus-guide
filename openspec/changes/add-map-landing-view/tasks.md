@@ -3,18 +3,18 @@
 ## 1. Gate 0 前置確認與事實查證
 
 - [ ] 1.1 確認 G0-7（底圖條款）與 G0-8（ODbL 聲明）有負責人，驗證：ROADMAP.md §3 對應列已填負責人（阻擋：G0-7、G0-8 尚未指派負責人）
-- [ ] 1.2 以 Felo search 優先、其他 web search 備援，查證 F-09（免金鑰向量底圖服務的條款與署名文字），記錄於 `docs/fact-check/add-map-landing-view.md`，驗證：每個候選服務都有條款 URL、查核日期、信心等級（僅查證 OpenFreeMap；Protomaps、MapTiler 未查證）
+- [x] 1.2 以 Felo search 優先、其他 web search 備援，查證 F-09（免金鑰向量底圖服務的條款與署名文字），記錄於 `docs/fact-check/add-map-landing-view.md`，驗證：每個候選服務都有條款 URL、查核日期、信心等級（2026-12-31 補齊 Protomaps 自託管 PMTiles 與 MapTiler，加上既有 OpenFreeMap 共三者含條款 URL、署名、限額、F-01 25 MiB 關聯與比較表；選擇屬 G0-7 由人決定）
 - [x] 1.3 讀 MapLibre 官方 style spec 查證 F-08（`fill-extrusion` 屬性驅動高度），驗證：查證紀錄含官方文件 URL 與版本號
 - [x] 1.4 讀 OSM copyright 頁與 ODbL 全文查證 F-13（衍生資料庫的署名與分享義務），驗證：查證紀錄列出本專案需履行的義務清單
 - [ ] 1.5 確認 change 1 的 `spots.geojson` 已通過 `--release` 驗證，驗證：附上指令輸出（阻擋：`--release` 失敗，W1 人工定位 0/77 verified）
 
 ## 2. campus-buildings.geojson
 
-- [ ] 2.1 以 Overpass 匯出 relation/5473923 內 56 棟建物並保留 OSM ID，驗證：輸出 56 個 Feature（實測匯出 55 棟，與盤點的 56 棟不符，待複核）
+- [x] 2.1 以 Overpass 匯出 relation/5473923 內 56 棟建物並保留 OSM ID，驗證：輸出 56 個 Feature（2026-12-31 透過 OSM API 0.6 確認差異為 `relation/20275576` 圖書館於 2026-03-01 自 `way/367681558` 轉為 multipolygon 而遭僅查 `way["building"]` 之腳本遺漏；已補入 `data/campus-buildings.geojson`，現為 56 個 Feature，證據見 `data/buildings-exclusions.md`）
 - [x] 2.2 實作建物資料驗證（樓層必填、來源必填、禁用名稱清單、樓層上限、附中範圍排除），每條規則有失敗測試，驗證：測試全部通過
 - [x] 2.3 排除海大附中建物並記錄於 `data/buildings-exclusions.md`，驗證：每個排除項有 OSM ID 與理由
 - [x] 2.4 修正已知錯誤（電機二館樓層、「綜合2管」、「Amungus」），驗證：建物驗證無禁用名稱錯誤
-- [ ] 2.5 以 Felo search / web search 查證 F-10，為 44 棟缺樓層建物補值，並人工確認 12 棟既有值；查不到官方來源的以現場觀察補上並註明日期，驗證：建物驗證 56/56（或扣除排除數）有樓層與來源（阻擋：查無官方樓層來源，`levels` 全部為 null，需校舍清冊或現場觀察）
+- [ ] 2.5 以 Felo search / web search 查證 F-10，為 44 棟缺樓層建物補值，並人工確認 12 棟既有值；查不到官方來源的以現場觀察補上並註明日期，驗證：建物驗證 56/56（或扣除排除數）有樓層與來源（阻擋：2026-12-31 已查證並填入 16/56 棟地上總樓層數；尚餘 40/56 棟維持 `null`，含延平技術／沛華／大型空蝕水槽／體育館與活動中心衝突及電機二館錯誤歷史，詳見 `docs/fact-check/building-levels-todo.md`，須校舍清冊或現場觀察）
 - [x] 2.6 撰寫 `data/LICENSE-ODbL.md` 與資料說明，驗證：內容涵蓋 1.4 查到的全部義務
 
 ## 3. 地圖首屏
