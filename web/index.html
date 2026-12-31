@@ -7,8 +7,8 @@
   <link rel="icon" href="data:,">
   <title>海大校園導覽</title>
   <style>
-    /* 內嵌：不依賴任何 JS／CSS chunk，HTML 一到就能顯示。 */
-    #boot { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: #eaf2f6; color: #053a5f; font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+    /* 內嵌：不依賴任何 JS／CSS chunk，HTML 一到就能顯示。不設 z-index：只蓋住地圖，景點卡、搜尋結果、全景（z-index 2–4）仍在其上可操作。 */
+    #boot { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: #eaf2f6; color: #053a5f; font: 16px/1.5 system-ui, sans-serif; text-align: center; }
     #boot[hidden] { display: none; }
     #boot i { width: 40px; height: 40px; border: 4px solid #b9d3e0; border-top-color: #053a5f; border-radius: 50%; animation: boot-spin 0.9s linear infinite; }
     @keyframes boot-spin { to { transform: rotate(360deg); } }
