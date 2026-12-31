@@ -104,3 +104,11 @@ test('樓層卡可切換語言，未查證建物不沿用上一筆資訊', async
   await page.goto('/?spot=m02&lang=zh');
   await expect(page.locator('#card-desc')).toBeHidden();
 });
+
+test('底圖 style 載入失敗時顯示可見錯誤與重試，清單可用', async ({ page }) => {
+  await page.route('https://tiles.openfreemap.org/styles/liberty', (route) => route.abort());
+  await page.goto('/');
+  await expect(page.locator('#notice')).toContainText('地圖載入失敗');
+  await expect(page.locator('#map-retry')).toBeVisible();
+  await expect(page.locator('#list button').first()).toBeVisible();
+});
