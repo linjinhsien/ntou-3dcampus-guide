@@ -46,7 +46,38 @@ node scripts/apply-patches.mjs [--root <dir>] [--dry-run] [--strict]
 7. 命名只限目前 `name_zh` 為 `null` 的建物，且需有 `name_evidence`（格式同 evidence）。已有名稱者，修補值不同就拒絕，相同則略過。
 8. 一筆條目的任何部分違規，整筆拒絕，不做部分套用。
 
-套用時只改 `levels`、`levels_source`、`levels_checked_on`、`levels_source_url`，以及（符合條件時）`name_zh`、`name_en`。
+套用時只改 `levels`、`levels_source`、`levels_checked_on`、`levels_source_url`，以及（符合條件時）`name_zh`、`name_en`；下限修補改 5 個 `levels_min*` 欄位（見下）。
+
+### 下限修補（`levels_min`）
+
+條目含 `levels_min` 即視為下限修補：只表示「地上至少 N 層」，不是已查證樓層。資料欄位與渲染規則見 LEVELS-MIN-FORMAT。條目格式：
+
+```json
+{
+  "osm_id": "way/367832849",
+  "levels": null,
+  "levels_min": 6,
+  "levels_min_basis": "電機系官方分機表最高房號 EE2-632 → 地上至少 6 層",
+  "levels_min_source": "official",
+  "levels_min_source_url": "https://ee.ntou.edu.tw/…",
+  "levels_min_checked_on": "2026-12-31",
+  "evidence": [ { "url": "https://…", "quote": "原文", "checked_on": "2026-12-31" } ],
+  "confidence": "medium",
+  "note": "…"
+}
+```
+
+1. `levels` 必須為 `null`（與 `levels_min` 並存即拒絕）。`levels_min` 為 1~15 的整數。
+2. `levels_min_basis` 非空；`levels_min_checked_on` 為有效日期；`confidence` 為 `high` 或 `medium`。
+3. `levels_min_source: "official"`：`levels_min_source_url` 為 https 且網域屬 `ntou.edu.tw`（含子網域）或 `.gov.tw`；`evidence` 至少 1 筆，規則同建物規則 4。
+4. `levels_min_source: "survey"`：`levels_min_source_url` 必須為 `null`；必須有非空 `provided_by` 與有效日期 `provided_on`；`confidence` 最高 `medium`；`evidence` 可省略或為空，若有則逐筆檢查。`provided_by`、`provided_on` 只留在修補檔，不寫入主檔。
+5. `confidence: low` 略過，列入未解決。
+6. 目標已有 `levels`：拒絕。目標已有 `levels_min`：值相同則略過（冪等），值不同為衝突，拒絕並列出，不自動覆蓋（是否取較大者由人決定）。多個修補檔對同一棟提出不同 `levels_min` 也視為衝突，全部拒絕。
+7. 一般 `levels` 修補遇到已有 `levels_min` 的建物：`levels` 不小於下限則套用，並把 5 個 `levels_min*` 欄位清為 `null`（確切樓層取代下限，欄位保留、順序不變）；小於下限則視為衝突而拒絕。
+
+套用時寫入 5 個欄位：`levels_min`、`levels_min_basis`、`levels_min_source`、`levels_min_source_url`、`levels_min_checked_on`。欄位順序固定：新欄位插在 `levels_source_url` 之後、`osm_levels_hint` 之前（目標沒有 `osm_levels_hint` 時附加在最後）；已存在的欄位原地更新。摘要多一行「下限套用 N 筆」。
+
+`validate-buildings` 對主檔的規則：`levels_min` 只在 `levels` 為 null 時允許；沒有 `levels_min` 時其他 `levels_min_*` 只能是 null 或不存在；出現未定義的 `levels_min_*` 欄位即失敗；`kind` 只能是 `building` 或 `pier`。`--release` 仍要求每棟（`kind: "pier"` 除外）有 `levels`，所以只有下限的建物不會通過發布驗證。`--draft` 另輸出一行「已查證 N、下限 M、無資料 K」，碼頭單獨列出且不計入分母。
 
 ### 景點
 

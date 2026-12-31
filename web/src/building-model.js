@@ -1,0 +1,138 @@
+// 建物渲染的純函式：不得 import maplibre 或碰 DOM，才能用 node:test 測。
+export const METERS_PER_LEVEL = 3.5;
+export const LABEL_DEDUP_METERS = 25;
+export const COLORS = { verified: '#8fb3c9', 'lower-bound': '#d9b86c', flat: '#c9c9c9', pier: '#9fc3d1' };
+
+const hasLevels = (p) => p.levels !== null && p.levels !== undefined;
+const validMin = (n) => Number.isInteger(n) && n >= 1 && n <= 15;
+
+export function classifyBuilding(props) {
+  if (props.kind === 'pier') return 'pier';
+  if (hasLevels(props)) return 'verified';
+  if (validMin(props.levels_min)) return 'lower-bound';
+  return 'flat';
+}
+
+export function renderHeightMeters(props) {
+  const kind = classifyBuilding(props);
+  if (kind === 'pier') return 0;
+  if (typeof props.height_m === 'number' && Number.isFinite(props.height_m)) return props.height_m;
+  if (kind === 'verified') return props.levels * METERS_PER_LEVEL;
+  if (kind === 'lower-bound') return props.levels_min * METERS_PER_LEVEL;
+  return 0;
+}
+
+export function prepareBuildings(collection) {
+  return {
+    ...collection,
+    features: (collection.features ?? []).map((f) => ({
+      ...f,
+      properties: { ...f.properties, render_height_m: renderHeightMeters(f.properties), render_kind: classifyBuilding(f.properties) },
+    })),
+  };
+}
+
+// 標籤文字：lower-bound 附註「≥N 層」（英文「≥N F」），其餘不附註。缺目前語言名稱時退回另一語言。
+export function buildingLabelText(props, lang) {
+  const name = (lang === 'en' ? props.name_en || props.name_zh : props.name_zh || props.name_en) || '';
+  if (!name || classifyBuilding(props) !== 'lower-bound') return name;
+  return `${name}\n≥${props.levels_min} ${lang === 'en' ? 'F' : '層'}`;
+}
+
+export function buildingLabelField(lang) {
+  return lang === 'en'
+    ? ['coalesce', ['get', 'label_en'], ['get', 'label_zh'], '']
+    : ['coalesce', ['get', 'label_zh'], ['get', 'label_en'], ''];
+}
+
+export function buildingLabelSize(lang) {
+  return lang === 'en' ? 10 : 11;
+}
+
+export function ringCentroid(geometry) {
+  const ring = geometry.type === 'MultiPolygon' ? geometry.coordinates[0][0] : geometry.coordinates[0];
+  const open = ring.length > 1 && ring[0][0] === ring[ring.length - 1][0] && ring[0][1] === ring[ring.length - 1][1]
+    ? ring.slice(0, -1)
+    : ring;
+  return [
+    open.reduce((sum, p) => sum + p[0], 0) / open.length,
+    open.reduce((sum, p) => sum + p[1], 0) / open.length,
+  ];
+}
+
+export function distanceMeters(a, b) {
+  const rad = Math.PI / 180;
+  const dLat = (b[1] - a[1]) * 111_320;
+  const dLng = (b[0] - a[0]) * 111_320 * Math.cos(((a[1] + b[1]) / 2) * rad);
+  return Math.hypot(dLat, dLng);
+}
+
+function withLabels(props) {
+  return { ...props, label_zh: buildingLabelText(props, 'zh'), label_en: buildingLabelText(props, 'en') };
+}
+
+// 只沿用匯出時雙向唯一配對的建物。距離近或共用別名都不代表是同一棟。
+export function spotLabelFeatures(buildingsData, viewFeatures, campus) {
+  const lower = new Map();
+  for (const { properties: p } of buildingsData.features) {
+    if (p.campus === campus && p.osm_id && classifyBuilding(p) === 'lower-bound') {
+      lower.set(p.osm_id, p.levels_min);
+    }
+  }
+  return viewFeatures.map(f => {
+    const p = f.properties;
+    const levels_min = lower.get(p.building_id);
+    return { ...f, properties: withLabels(levels_min ? { ...p, levels_min } : p) };
+  });
+}
+
+export function buildingLabelData(buildingsData, facilities, viewFeatures, campus) {
+  const annotated = new Set();
+  const spotNames = new Set();
+  const spotCoords = [];
+  for (const f of viewFeatures) {
+    const p = f.properties;
+    if (p.building_id && validMin(p.levels_min)) annotated.add(p.building_id);
+    if (p.name_zh) spotNames.add(p.name_zh);
+    for (const alias of p.aliases ?? []) {
+      if (alias) spotNames.add(alias);
+    }
+    if (f.geometry?.coordinates) spotCoords.push(f.geometry.coordinates);
+  }
+  const features = [];
+  for (const f of buildingsData.features ?? []) {
+    const p = f.properties;
+    if (p.campus !== campus || (!p.name_zh && !p.name_en)) continue;
+    const centre = ringCentroid(f.geometry);
+    // 下限只能在資訊已轉移至景點時去重，否則保留獨立建物標籤。
+    if (classifyBuilding(p) === 'lower-bound') {
+      if (annotated.has(p.osm_id)) continue;
+    } else if ((p.name_zh && spotNames.has(p.name_zh)) || spotCoords.some((c) => distanceMeters(centre, c) < LABEL_DEDUP_METERS)) {
+      continue;
+    }
+    features.push({
+      type: 'Feature',
+      geometry: { type: 'Point', coordinates: centre },
+      properties: {
+        osm_id: p.osm_id,
+        campus: p.campus,
+        name_zh: p.name_zh,
+        name_en: p.name_en,
+        label_zh: buildingLabelText(p, 'zh'),
+        label_en: buildingLabelText(p, 'en'),
+        priority: hasLevels(p) ? 1 : 2,
+        facility: false,
+      },
+    });
+  }
+  for (const f of facilities.features ?? []) {
+    const p = f.properties;
+    if (p.campus !== campus) continue;
+    features.push({
+      type: 'Feature',
+      geometry: f.geometry,
+      properties: { ...withLabels(p), priority: 1, facility: true },
+    });
+  }
+  return { type: 'FeatureCollection', features };
+}

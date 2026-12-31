@@ -114,6 +114,7 @@ export function run(argv, { out = (s) => console.log(s), err = (s) => console.er
 
   out('');
   out(`摘要：套用 ${counts.apply}、略過 ${counts.skip}、拒絕 ${counts.reject}`);
+  out(`下限套用 ${decisions.filter((d) => d.action === 'apply' && d.lowerBound).length} 筆`);
   const unresolved = decisions.filter((d) => d.unresolved);
   const stillMissing = spotsWithoutCoordinates(nextS);
   out(`樓層覆蓋率（已查證 N/總數${counts.apply ? '，套用後' : ''}）：`);

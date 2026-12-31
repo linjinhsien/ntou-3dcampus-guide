@@ -101,6 +101,7 @@ function render() {
   $('search').placeholder = t.search;
   $('search').setAttribute('aria-label', t.search);
   $('lang').textContent = t.switchTo;
+  for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t[el.dataset.i18n];
   $('close').setAttribute('aria-label', t.close);
   const preview = state.spots.some((f) => f.properties.coord_status !== 'verified') ? t.preview : '';
   const message = [state.notice && t[state.notice], preview].filter(Boolean).join(' ');

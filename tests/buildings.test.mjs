@@ -37,10 +37,22 @@ test('ID 重複', () => {
   const f = { properties: good, geometry: square(121.775, 25.15) };
   assert.deepEqual(validateBuildings({ features: [f, f] }).map((e) => e.rule), ['duplicate-id']);
 });
-test('repo 內資料含基隆 57 + 馬祖 7 共 64 棟並通過 draft 驗證', () => {
+test('kind：pier 在 release 免樓層；非法 kind 失敗；下限不使 release 通過', () => {
+  assert.deepEqual(rules({ levels: null, kind: 'pier' }), []);
+  assert.deepEqual(rules({ levels: null, kind: 'ferry' }), ['invalid-kind', 'missing-levels']);
+  const lower = { levels: null, levels_min: 4, levels_min_basis: '官方資料至少 4 層', levels_min_source: 'survey', levels_min_source_url: null, levels_min_checked_on: '2026-12-30' };
+  assert.deepEqual(rules(lower, undefined, false), []);
+  assert.deepEqual(rules(lower), ['missing-levels']);
+});
+test('既有規則不受下限欄位影響：有 levels 時 levels_min 並存失敗', () => {
+  assert.deepEqual(rules({ levels_min: 3, levels_min_basis: 'x', levels_min_source: 'survey', levels_min_source_url: null, levels_min_checked_on: '2026-12-30' }), ['levels-min-with-levels']);
+});
+test('repo 內資料含基隆 58（含 1 個碼頭）+ 馬祖 7 共 65 棟並通過 draft 驗證', () => {
   const data = JSON.parse(readFileSync('data/campus-buildings.geojson', 'utf8'));
-  assert.equal(data.features.length, 64);
-  assert.equal(data.features.filter((f) => f.properties.campus === 'keelung').length, 57);
+  assert.equal(data.features.length, 65);
+  assert.equal(data.features.filter((f) => f.properties.campus === 'keelung').length, 58);
+  const piers = data.features.filter((f) => f.properties.kind === 'pier');
+  assert.deepEqual(piers.map((f) => f.properties.osm_id), ['way/704093649'], '目前只有小艇碼頭一個 pier');
   assert.equal(data.features.filter((f) => f.properties.campus === 'matsu').length, 7);
   const mulan = data.features.find((f) => f.properties.osm_id === 'way/1495014006');
   assert.ok(mulan, '應包含木蘭海洋海事教育大樓');

@@ -486,3 +486,231 @@ describe('CLI', () => {
     assert.deepEqual([rd(REPO, B), rd(REPO, S)], before);
   });
 });
+
+/* ------------------------ 下限樓層修補 ------------------------ */
+
+const MIN_KEYS = ['levels_min', 'levels_min_basis', 'levels_min_source', 'levels_min_source_url', 'levels_min_checked_on'];
+const mEntry = (over = {}) => ({
+  osm_id: B_EMPTY,
+  levels: null,
+  levels_min: 6,
+  levels_min_basis: '電機系官方分機表最高房號 EE2-632 → 地上至少 6 層',
+  levels_min_source: 'official',
+  levels_min_source_url: 'https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw',
+  levels_min_checked_on: '2026-12-31',
+  evidence: [ev({ quote: 'EE2-632' })],
+  confidence: 'medium',
+  note: '',
+  ...over,
+});
+const sMinEntry = (over = {}) => mEntry({
+  levels_min_source: 'survey',
+  levels_min_source_url: null,
+  provided_by: '專案負責人',
+  provided_on: '2026-12-31',
+  evidence: [],
+  ...over,
+});
+const withMin = (id, v = 6) => {
+  const c = structuredClone(buildings);
+  Object.assign(featB(c, id), {
+    levels_min: v, levels_min_basis: '舊依據', levels_min_source: 'survey', levels_min_source_url: null, levels_min_checked_on: '2026-01-01',
+  });
+  return c;
+};
+
+describe('下限修補', () => {
+  test('正例：official 下限被套用，寫入 5 個欄位且 levels 維持 null', () => {
+    const p = planB(mEntry());
+    assert.equal(only(p).action, 'apply', JSON.stringify(only(p)));
+    assert.equal(only(p).lowerBound, true);
+    const after = featB(p.next, B_EMPTY);
+    assert.equal(after.levels, null);
+    assert.equal(after.levels_min, 6);
+    assert.equal(after.levels_min_source, 'official');
+    assert.equal(after.levels_min_source_url, 'https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw');
+    assert.equal(after.levels_min_checked_on, '2026-12-31');
+    assert.match(after.levels_min_basis, /EE2-632/);
+    assert.equal(featB(buildings, B_EMPTY).levels_min, undefined, '輸入資料不得被就地修改');
+  });
+  test('欄位順序：5 個新欄位緊接 levels_source_url 之後、osm_levels_hint 之前', () => {
+    const keys = Object.keys(featB(planB(mEntry()).next, B_EMPTY));
+    const i = keys.indexOf('levels_source_url');
+    assert.deepEqual(keys.slice(i + 1, i + 6), MIN_KEYS);
+    assert.equal(keys[i + 6], 'osm_levels_hint');
+    assert.deepEqual(keys.filter((k) => !MIN_KEYS.includes(k)), Object.keys(featB(buildings, B_EMPTY)));
+  });
+  test('正例：survey（medium、有 provided_by/on、網址 null、evidence 可空）被套用，provided_* 不寫入', () => {
+    const p = planB(sMinEntry());
+    assert.equal(only(p).action, 'apply', JSON.stringify(only(p)));
+    const after = featB(p.next, B_EMPTY);
+    assert.equal(after.levels_min_source, 'survey');
+    assert.equal(after.levels_min_source_url, null);
+    assert.equal('provided_by' in after, false);
+  });
+  test('正例：邊界 1 與 15；official 的 high 可套用', () => {
+    assert.equal(only(planB(mEntry({ levels_min: 1 }))).action, 'apply');
+    assert.equal(only(planB(mEntry({ levels_min: 15 }))).action, 'apply');
+    assert.equal(only(planB(mEntry({ confidence: 'high' }))).action, 'apply');
+  });
+
+  test('反例：levels 必須為 null（含 levels 與 levels_min 並存、缺 levels）', () => {
+    expectReject(planB(mEntry({ levels: 5, levels_source: 'official', levels_checked_on: '2026-12-31', levels_source_url: 'https://li.ntou.edu.tw/p/1.php' })), /levels_min.*levels|levels.*null/);
+    expectReject(planB(mEntry({ levels: undefined })), /levels/);
+  });
+  for (const bad of [0, 16, 2.5, '6', -1]) {
+    test(`反例：levels_min=${JSON.stringify(bad)}`, () => expectReject(planB(mEntry({ levels_min: bad })), /levels_min/));
+  }
+  for (const [k, v] of [['levels_min_basis', undefined], ['levels_min_basis', ' '], ['levels_min_source', 'osm'], ['levels_min_source', undefined], ['levels_min_checked_on', '2026-02-30'], ['levels_min_checked_on', undefined]]) {
+    test(`反例：${k}=${JSON.stringify(v)}`, () => expectReject(planB(mEntry({ [k]: v })), new RegExp(k)));
+  }
+  for (const u of ['https://ntou.edu.tw.evil.com/x', 'https://evilntou.edu.tw/x', 'http://ee.ntou.edu.tw/x', 'https://example.com/x', null]) {
+    test(`反例：official 網址 ${u}`, () => expectReject(planB(mEntry({ levels_min_source_url: u })), /levels_min_source_url/));
+  }
+  test('反例：official 無 evidence 或引文超過 30 字', () => {
+    expectReject(planB(mEntry({ evidence: [] })), /evidence/);
+    expectReject(planB(mEntry({ evidence: [ev({ quote: '字'.repeat(31) })] })), /30/);
+  });
+  test('反例：survey 帶網址、缺 provided_by、缺 provided_on、provided_on 非日期', () => {
+    expectReject(planB(sMinEntry({ levels_min_source_url: 'https://ee.ntou.edu.tw/x' })), /levels_min_source_url/);
+    expectReject(planB(sMinEntry({ provided_by: undefined })), /provided_by/);
+    expectReject(planB(sMinEntry({ provided_by: '' })), /provided_by/);
+    expectReject(planB(sMinEntry({ provided_on: undefined })), /provided_on/);
+    expectReject(planB(sMinEntry({ provided_on: 'yesterday' })), /provided_on/);
+  });
+  test('反例：survey 的 confidence 為 high 被拒（最高 medium）；正例 medium', () => {
+    expectReject(planB(sMinEntry({ confidence: 'high' })), /medium/);
+    assert.equal(only(planB(sMinEntry({ confidence: 'medium' }))).action, 'apply');
+  });
+  test('反例：confidence 缺或非法', () => {
+    expectReject(planB(mEntry({ confidence: undefined })), /confidence/);
+    expectReject(planB(mEntry({ confidence: 'certain' })), /confidence/);
+  });
+  test('low 一律略過且列入未解決，建物不變', () => {
+    const p = planB(mEntry({ confidence: 'low' }));
+    assert.equal(only(p).action, 'skip');
+    assert.equal(only(p).unresolved, true);
+    assert.equal(featB(p.next, B_EMPTY).levels_min, undefined);
+    const q = planB(sMinEntry({ confidence: 'low' }));
+    assert.equal(only(q).action, 'skip');
+  });
+  test('反例：目標已有 levels 一律拒絕', () => expectReject(planB(mEntry({ osm_id: B_LEVELED })), /已有 levels/));
+  test('已有相同 levels_min：略過（冪等）；不同：拒絕並列出衝突', () => {
+    const c = withMin(B_EMPTY, 6);
+    const same = planBuildingPatches(c, [file([mEntry({ levels_min: 6 })])]);
+    assert.equal(only(same).action, 'skip');
+    assert.deepEqual(featB(same.next, B_EMPTY), featB(c, B_EMPTY));
+    for (const v of [3, 8]) {
+      const diff = planBuildingPatches(c, [file([mEntry({ levels_min: v })])]);
+      expectReject(diff, /衝突/);
+      assert.match(only(diff).reasons.join(), /6/);
+      assert.equal(featB(diff.next, B_EMPTY).levels_min, 6, '不得自動覆蓋');
+    }
+  });
+  test('兩個修補檔對同一棟提出不同下限：都拒絕；相同則只套用一筆', () => {
+    const p = planBuildingPatches(buildings, [file([mEntry({ levels_min: 6 })], 'a'), file([mEntry({ levels_min: 7 })], 'b')]);
+    assert.deepEqual(p.decisions.map((d) => d.action), ['reject', 'reject']);
+    assert.match(p.decisions[0].reasons.join(), /衝突/);
+    const q = planBuildingPatches(buildings, [file([mEntry()], 'a'), file([mEntry()], 'b')]);
+    assert.deepEqual(q.decisions.map((d) => d.action), ['apply', 'skip']);
+  });
+  test('冪等：把結果當輸入再套用一次，全部略過且資料相同', () => {
+    const p1 = planB(mEntry());
+    const p2 = planBuildingPatches(p1.next, [file([mEntry()])]);
+    assert.equal(only(p2).action, 'skip');
+    assert.deepEqual(p2.next, p1.next);
+  });
+  test('同時命名與下限：已有名稱者名稱不同仍被拒絕；整筆不部分套用', () => {
+    const p = planB(mEntry({ osm_id: B_NAMED, name_zh: '別名', name_evidence: [ev()] }));
+    expectReject(p, /不得改已有名稱/);
+    assert.equal(featB(p.next, B_NAMED).levels_min, undefined);
+  });
+  test('既有下限的建物之後取得確切樓層：levels ≥ 下限則套用並將 5 個下限欄位清為 null；小於下限則拒絕', () => {
+    const c = withMin(B_EMPTY, 6);
+    const ok = planBuildingPatches(c, [file([bEntry({ levels: 7 })])]);
+    assert.equal(only(ok).action, 'apply', JSON.stringify(only(ok)));
+    const a = featB(ok.next, B_EMPTY);
+    assert.equal(a.levels, 7);
+    for (const k of MIN_KEYS) assert.equal(a[k], null, k);
+    assert.deepEqual(Object.keys(a), Object.keys(featB(c, B_EMPTY)), '欄位順序不變');
+    expectReject(planBuildingPatches(c, [file([bEntry({ levels: 4 })])]), /levels_min|下限/);
+  });
+  test('既有 levels 修補行為不變：不含 levels_min 的條目不會產生 levels_min 欄位', () => {
+    assert.equal(Object.keys(featB(planB(bEntry()).next, B_EMPTY)).includes('levels_min'), false);
+  });
+});
+
+describe('下限修補 CLI', () => {
+  test('套用：格式保持（還原被修補欄位後逐位元組相同）、冪等、摘要列出下限套用筆數', () => {
+    const root = mkRoot();
+    putPatch(root, 'buildings', 'b1', [mEntry()]);
+    const b0 = rd(root, B);
+    const r1 = run(root);
+    assert.equal(r1.status, 0, r1.stderr + r1.stdout);
+    assert.match(r1.stdout, /下限套用 1 筆/);
+    const b1 = rd(root, B);
+    assert.notEqual(b1, b0);
+    const bj = JSON.parse(b1);
+    const props = featB(bj, B_EMPTY);
+    for (const k of MIN_KEYS) delete props[k];
+    assert.equal(serializeLike(bj, detectFormat(b0)), b0);
+    const changed = b1.split('\n').filter((l) => !b0.split('\n').includes(l));
+    assert.ok(changed.length <= 5 + 0, `只應多出 5 行：${changed.length}`);
+    const r2 = run(root);
+    assert.equal(r2.status, 0, r2.stderr + r2.stdout);
+    assert.match(r2.stdout, /下限套用 0 筆/);
+    assert.equal(rd(root, B), b1);
+    rmSync(root, { recursive: true, force: true });
+  });
+  test('沒有下限修補時摘要顯示「下限套用 0 筆」', () => {
+    const root = mkRoot();
+    const r = run(root, '--dry-run');
+    assert.match(r.stdout, /下限套用 0 筆/);
+    rmSync(root, { recursive: true, force: true });
+  });
+  test('--dry-run 不寫檔但報告下限套用 1 筆', () => {
+    const root = mkRoot();
+    putPatch(root, 'buildings', 'b1', [sMinEntry()]);
+    const before = rd(root, B);
+    const r = run(root, '--dry-run');
+    assert.equal(r.status, 0, r.stderr + r.stdout);
+    assert.match(r.stdout, /下限套用 1 筆/);
+    assert.equal(rd(root, B), before);
+    rmSync(root, { recursive: true, force: true });
+  });
+  test('--strict：有違規的下限條目使整批不寫檔；全部合規時照常套用', () => {
+    const root = mkRoot();
+    putPatch(root, 'buildings', 'b1', [mEntry(), mEntry({ osm_id: B_EMPTY2, levels_min_source_url: 'https://ntou.edu.tw.evil.com/x' })]);
+    const before = rd(root, B);
+    const r = run(root, '--strict');
+    assert.notEqual(r.status, 0);
+    assert.equal(rd(root, B), before);
+    putPatch(root, 'buildings', 'b1', [mEntry()]);
+    const ok = run(root, '--strict');
+    assert.equal(ok.status, 0, ok.stderr + ok.stdout);
+    assert.equal(featB(JSON.parse(rd(root, B)), B_EMPTY).levels_min, 6);
+    rmSync(root, { recursive: true, force: true });
+  });
+  test('非 strict：合規條目套用、違規條目拒絕並非零結束', () => {
+    const root = mkRoot();
+    putPatch(root, 'buildings', 'b1', [mEntry(), mEntry({ osm_id: B_EMPTY2, levels_min: 0 })]);
+    const r = run(root);
+    assert.notEqual(r.status, 0);
+    const after = JSON.parse(rd(root, B));
+    assert.equal(featB(after, B_EMPTY).levels_min, 6);
+    assert.equal(featB(after, B_EMPTY2).levels_min, undefined);
+    rmSync(root, { recursive: true, force: true });
+  });
+  test('衝突（既有下限不同）：拒絕並在輸出列出，檔案不變', () => {
+    const root = mkRoot();
+    putPatch(root, 'buildings', 'b1', [mEntry({ levels_min: 6 })]);
+    assert.equal(run(root).status, 0);
+    const mid = rd(root, B);
+    putPatch(root, 'buildings', 'b1', [mEntry({ levels_min: 8 })]);
+    const r = run(root);
+    assert.notEqual(r.status, 0);
+    assert.match(r.stdout, /衝突/);
+    assert.equal(rd(root, B), mid);
+    rmSync(root, { recursive: true, force: true });
+  });
+});

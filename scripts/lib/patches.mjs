@@ -14,6 +14,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const APPLY_CONFIDENCE = ['high', 'medium'];
 const ALL_CONFIDENCE = ['high', 'medium', 'low'];
 
+export const LEVELS_MIN_FIELDS = ['levels_min', 'levels_min_basis', 'levels_min_source', 'levels_min_source_url', 'levels_min_checked_on'];
 const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 const nonEmpty = (v) => typeof v === 'string' && v.trim() !== '';
 const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
@@ -147,11 +148,48 @@ function evalBuilding(entry, props) {
     if (!nul(props.levels) && props.levels !== entry.levels) {
       reject.push(`衝突：目前 levels 已為 ${props.levels}，不得覆蓋為 ${entry.levels}`);
     }
+    if (!nul(props.levels_min) && entry.levels < props.levels_min) {
+      reject.push(`衝突：目前下限 levels_min 為 ${props.levels_min}，levels ${entry.levels} 小於下限，需人決定`);
+    }
     if (reject.length === 0 && props.levels !== entry.levels) {
+      // 確切樓層取代下限：5 個 levels_min* 欄位清為 null（欄位順序不變）
+      if (!nul(props.levels_min)) for (const k of LEVELS_MIN_FIELDS) changes[k] = null;
       changes.levels = entry.levels;
       changes.levels_source = 'official';
       changes.levels_checked_on = entry.levels_checked_on;
       changes.levels_source_url = entry.levels_source_url;
+    }
+  }
+
+  const isMin = !nul(entry.levels_min);
+  let alreadyMin = false;
+  if (isMin) {
+    if (!APPLY_CONFIDENCE.includes(entry.confidence)) reject.push('下限修補的 confidence 必須為 high 或 medium');
+    if (entry.levels !== null) reject.push('下限修補的 levels 必須為 null（levels 與 levels_min 不得並存）');
+    if (!Number.isInteger(entry.levels_min) || entry.levels_min < 1 || entry.levels_min > MAX_LEVELS) {
+      reject.push(`levels_min 必須為 1~${MAX_LEVELS} 的整數`);
+    }
+    if (!nonEmpty(entry.levels_min_basis)) reject.push('levels_min_basis 必須為非空字串');
+    if (!isValidDate(entry.levels_min_checked_on)) reject.push('levels_min_checked_on 必須為 YYYY-MM-DD');
+    if (entry.levels_min_source === 'official') {
+      if (!isOfficialUrl(entry.levels_min_source_url)) reject.push('levels_min_source_url 必須為 https 且網域屬 ntou.edu.tw 或 .gov.tw');
+      reject.push(...validateEvidenceList(entry.evidence, 'evidence'));
+    } else if (entry.levels_min_source === 'survey') {
+      if (!nul(entry.levels_min_source_url)) reject.push('survey 的 levels_min_source_url 必須為 null');
+      if (!nonEmpty(entry.provided_by)) reject.push('survey 必須有 provided_by（非空字串）');
+      if (!isValidDate(entry.provided_on)) reject.push('survey 的 provided_on 必須為 YYYY-MM-DD');
+      if (entry.confidence === 'high') reject.push('survey 的 confidence 最高為 medium');
+      if (!nul(entry.evidence)) reject.push(...validateEvidenceList(entry.evidence, 'evidence', { min: 0 }));
+    } else {
+      reject.push('levels_min_source 必須為 "official" 或 "survey"');
+    }
+    if (!nul(props.levels)) reject.push(`目標已有 levels（${props.levels}），不得再補下限`);
+    if (!nul(props.levels_min)) {
+      if (props.levels_min === entry.levels_min) alreadyMin = true;
+      else reject.push(`衝突：目前 levels_min 已為 ${props.levels_min}，修補值 ${entry.levels_min} 不同，需人決定，工具不自動覆蓋`);
+    }
+    if (reject.length === 0 && !alreadyMin) {
+      for (const k of LEVELS_MIN_FIELDS) changes[k] = entry[k] ?? null;
     }
   }
 
@@ -169,9 +207,24 @@ function evalBuilding(entry, props) {
   }
 
   if (reject.length) return { action: 'reject', reasons: reject };
-  if (Object.keys(changes).length) return { action: 'apply', reasons: [], changes };
-  if (!hasLevels && !names.length) return { action: 'skip', reasons: ['無可套用的欄位（levels 與名稱皆為 null）'], unresolved: true };
+  if (Object.keys(changes).length) return { action: 'apply', reasons: [], changes, lowerBound: isMin && !alreadyMin };
+  if (!hasLevels && !names.length && !isMin) return { action: 'skip', reasons: ['無可套用的欄位（levels 與名稱皆為 null）'], unresolved: true };
   return { action: 'skip', reasons: ['已套用（目前值與修補值相同）'] };
+}
+
+/** 套用變更並保持欄位順序：既有欄位原地更新；新的 levels_min* 欄位插在 osm_levels_hint 之前（無則附加在最後）。 */
+function assignBuildingProps(props, changes) {
+  const fresh = LEVELS_MIN_FIELDS.filter((k) => has(changes, k) && !has(props, k));
+  const out = {};
+  const flush = () => { for (const k of fresh) out[k] = changes[k]; };
+  let flushed = false;
+  for (const [k, v] of Object.entries(props)) {
+    if (k === 'osm_levels_hint' && !flushed) { flush(); flushed = true; }
+    out[k] = has(changes, k) ? changes[k] : v;
+  }
+  if (!flushed) flush();
+  for (const [k, v] of Object.entries(changes)) if (!has(out, k)) out[k] = v;
+  return out;
 }
 
 export function planBuildingPatches(collection, files) {
@@ -179,7 +232,7 @@ export function planBuildingPatches(collection, files) {
   const decisions = [];
   const items = flatten(files, 'building', 'osm_id', decisions);
   const byId = new Map(next.features.map((f) => [f.properties.osm_id, f]));
-  const conflicts = findConflicts(items, ['levels', 'name_zh', 'name_en']);
+  const conflicts = findConflicts(items, ['levels', 'levels_min', 'name_zh', 'name_en']);
   const appliedSig = new Map();
 
   for (const it of items) {
@@ -198,9 +251,12 @@ export function planBuildingPatches(collection, files) {
         continue;
       }
       appliedSig.set(it.key, sig);
-      Object.assign(feature.properties, r.changes);
+      feature.properties = assignBuildingProps(feature.properties, r.changes);
     }
-    decisions.push(decision('building', it, r.action, r.reasons, r.unresolved ? { unresolved: true } : {}));
+    decisions.push(decision('building', it, r.action, r.reasons, {
+      ...(r.unresolved ? { unresolved: true } : {}),
+      ...(r.action === 'apply' && r.lowerBound ? { lowerBound: true } : {}),
+    }));
   }
   return { next, decisions };
 }

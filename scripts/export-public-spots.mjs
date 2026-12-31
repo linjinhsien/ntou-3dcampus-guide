@@ -33,10 +33,15 @@ export function sanitizeSpotsForPublicBuild(spotsGeoJSON, buildings) {
     hitCounts.set(id, (hitCounts.get(id) ?? 0) + 1);
   }
 
-  function buildingInfo(spot) {
+  function uniqueBuilding(spot) {
     const matched = matchedByPos.get(spot.pos);
     if (!matched || hitCounts.get(matched.properties.osm_id) !== 1) return null;
-    const { levels, levels_source_url: source } = matched.properties;
+    return matched.properties;
+  }
+
+  function buildingInfo(building) {
+    if (!building) return null;
+    const { levels, levels_source_url: source } = building;
     if (!Number.isInteger(levels) || levels < 1 || !source?.startsWith('https://')) return null;
     return { levels, source };
   }
@@ -45,6 +50,7 @@ export function sanitizeSpotsForPublicBuild(spotsGeoJSON, buildings) {
     type: 'FeatureCollection',
     features: spotsGeoJSON.features.map((feature) => {
       const props = feature.properties;
+      const building = uniqueBuilding(props);
       const isApproved = props.desc_status === 'approved';
       return {
         type: 'Feature',
@@ -52,7 +58,8 @@ export function sanitizeSpotsForPublicBuild(spotsGeoJSON, buildings) {
         properties: {
           pos: props.pos,
           campus: props.campus,
-          building: buildingInfo(props),
+          building: buildingInfo(building),
+          building_id: building?.osm_id ?? null,
           name_zh: props.name_zh,
           name_en: props.name_en,
           aliases: [...props.aliases],
