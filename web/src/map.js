@@ -134,14 +134,42 @@ function addBuildings(map, buildingsData, initialLabels, campus, lang) {
   }, 'spot-labels');
 }
 
-export async function createMap({ container, spots, campus, lang, onSelect }) {
-  const [response, buildingsResponse] = await Promise.all([
-    fetch(STYLE_URL),
-    fetch('./data/campus-buildings.geojson'),
-  ]);
-  if (!response.ok) throw new Error(`style HTTP ${response.status}`);
-  if (!buildingsResponse.ok) throw new Error(`buildings HTTP ${buildingsResponse.status}`);
-  const [style, buildingsData] = await Promise.all([response.json(), buildingsResponse.json()]);
+// 逾時或失敗必須讓呼叫端看得到，不能永遠停在空白畫面。
+export const MAP_TIMEOUT_MS = 20000;
+
+function fetchWithTimeout(url, ms = MAP_TIMEOUT_MS) {
+  return fetch(url, { signal: AbortSignal.timeout(ms) });
+}
+
+// 等到 load。單一圖磚錯誤不應中止；逾時才失敗，並把最後一個 error 事件的原因帶進訊息。
+function whenLoaded(map, ms = MAP_TIMEOUT_MS) {
+  return new Promise((resolve, reject) => {
+    let lastError = null;
+    let styleReady = false;
+    map.once('style.load', () => { styleReady = true; });
+    const onError = (e) => { lastError = e?.error?.message ?? 'unknown'; };
+    const timer = setTimeout(() => {
+      map.off('error', onError);
+      // style 已就緒但底圖圖磚遲遲未到：建物與景點來自站內資料，照常顯示，並告知底圖緩慢。
+      if (styleReady) return resolve('slow');
+      reject(new Error(`map load timeout ${ms}ms${lastError ? `: ${lastError}` : ''}`));
+    }, ms);
+    map.on('error', onError);
+    map.once('load', () => {
+      clearTimeout(timer);
+      map.off('error', onError);
+      resolve();
+    });
+  });
+}
+
+export async function createMap({ container, spots, campus, lang, onSelect, onWarn, styleData, buildingsPromise }) {
+  // 呼叫端（main.js）通常已提前平行發出請求並傳入 promise；未提供時才在此自行平行抓取。
+  const getJson = (url) => fetchWithTimeout(url).then((r) => {
+    if (!r.ok) throw new Error(`${url} HTTP ${r.status}`);
+    return r.json();
+  });
+  const [style, buildingsData] = await Promise.all([styleData ?? getJson(STYLE_URL), buildingsPromise ?? getJson('./data/campus-buildings.geojson')]);
   style.layers = style.layers.filter((l) => !DROPPED_SOURCE_LAYERS.has(l['source-layer']));
 
   const initial = campusView(spots, campus, buildingsData);
@@ -156,7 +184,12 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
   map.addControl(new NavigationControl());
   // 僅供測試：?debug=1 才暴露 map，一般使用不會有 window.__map。
   if (new URLSearchParams(location.search).get('debug') === '1') window.__map = map;
-  await new Promise((resolve) => map.once('load', resolve));
+  try {
+    if (await whenLoaded(map) === 'slow') onWarn?.('mapSlow');
+  } catch (error) {
+    map.remove();
+    throw error;
+  }
   // 建構時的 bounds 以未傾斜計算；傾斜 45° 後邊角的點（如第五宿舍）會被擠出畫面，載入後以 pitch 重新取景。
   fitVisible(map, initial);
 

@@ -45,3 +45,4 @@ footer { padding: 2px 8px; font-size: 12px; text-align: right; }
 .swatch.flat { background: #c9c9c9; }
 .swatch.pier { background: #9fc3d1; }
 #map[hidden] ~ #legend { display: none; }
+#map-retry { margin: 4px 8px; align-self: flex-start; }

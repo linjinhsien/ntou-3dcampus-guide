@@ -4,6 +4,29 @@ import { campusOf, resolveView } from './campus.js';
 import { UI, pickLang, spotName } from './i18n.js';
 import { searchSpots } from './search.js';
 
+// 初始化各請求互不依賴，一開始就同時發出：style、建物、景點、map chunk（含 maplibre 大檔）平行下載。
+const FETCH_TIMEOUT_MS = 20000;
+const getJson = (url, optionalFallback) => fetch(url, { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) }).then((r) => {
+  if (r.ok) return r.json();
+  if (optionalFallback !== undefined) return optionalFallback;
+  throw new Error(`${url} HTTP ${r.status}`);
+}, (error) => {
+  if (optionalFallback !== undefined) return optionalFallback;
+  throw error;
+});
+const STYLE_URL = 'https://tiles.openfreemap.org/styles/liberty';
+const webgl = hasWebgl();
+let prefetch = webgl ? {
+  module: import('./map.js'),
+  style: getJson(STYLE_URL),
+  buildings: getJson('./data/campus-buildings.geojson'),
+} : null;
+// 尚未被 await 時的拒絕不算未處理；實際失敗在 loadMap 取用時仍會丟出。
+if (prefetch) for (const p of Object.values(prefetch)) p.catch(() => {});
+const spotsPromise = getJson('./data/spots.public.geojson');
+const optionalPanos = getJson('./pano/index.json', {});
+const optionalLinks = getJson('./data/links.json', { nodes: {}, edges: [] });
+
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 const state = { lang: pickLang(params.get('lang'), readStored()), selected: null, spots: [], map: null, notice: null, panos: {}, links: { nodes: {}, edges: [] }, pano: null };
@@ -104,7 +127,9 @@ function render() {
   for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t[el.dataset.i18n];
   $('close').setAttribute('aria-label', t.close);
   const preview = state.spots.some((f) => f.properties.coord_status !== 'verified') ? t.preview : '';
-  const message = [state.notice && t[state.notice], preview].filter(Boolean).join(' ');
+  const detail = state.notice === 'mapError' && state.mapErrorDetail ? `(${state.mapErrorDetail})` : '';
+  $('map-retry').textContent = t.retry;
+  const message = [state.notice && t[state.notice], detail, preview].filter(Boolean).join(' ');
   $('notice').textContent = message;
   $('notice').hidden = !message;
   renderList();
@@ -181,6 +206,7 @@ function select(pos, panorama = false) {
 }
 
 function showList(reason) {
+  hideBoot();
   state.notice = reason;
   $('map').hidden = true;
   $('list').hidden = false;
@@ -188,17 +214,17 @@ function showList(reason) {
 }
 
 async function start() {
-  const response = await fetch('./data/spots.public.geojson');
-  state.spots = (await response.json()).features;
+  const [spotsData, panos, links] = await Promise.all([spotsPromise, optionalPanos, optionalLinks]);
+  state.spots = spotsData.features;
   Object.assign(state, resolveView(params, state.spots));
-  const optional = async (path, fallback) => fetch(path).then((r) => (r.ok ? r.json() : fallback)).catch(() => fallback);
-  [state.panos, state.links] = await Promise.all([optional('./pano/index.json', {}), optional('./data/links.json', state.links)]);
+  [state.panos, state.links] = [panos, links];
   const requestedPano = byPos(params.get('pano'));
   if (requestedPano) {
     state.selected = requestedPano.properties.pos;
     state.campus = campusOf(requestedPano.properties.campus);
     if (state.panos[state.selected]) state.pano = state.selected;
   }
+  $('map-retry').addEventListener('click', loadMap);
   $('card-pano').addEventListener('click', () => openPano(state.selected));
   $('pano-back').addEventListener('click', () => {
     state.pano = null;
@@ -231,17 +257,44 @@ async function start() {
   });
   render();
 
-  if (!hasWebgl()) return showList('noWebgl');
+  if (!webgl) return showList('noWebgl');
+  await loadMap();
+}
+
+const hideBoot = () => { $('boot').hidden = true; };
+
+// 地圖失敗時顯示可見訊息（含原因），並提供重試；清單隨時可用。
+async function loadMap() {
+  $('map-retry').hidden = true;
+  state.notice = null;
+  $('map').hidden = false;
+  $('list').hidden = true;
+  render();
+  $('boot').hidden = false;
+  // 首次使用啟動時已平行發出的請求；重試時重新發出。
+  const pre = prefetch ?? { module: import('./map.js'), style: getJson(STYLE_URL), buildings: getJson('./data/campus-buildings.geojson') };
+  prefetch = null;
   try {
-    const { createMap } = await import('./map.js');
-    state.map = await createMap({ container: $('map'), spots: state.spots, campus: state.campus, lang: state.lang, onSelect: select });
+    const { createMap } = await pre.module;
+    state.map = await createMap({ styleData: pre.style, buildingsPromise: pre.buildings, container: $('map'), spots: state.spots, campus: state.campus, lang: state.lang, onSelect: select, onWarn: (reason) => { state.notice = reason; render(); } });
     state.map.setLang(state.lang);
     state.map.setCampus(state.campus);
     if (state.selected) state.map.focus(byPos(state.selected));
   } catch (error) {
     console.error(error);
+    state.mapErrorDetail = String(error?.message ?? error);
     showList('mapError');
+    $('map-retry').hidden = false;
+  } finally {
+    hideBoot();
   }
 }
 
-start();
+start().catch((error) => {
+  console.error(error);
+  hideBoot();
+  state.notice = 'mapError';
+  state.mapErrorDetail = String(error?.message ?? error);
+  $('notice').textContent = `${UI[state.lang].mapError} (${state.mapErrorDetail})`;
+  $('notice').hidden = false;
+});
