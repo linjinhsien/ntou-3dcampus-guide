@@ -1,5 +1,6 @@
 // 使用 v5：v6 的主程式與 worker 各含一份共用碼，gzip 合計約 407 KB，超過 350 KB 預算。
 import { campusOf } from './campus.js';
+import { COLORS, buildingLabelData, buildingLabelField, buildingLabelSize, prepareBuildings } from './building-model.js';
 import boundaries from '../../data/campus-boundaries.geojson?raw';
 import facilitiesRaw from '../../data/campus-facilities.geojson?raw';
 import maplibregl from 'maplibre-gl';
@@ -8,16 +9,35 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 const { LngLatBounds, Map, NavigationControl } = maplibregl;
 
 const STYLE_URL = 'https://tiles.openfreemap.org/styles/liberty';
-const METERS_PER_LEVEL = 3.5;
-const LABEL_DEDUP_METERS = 25;
 // 底圖自帶的 OSM 建物與 POI 圖層一律移除：建物只能來自站內 campus-buildings.geojson。
 const DROPPED_SOURCE_LAYERS = new Set(['building', 'poi']);
 const facilitiesData = JSON.parse(facilitiesRaw);
+
+// 傾斜 45° 時 fitBounds 以未傾斜計算，近處邊角的點會被擠出畫面；逐步拉遠直到必須顯示的點都在畫面內。
+// 設施點（需要顯示文字標籤）留較大的水平邊界，讓標籤不被畫面邊緣截掉。
+function fitVisible(map, view) {
+  map.fitBounds(view.bounds, { padding: 40, pitch: view.pitch, duration: 0 });
+  const { clientWidth: w, clientHeight: h } = map.getCanvas();
+  const inside = ([lng, lat], mx, my) => {
+    const p = map.project([lng, lat]);
+    return p.x >= mx && p.x <= w - mx && p.y >= my && p.y <= h - my;
+  };
+  const required = [
+    ...view.data.features.map((f) => [f.geometry.coordinates, 16, 16]),
+    ...view.facilities.map((f) => [f.geometry.coordinates, 60, 30]),
+  ];
+  for (let i = 0; i < 20 && required.some(([c, mx, my]) => !inside(c, mx, my)); i++) {
+    map.jumpTo({ zoom: map.getZoom() - 0.1 });
+  }
+}
 
 function campusView(spots, campus) {
   const features = spots.filter(f => f.geometry && campusOf(f.properties.campus) === campus);
   const bounds = new LngLatBounds();
   for (const f of features) bounds.extend(f.geometry.coordinates);
+  // 初始視角也要涵蓋該校區的設施點（例如第五宿舍離其他景點較遠，否則預設畫面外看不到）。
+  const facilities = facilitiesData.features.filter((f) => f.geometry && campusOf(f.properties.campus) === campus);
+  for (const f of facilities) bounds.extend(f.geometry.coordinates);
   // 未完成定位時使用已查證的校區範圍，不製造景點座標。
   if (features.length < 2) {
     for (const f of JSON.parse(boundaries).features) {
@@ -25,83 +45,15 @@ function campusView(spots, campus) {
       for (const point of f.geometry.coordinates[0]) bounds.extend(point);
     }
   }
-  return { data: { type: 'FeatureCollection', features }, bounds, pitch: 45 };
-}
-
-function buildingLabelField(lang) {
-  return lang === 'en'
-    ? ['coalesce', ['get', 'name_en'], ['get', 'name_zh'], '']
-    : ['coalesce', ['get', 'name_zh'], ['get', 'name_en'], ''];
-}
-
-function buildingLabelSize(lang) {
-  return lang === 'en' ? 10 : 11;
-}
-
-function ringCentroid(geometry) {
-  const ring = geometry.type === 'MultiPolygon' ? geometry.coordinates[0][0] : geometry.coordinates[0];
-  const open = ring.length > 1 && ring[0][0] === ring[ring.length - 1][0] && ring[0][1] === ring[ring.length - 1][1]
-    ? ring.slice(0, -1)
-    : ring;
-  return [
-    open.reduce((sum, p) => sum + p[0], 0) / open.length,
-    open.reduce((sum, p) => sum + p[1], 0) / open.length,
-  ];
-}
-
-function distanceMeters(a, b) {
-  const rad = Math.PI / 180;
-  const dLat = (b[1] - a[1]) * 111_320;
-  const dLng = (b[0] - a[0]) * 111_320 * Math.cos(((a[1] + b[1]) / 2) * rad);
-  return Math.hypot(dLat, dLng);
-}
-
-function buildingLabelData(buildingsData, facilities, viewFeatures, campus) {
-  const spotNames = new Set();
-  const spotCoords = [];
-  for (const f of viewFeatures) {
-    const p = f.properties;
-    if (p.name_zh) spotNames.add(p.name_zh);
-    for (const alias of p.aliases ?? []) {
-      if (alias) spotNames.add(alias);
-    }
-    if (f.geometry?.coordinates) spotCoords.push(f.geometry.coordinates);
-  }
-  const features = [];
-  for (const f of buildingsData.features ?? []) {
-    const p = f.properties;
-    if (p.campus !== campus || (!p.name_zh && !p.name_en)) continue;
-    const centre = ringCentroid(f.geometry);
-    if ((p.name_zh && spotNames.has(p.name_zh)) || spotCoords.some((c) => distanceMeters(centre, c) < LABEL_DEDUP_METERS)) {
-      continue;
-    }
-    features.push({
-      type: 'Feature',
-      geometry: { type: 'Point', coordinates: centre },
-      properties: {
-        osm_id: p.osm_id,
-        campus: p.campus,
-        name_zh: p.name_zh,
-        name_en: p.name_en,
-        priority: p.levels ? 1 : 2,
-        facility: false,
-      },
-    });
-  }
-  for (const f of facilities.features ?? []) {
-    const p = f.properties;
-    if (p.campus !== campus) continue;
-    features.push({
-      type: 'Feature',
-      geometry: f.geometry,
-      properties: { ...p, priority: 1, facility: true },
-    });
-  }
-  return { type: 'FeatureCollection', features };
+  return { data: { type: 'FeatureCollection', features }, bounds, facilities, pitch: 45 };
 }
 
 function addBuildings(map, buildingsData, initialLabels, campus, lang) {
-  map.addSource('buildings', { type: 'geojson', data: buildingsData });
+  // 碼頭（kind: pier）高度固定 0，另放在 piers 來源，以 fill 圖層畫平面外形，不進 fill-extrusion。
+  const prepared = prepareBuildings(buildingsData);
+  const isPier = (f) => f.properties.render_kind === 'pier';
+  map.addSource('buildings', { type: 'geojson', data: { ...prepared, features: prepared.features.filter((f) => !isPier(f)) } });
+  map.addSource('piers', { type: 'geojson', data: { ...prepared, features: prepared.features.filter(isPier) } });
   map.addSource('building-labels', { type: 'geojson', data: initialLabels });
   map.addLayer({
     id: 'campus-buildings',
@@ -109,11 +61,18 @@ function addBuildings(map, buildingsData, initialLabels, campus, lang) {
     source: 'buildings',
     filter: ['==', ['get', 'campus'], campus],
     paint: {
-      // 未查證樓層的建物不拉伸，只畫出輪廓面。
-      'fill-extrusion-height': ['coalesce', ['get', 'height_m'], ['*', ['coalesce', ['get', 'levels'], 0], METERS_PER_LEVEL]],
-      'fill-extrusion-color': ['case', ['==', ['get', 'levels'], null], '#c9c9c9', '#8fb3c9'],
+      // 高度與顏色由 prepareBuildings 算好：已查證、至少 N 層（下限）、平面三類。
+      'fill-extrusion-height': ['get', 'render_height_m'],
+      'fill-extrusion-color': ['match', ['get', 'render_kind'], 'verified', COLORS.verified, 'lower-bound', COLORS['lower-bound'], COLORS.flat],
       'fill-extrusion-opacity': 0.85,
     },
+  }, 'spots');
+  map.addLayer({
+    id: 'campus-piers',
+    type: 'fill',
+    source: 'piers',
+    filter: ['==', ['get', 'campus'], campus],
+    paint: { 'fill-color': COLORS.pier, 'fill-opacity': 0.9, 'fill-outline-color': '#4b7a96' },
   }, 'spots');
   map.addLayer({
     id: 'campus-facility-points',
@@ -161,7 +120,7 @@ function addBuildings(map, buildingsData, initialLabels, campus, lang) {
       'text-size': buildingLabelSize(lang),
       'text-max-width': 9,
       'text-line-height': 1.1,
-      'text-variable-anchor': ['top', 'bottom', 'left', 'right'],
+      'text-variable-anchor': ['top', 'bottom', 'left', 'right', 'top-left', 'top-right', 'bottom-left', 'bottom-right'],
       'text-radial-offset': 0.9,
       'text-padding': 0,
       'text-allow-overlap': false,
@@ -194,7 +153,11 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
     attributionControl: false,
   });
   map.addControl(new NavigationControl());
+  // 僅供測試：?debug=1 才暴露 map，一般使用不會有 window.__map。
+  if (new URLSearchParams(location.search).get('debug') === '1') window.__map = map;
   await new Promise((resolve) => map.once('load', resolve));
+  // 建構時的 bounds 以未傾斜計算；傾斜 45° 後邊角的點（如第五宿舍）會被擠出畫面，載入後以 pitch 重新取景。
+  fitVisible(map, initial);
 
   map.addSource('spots', { type: 'geojson', data: initial.data, cluster: true, clusterRadius: 30, clusterMaxZoom: 16 });
   map.addLayer({
@@ -247,6 +210,7 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
     if (!map.getLayer('campus-buildings')) addBuildings(map, buildingsData, labels, campus, lang);
     else map.getSource('building-labels').setData(labels);
     map.setFilter('campus-buildings', ['==', ['get', 'campus'], campus]);
+    map.setFilter('campus-piers', ['==', ['get', 'campus'], campus]);
     map.setLayoutProperty('campus-buildings', 'visibility', 'visible');
     map.setLayoutProperty('campus-building-labels', 'visibility', 'visible');
     map.setLayoutProperty('campus-facility-labels', 'visibility', 'visible');
@@ -278,7 +242,7 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
       const view = campusView(spots, campus);
       applyView(view);
       map.getSource('spots').setData(view.data);
-      map.fitBounds(view.bounds, { padding: 40, pitch: view.pitch, duration: 0 });
+      fitVisible(map, view);
     },
     setLang: (next) => {
       lang = next;
