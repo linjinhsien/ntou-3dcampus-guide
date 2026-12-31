@@ -1,4 +1,4 @@
-import { Viewer } from '@photo-sphere-viewer/core';
+import { Cache, Viewer } from '@photo-sphere-viewer/core';
 import { GyroscopePlugin } from '@photo-sphere-viewer/gyroscope-plugin';
 import { MarkersPlugin } from '@photo-sphere-viewer/markers-plugin';
 import '@photo-sphere-viewer/core/index.css';
@@ -11,7 +11,7 @@ function maxTextureSize() {
   return gl ? gl.getParameter(gl.MAX_TEXTURE_SIZE) : 0;
 }
 
-export function openPanorama({ container, pos, caption, links, nameOf, onLink, onError }) {
+export function openPanorama({ container, pos, caption, links, nameOf, onLink, onError, preloaded2k }) {
   const url = (level) => `./pano/${pos}-${level}.webp`;
   const viewer = new Viewer({
     container,
@@ -35,6 +35,11 @@ export function openPanorama({ container, pos, caption, links, nameOf, onLink, o
   let destroyed = false;
   (async () => {
     try {
+      // preloaded2k：主程式與本區塊並行下載的 2k Blob（Promise）。放進 PSV 快取並沿用原 URL，
+      // 避免 blob: URL 被正式 CSP 的 connect-src 擋下；沒有時 PSV 照舊自行請求。
+      const preloaded = await preloaded2k;
+      if (destroyed) return;
+      if (preloaded) Cache.add(url('2k'), url('2k'), preloaded);
       await viewer.setPanorama(url('2k'));
       if (!destroyed && pick4k(maxTextureSize(), navigator.connection?.saveData)) {
         // 4k 升級失敗時保留 2k 畫面。

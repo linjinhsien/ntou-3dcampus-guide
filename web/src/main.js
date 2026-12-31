@@ -80,6 +80,8 @@ function renderCard() {
   $('card-coord').textContent = coordNote;
   $('card-coord').hidden = !coordNote;
   $('card-pano').disabled = !state.panos[state.selected];
+  // 只有該景點確實有全景時，才在景點卡開啟後預取 PSV 區塊（不抓任何圖片、不在首屏）。
+  if (state.panos[state.selected]) import('./pano.js').catch(() => {});
   $('card-pano').textContent = state.panos[state.selected] ? t.enter : t.pano;
 }
 
@@ -129,9 +131,13 @@ async function renderPano() {
   $('pano-error').hidden = true;
   if (!key) return;
   try {
+    // 2k 圖與 PSV 區塊並行下載；2k 失敗時交回 PSV 自行請求（沿用原本的錯誤與重試流程）。
+    const pos = state.pano;
+    const twoK = fetch(`./pano/${pos}-2k.webp`).then((r) => (r.ok ? r.blob() : undefined), () => undefined);
     const { openPanorama } = await import('./pano.js');
     if (key !== viewerKey) return;
     viewer = openPanorama({
+      preloaded2k: twoK,
       container: $('pano-view'),
       pos: state.pano,
       caption: spotName(byPos(state.pano).properties, state.lang),

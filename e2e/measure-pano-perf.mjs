@@ -9,7 +9,7 @@ import sharp from 'sharp';
 
 const DIST_DIR = path.resolve('dist');
 const TARGETS = ['p12', 'm02'];
-const RUNS_PER_TARGET = 3;
+const RUNS_PER_TARGET = Number(process.env.PANO_PERF_RUNS ?? 5);
 const MOBILE_VIEWPORT = { width: 390, height: 844 };
 const THROTTLE = {
   cpuRate: 4,
@@ -178,21 +178,29 @@ try {
       }));
       await page.route('https://tiles.openfreemap.org/**/*.pbf', (route) => route.fulfill({ body: '' }));
 
+      // PANO_PERF_EAGER=1：節流在開啟頁面前就生效，且卡片可點擊後立即點擊（不等 networkidle），
+      // 模擬使用者開卡片後馬上進入、預取尚未完成的最壞情形。預設情形與先前文件相同。
+      const eager = process.env.PANO_PERF_EAGER === '1';
+      const cdp = await context.newCDPSession(page);
+      const applyThrottle = async () => {
+        await cdp.send('Network.enable');
+        await cdp.send('Network.setCacheDisabled', { cacheDisabled: true });
+        await cdp.send('Emulation.setCPUThrottlingRate', { rate: THROTTLE.cpuRate });
+        await cdp.send('Network.emulateNetworkConditions', {
+          offline: false,
+          latency: THROTTLE.latency,
+          downloadThroughput: THROTTLE.downloadThroughput,
+          uploadThroughput: THROTTLE.uploadThroughput,
+        });
+      };
+      if (eager) await applyThrottle();
       await page.goto(`${baseUrl}/?spot=${pos}`);
       await page.locator('#card-pano').waitFor({ state: 'visible', timeout: 30_000 });
       await page.waitForFunction(() => !document.getElementById('card-pano')?.disabled);
-      await page.waitForLoadState('networkidle');
-
-      const cdp = await context.newCDPSession(page);
-      await cdp.send('Network.enable');
-      await cdp.send('Network.setCacheDisabled', { cacheDisabled: true });
-      await cdp.send('Emulation.setCPUThrottlingRate', { rate: THROTTLE.cpuRate });
-      await cdp.send('Network.emulateNetworkConditions', {
-        offline: false,
-        latency: THROTTLE.latency,
-        downloadThroughput: THROTTLE.downloadThroughput,
-        uploadThroughput: THROTTLE.uploadThroughput,
-      });
+      if (!eager) {
+        await page.waitForLoadState('networkidle');
+        await applyThrottle();
+      }
 
       const marks = { t0: 0, panoJsDone: null, panoCssDone: null, thumbDone: null, twoKReqStart: null, twoKDone: null, visible: null };
       const pending = new Map();
@@ -265,7 +273,8 @@ try {
 
   const allVisible = Object.values(results).flatMap((r) => r.runs.map((x) => x.visibleMs));
   console.log(JSON.stringify({
-    date: '2026-12-31',
+    eager: process.env.PANO_PERF_EAGER === '1',
+    date: new Date().toISOString().slice(0, 10),
     gzipEnabled: USE_GZIP,
     playwrightVersion,
     chromiumVersion,
