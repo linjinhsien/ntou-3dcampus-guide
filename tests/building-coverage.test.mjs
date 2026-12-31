@@ -488,6 +488,11 @@ test('(c)(d) 反例：竄改文件的每一類內容都會被抓到', () => {
   assert.ok(hasErr(checkCoverageDoc(dropped, data), /景點未列入/));
   assert.ok(hasErr(mut((t) => t.replace(dRow, `${dRow}\n${dRow}`)), /重複出現/));
   // 資料改變（例如 levels_min 更新）後文件過期要被抓到
-  const stale = { ...data, entries: data.entries.slice(1) };
+  // 不論下限修補是否已套用進建物檔，都要能模擬「某棟下限消失」：同時清掉建物檔的值與修補條目。
+  const stale = structuredClone(data);
+  const target = stale.features.find((f) => minOf(f.properties, stale.entries) !== null);
+  assert.ok(target, '資料中應至少有一棟有下限');
+  target.properties.levels_min = null;
+  stale.entries = stale.entries.filter((e) => e.osm_id !== target.properties.osm_id);
   assert.ok(checkCoverageDoc(text, stale).length > 0);
 });

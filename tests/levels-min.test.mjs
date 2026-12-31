@@ -109,6 +109,12 @@ test('CLI：draft 輸出列出已查證／下限／無資料（碼頭單獨列�
   const root = mkdtempSync(join(tmpdir(), 'lm-'));
   const src = join(REPO, 'data/campus-buildings.geojson');
   const data = JSON.parse(readFileSync(src, 'utf8'));
+  // 不依賴真實資料有沒有碼頭：先移除，再疊加本測試自己的假碼頭。
+  data.features = data.features.filter((f) => f.properties.kind !== 'pier');
+  // 同理，清掉真實資料已套用的下限，只留本測試自己設定的那一筆。
+  for (const f of data.features) {
+    Object.assign(f.properties, { levels_min: null, levels_min_basis: null, levels_min_source: null, levels_min_source_url: null, levels_min_checked_on: null });
+  }
   const p = data.features[0].properties;
   Object.assign(p, { levels: null, levels_source: null, levels_checked_on: null, levels_source_url: null, ...min });
   data.features[1].properties.kind = 'pier';
