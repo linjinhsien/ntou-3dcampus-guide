@@ -202,3 +202,27 @@ test.describe('假資料：下限樓層與碼頭', () => {
     await page.screenshot({ path: 'docs/screenshots/levels-min-pier-desktop.png' });
   });
 });
+
+test('真實下限標籤：漁學館沿用景點名稱，海事大樓保留獨立標籤', async ({ page }) => {
+  await open(page, '&campus=keelung');
+  for (const [name, layer, levels] of [
+    ['環漁系館', 'spot-labels', 4],
+    ['海事大樓', 'campus-building-labels', 6],
+  ]) {
+    await page.evaluate(center => window.__map.jumpTo({ center, zoom: 18 }), coordOf(name));
+    await settle(page);
+    for (const lang of ['zh', 'en']) {
+      const result = await page.evaluate(layer => {
+        const map = window.__map;
+        const field = map.getLayoutProperty(layer, 'text-field');
+        const labels = map.queryRenderedFeatures({ layers: [layer] }).map(f => f.properties);
+        return { field, labels };
+      }, layer);
+      expect(result.field[1]).toEqual(['get', 'label_' + lang]);
+      const target = result.labels.find(p => layer === 'spot-labels' ? p.pos === 'p10' : p.name_zh === name);
+      expect(target?.['label_' + lang]).toContain(`≥${levels} ${lang === 'zh' ? '層' : 'F'}`);
+      await page.click('#lang');
+      await settle(page);
+    }
+  }
+});

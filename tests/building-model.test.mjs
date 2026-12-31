@@ -1,9 +1,11 @@
+import { readFileSync } from 'node:fs';
+import { sanitizeSpotsForPublicBuild } from '../scripts/export-public-spots.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   METERS_PER_LEVEL, LABEL_DEDUP_METERS, COLORS,
   classifyBuilding, renderHeightMeters, buildingLabelField, buildingLabelText,
-  buildingLabelData, prepareBuildings,
+  spotLabelFeatures, buildingLabelData, prepareBuildings,
 } from '../web/src/building-model.js';
 
 const square = (lng, lat, d = 0.0001) => ({
@@ -137,3 +139,38 @@ function ringCentre(f) {
   const r = f.geometry.coordinates[0].slice(0, -1);
   return [r.reduce((s, p) => s + p[0], 0) / r.length, r.reduce((s, p) => s + p[1], 0) / r.length];
 }
+
+test('真實下限建物各有一份雙語下限標籤，別名配對不改景點名稱', () => {
+  const buildings = JSON.parse(readFileSync('data/campus-buildings.geojson'));
+  const raw = JSON.parse(readFileSync('data/spots.geojson'));
+  const spots = sanitizeSpotsForPublicBuild(raw, buildings);
+  const visible = spots.features.filter(f => f.geometry && f.properties.campus !== 'matsu');
+  const points = spotLabelFeatures(buildings, visible, 'keelung');
+  const labels = buildingLabelData(buildings, {}, points, 'keelung');
+  const fishery = points.find(f => f.properties.pos === 'p10').properties;
+  assert.equal(fishery.label_zh, '漁學館\n≥4 層');
+  assert.equal(fishery.name_zh, '漁學館');
+  for (const { properties: p } of buildings.features) {
+    if (p.campus !== 'keelung' || classifyBuilding(p) !== 'lower-bound') continue;
+    const matches = [
+      ...points.filter(f => f.properties.building_id === p.osm_id),
+      ...labels.features.filter(f => f.properties.osm_id === p.osm_id),
+    ];
+    assert.equal(matches.length, 1, p.name_zh);
+    const { label_zh, label_en } = matches[0].properties;
+    assert.ok(label_zh.endsWith(`\n≥${p.levels_min} 層`), p.name_zh);
+    assert.ok(label_en.endsWith(`\n≥${p.levels_min} F`), p.name_zh);
+  }
+});
+
+test('多個景點共用別名或僅距離接近，保留建物下限，不誤標景點', () => {
+  const b = bld({ levels_min: 6 });
+  const buildings = { features: [b] };
+  const spots = view([ringCentre(b), ringCentre(b), ringCentre(b)], ['乙', '丙', '丁']);
+  spots.forEach((f, i) => Object.assign(f.properties, { pos: 'p' + i, aliases: i < 2 ? ['甲'] : [] }));
+  const exported = sanitizeSpotsForPublicBuild({ features: spots }, buildings);
+  const points = spotLabelFeatures(buildings, exported.features, 'keelung');
+  assert.ok(points.every(f => f.properties.label_zh === f.properties.name_zh));
+  const labels = buildingLabelData(buildings, {}, points, 'keelung');
+  assert.deepEqual(labels.features.map(f => f.properties.label_zh), ['甲\n≥6 層']);
+});

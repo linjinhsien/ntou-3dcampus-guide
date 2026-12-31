@@ -71,11 +71,28 @@ function withLabels(props) {
   return { ...props, label_zh: buildingLabelText(props, 'zh'), label_en: buildingLabelText(props, 'en') };
 }
 
+// 只沿用匯出時雙向唯一配對的建物。距離近或共用別名都不代表是同一棟。
+export function spotLabelFeatures(buildingsData, viewFeatures, campus) {
+  const lower = new Map();
+  for (const { properties: p } of buildingsData.features) {
+    if (p.campus === campus && p.osm_id && classifyBuilding(p) === 'lower-bound') {
+      lower.set(p.osm_id, p.levels_min);
+    }
+  }
+  return viewFeatures.map(f => {
+    const p = f.properties;
+    const levels_min = lower.get(p.building_id);
+    return { ...f, properties: withLabels(levels_min ? { ...p, levels_min } : p) };
+  });
+}
+
 export function buildingLabelData(buildingsData, facilities, viewFeatures, campus) {
+  const annotated = new Set();
   const spotNames = new Set();
   const spotCoords = [];
   for (const f of viewFeatures) {
     const p = f.properties;
+    if (p.building_id && validMin(p.levels_min)) annotated.add(p.building_id);
     if (p.name_zh) spotNames.add(p.name_zh);
     for (const alias of p.aliases ?? []) {
       if (alias) spotNames.add(alias);
@@ -87,7 +104,10 @@ export function buildingLabelData(buildingsData, facilities, viewFeatures, campu
     const p = f.properties;
     if (p.campus !== campus || (!p.name_zh && !p.name_en)) continue;
     const centre = ringCentroid(f.geometry);
-    if ((p.name_zh && spotNames.has(p.name_zh)) || spotCoords.some((c) => distanceMeters(centre, c) < LABEL_DEDUP_METERS)) {
+    // 下限只能在資訊已轉移至景點時去重，否則保留獨立建物標籤。
+    if (classifyBuilding(p) === 'lower-bound') {
+      if (annotated.has(p.osm_id)) continue;
+    } else if ((p.name_zh && spotNames.has(p.name_zh)) || spotCoords.some((c) => distanceMeters(centre, c) < LABEL_DEDUP_METERS)) {
       continue;
     }
     features.push({

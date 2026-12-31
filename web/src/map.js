@@ -1,6 +1,6 @@
 // 使用 v5：v6 的主程式與 worker 各含一份共用碼，gzip 合計約 407 KB，超過 350 KB 預算。
 import { campusOf } from './campus.js';
-import { COLORS, buildingLabelData, buildingLabelField, buildingLabelSize, prepareBuildings } from './building-model.js';
+import { COLORS, spotLabelFeatures, buildingLabelData, buildingLabelField, buildingLabelSize, prepareBuildings } from './building-model.js';
 import boundaries from '../../data/campus-boundaries.geojson?raw';
 import facilitiesRaw from '../../data/campus-facilities.geojson?raw';
 import maplibregl from 'maplibre-gl';
@@ -31,8 +31,9 @@ function fitVisible(map, view) {
   }
 }
 
-function campusView(spots, campus) {
-  const features = spots.filter(f => f.geometry && campusOf(f.properties.campus) === campus);
+function campusView(spots, campus, buildingsData) {
+  const located = spots.filter(f => f.geometry && campusOf(f.properties.campus) === campus);
+  const features = spotLabelFeatures(buildingsData, located, campus);
   const bounds = new LngLatBounds();
   for (const f of features) bounds.extend(f.geometry.coordinates);
   // 初始視角也要涵蓋該校區的設施點（例如第五宿舍離其他景點較遠，否則預設畫面外看不到）。
@@ -143,7 +144,7 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
   const [style, buildingsData] = await Promise.all([response.json(), buildingsResponse.json()]);
   style.layers = style.layers.filter((l) => !DROPPED_SOURCE_LAYERS.has(l['source-layer']));
 
-  const initial = campusView(spots, campus);
+  const initial = campusView(spots, campus, buildingsData);
   const map = new Map({
     container,
     style,
@@ -170,7 +171,7 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
   map.addLayer({ id: 'clusters', type: 'circle', source: 'spots', filter: ['has', 'point_count'], paint: { 'circle-color': '#053a5f', 'circle-radius': 16 } });
   map.addLayer({
     id: 'spot-labels', type: 'symbol', source: 'spots', filter: ['!', ['has', 'point_count']],
-    layout: { 'text-field': ['get', `name_${lang}`], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.2], 'text-anchor': 'top' },
+    layout: { 'text-field': buildingLabelField(lang), 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.2], 'text-anchor': 'top' },
     paint: { 'text-halo-color': '#fff', 'text-halo-width': 1.5 },
   });
   map.addLayer({
@@ -239,14 +240,14 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
       if (campus === next) return;
       map.stop();
       campus = next;
-      const view = campusView(spots, campus);
+      const view = campusView(spots, campus, buildingsData);
       applyView(view);
       map.getSource('spots').setData(view.data);
       fitVisible(map, view);
     },
     setLang: (next) => {
       lang = next;
-      map.setLayoutProperty('spot-labels', 'text-field', ['get', `name_${next}`]);
+      map.setLayoutProperty('spot-labels', 'text-field', buildingLabelField(next));
       for (const layer of ['campus-building-labels', 'campus-facility-labels']) {
         if (!map.getLayer(layer)) continue;
         map.setLayoutProperty(layer, 'text-field', buildingLabelField(next));
