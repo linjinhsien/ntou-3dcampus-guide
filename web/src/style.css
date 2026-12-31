@@ -42,6 +42,6 @@ footer { padding: 2px 8px; font-size: 12px; text-align: right; }
 .swatch { flex: none; width: 16px; height: 16px; border-radius: 3px; border: 1px solid #0003; }
 .swatch.verified { background: #8fb3c9; }
 .swatch.lower-bound { background: #d9b86c; }
-.swatch.flat { background: #c9c9c9; }
+.swatch.unknown-default { background: #c58fd6; }
 .swatch.pier { background: #9fc3d1; }
 #map[hidden] ~ #legend { display: none; }

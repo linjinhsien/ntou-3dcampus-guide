@@ -112,7 +112,7 @@ test.describe('假資料：下限樓層與碼頭', () => {
     expect(result.height).toEqual(['get', 'render_height_m']);
     expect(result.buildings['way/9001']).toMatchObject({ render_kind: 'lower-bound', render_height_m: 21 });
     expect(result.buildings['way/9002']).toMatchObject({ render_kind: 'verified', render_height_m: 10.5 });
-    expect(result.buildings['way/9003']).toMatchObject({ render_kind: 'flat', render_height_m: 0 });
+    expect(result.buildings['way/9003']).toMatchObject({ render_kind: 'unknown-default', render_height_m: 10.5 });
     expect(result.buildings['way/9004']).toBeUndefined();
     expect(result.piers['way/9004']).toMatchObject({ render_kind: 'pier', render_height_m: 0 });
     expect(result.pierLayer).toBe('fill');
@@ -168,8 +168,7 @@ test.describe('假資料：下限樓層與碼頭', () => {
     expect(lr - lb, `lower ${px.lower}`).toBeGreaterThan(30);
     expect(lr, `lower ${px.lower}`).toBeGreaterThan(lg);
     expect(px.verified[2] - px.verified[0], `verified ${px.verified}`).toBeGreaterThan(20);
-    expect(Math.abs(px.flat[0] - px.flat[2]), `flat ${px.flat}`).toBeLessThan(12);
-    expect(px.flat[0], `flat ${px.flat}`).toBeGreaterThan(60);
+    expect(px.flat[0] + px.flat[2] - 2 * px.flat[1], `unknown-default ${px.flat}`).toBeGreaterThan(30);
     const hex = [0x9f, 0xc3, 0xd1];
     for (let i = 0; i < 3; i++) expect(Math.abs(px.pier[i] - hex[i]), `pier ${px.pier}`).toBeLessThanOrEqual(20);
     expect(px.empty, `empty ${px.empty}`).not.toEqual(px.pier);
@@ -184,7 +183,7 @@ test.describe('假資料：下限樓層與碼頭', () => {
     await expect(legend.locator('li').first()).toBeHidden();
     await expect(legend.locator('summary')).toHaveText('圖例');
     await legend.locator('summary').click();
-    await expect(legend.locator('li')).toHaveText(['已查證樓層', '至少 N 層（實際可能更高）', '樓層未知（平面）', '碼頭／水上平台（平面）']);
+    await expect(legend.locator('li')).toHaveText(['已查證樓層', '至少 N 層（實際可能更高）', '樓層未查證（以預設高度示意，非實際）', '碼頭／水上平台（平面）']);
     const box = await legend.boundingBox();
     const nav = await page.locator('.maplibregl-ctrl-top-right').boundingBox();
     expect(box.x).toBeGreaterThanOrEqual(0);
@@ -192,7 +191,7 @@ test.describe('假資料：下限樓層與碼頭', () => {
     await page.screenshot({ path: 'docs/screenshots/legend-375-zh.png' });
     await page.click('#lang');
     await expect(legend.locator('summary')).toHaveText('Legend');
-    await expect(legend.locator('li')).toHaveText(['Verified floors', 'At least N floors (may be taller)', 'Floors unknown (flat)', 'Pier / floating platform (flat)']);
+    await expect(legend.locator('li')).toHaveText(['Verified floors', 'At least N floors (may be taller)', 'Floors unverified (default height, illustrative)', 'Pier / floating platform (flat)']);
     await page.screenshot({ path: 'docs/screenshots/legend-375-en.png' });
   });
 

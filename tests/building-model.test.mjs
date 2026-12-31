@@ -3,7 +3,7 @@ import { sanitizeSpotsForPublicBuild } from '../scripts/export-public-spots.mjs'
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  METERS_PER_LEVEL, LABEL_DEDUP_METERS, COLORS,
+  METERS_PER_LEVEL, DEFAULT_UNKNOWN_LEVELS, LABEL_DEDUP_METERS, COLORS,
   classifyBuilding, renderHeightMeters, buildingLabelField, buildingLabelText,
   spotLabelFeatures, buildingLabelData, prepareBuildings,
 } from '../web/src/building-model.js';
@@ -20,8 +20,8 @@ const bld = (props, lng = 121.77, lat = 25.15) => ({
 test('classifyBuilding：四種分類', () => {
   assert.equal(classifyBuilding({ levels: 5 }), 'verified');
   assert.equal(classifyBuilding({ levels: null, levels_min: 6 }), 'lower-bound');
-  assert.equal(classifyBuilding({ levels: null }), 'flat');
-  assert.equal(classifyBuilding({}), 'flat');
+  assert.equal(classifyBuilding({ levels: null }), 'unknown-default');
+  assert.equal(classifyBuilding({}), 'unknown-default');
   assert.equal(classifyBuilding({ kind: 'pier', levels: null }), 'pier');
 });
 
@@ -32,15 +32,17 @@ test('classifyBuilding：levels 與 levels_min 並存以 levels 為準；碼頭�
 });
 
 test('classifyBuilding：無效的 levels_min（0、16、小數、字串）視為平面', () => {
-  for (const bad of [0, 16, 2.5, '6', -1, NaN]) assert.equal(classifyBuilding({ levels: null, levels_min: bad }), 'flat', String(bad));
+  for (const bad of [0, 16, 2.5, '6', -1, NaN]) assert.equal(classifyBuilding({ levels: null, levels_min: bad }), 'unknown-default', String(bad));
 });
 
 test('renderHeightMeters：各類高度', () => {
   assert.equal(METERS_PER_LEVEL, 3.5);
   assert.equal(renderHeightMeters({ levels: 4 }), 14);
   assert.equal(renderHeightMeters({ levels: null, levels_min: 6 }), 21);
-  assert.equal(renderHeightMeters({ levels: null }), 0);
-  assert.equal(renderHeightMeters({}), 0);
+  assert.equal(DEFAULT_UNKNOWN_LEVELS, 3);
+  assert.equal(renderHeightMeters({ levels: null }), 10.5);
+  assert.equal(renderHeightMeters({}), 10.5);
+  assert.equal(renderHeightMeters({ kind: 'pier', levels: null }), 0);
 });
 
 test('renderHeightMeters：levels 與 levels_min 並存取 levels；height_m 優先', () => {
@@ -60,15 +62,31 @@ test('prepareBuildings：加上 render_height_m / render_kind，不修改輸入'
   const out = prepareBuildings(input);
   assert.deepEqual(input, snapshot);
   assert.notEqual(out, input);
-  assert.deepEqual(out.features.map((f) => f.properties.render_kind), ['verified', 'lower-bound', 'flat', 'pier']);
-  assert.deepEqual(out.features.map((f) => f.properties.render_height_m), [10.5, 21, 0, 0]);
+  assert.deepEqual(out.features.map((f) => f.properties.render_kind), ['verified', 'lower-bound', 'unknown-default', 'pier']);
+  assert.deepEqual(out.features.map((f) => f.properties.render_height_m), [10.5, 21, 10.5, 0]);
   assert.equal(out.features[0].properties.name_zh, '甲');
   assert.equal('render_kind' in input.features[0].properties, false);
 });
 
 test('COLORS：四種顏色互不相同且符合規格', () => {
-  assert.deepEqual(COLORS, { verified: '#8fb3c9', 'lower-bound': '#d9b86c', flat: '#c9c9c9', pier: '#9fc3d1' });
+  assert.deepEqual(COLORS, { verified: '#8fb3c9', 'lower-bound': '#d9b86c', 'unknown-default': '#c58fd6', pier: '#9fc3d1' });
   assert.equal(new Set(Object.values(COLORS)).size, 4);
+});
+
+test('預設高度只供顯示：prepareBuildings 不寫回 levels，且不影響已查證與下限', () => {
+  const out = prepareBuildings({ type: 'FeatureCollection', features: [bld({})] });
+  assert.equal(out.features[0].properties.levels, null);
+  assert.equal('levels_min' in out.features[0].properties, false);
+  assert.equal(out.features[0].properties.render_height_m, DEFAULT_UNKNOWN_LEVELS * METERS_PER_LEVEL);
+});
+
+test('真實資料：基隆 23／馬祖 2 已查證、14 下限、25 未查證預設高度、1 碼頭；data levels 不被填補', () => {
+  const data = JSON.parse(readFileSync(new URL('../data/campus-buildings.geojson', import.meta.url), 'utf8'));
+  const counts = {};
+  for (const f of data.features) counts[classifyBuilding(f.properties)] = (counts[classifyBuilding(f.properties)] ?? 0) + 1;
+  assert.deepEqual(counts, { verified: 25, 'lower-bound': 14, 'unknown-default': 25, pier: 1 });
+  const unknown = data.features.filter((f) => classifyBuilding(f.properties) === 'unknown-default');
+  assert.ok(unknown.every((f) => f.properties.levels === null && renderHeightMeters(f.properties) > 0));
 });
 
 test('buildingLabelText：lower-bound 附註 ≥N 層／≥N F，其餘不附註', () => {
