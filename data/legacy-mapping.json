@@ -4,8 +4,15 @@
     "/index.html": "/?campus=keelung",
     "/index2.html": "/?campus=matsu",
     "/index_zh.html": "/?lang=zh",
-    "/index_en.html": "/?lang=en"
+    "/index_en.html": "/?lang=en",
+    "/index_style.css": "/"
   },
+  "assetDirs": [
+    "Build",
+    "Build2",
+    "TemplateData",
+    "web720"
+  ],
   "pos": {
     "60": "p60"
   }
