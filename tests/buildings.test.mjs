@@ -21,6 +21,9 @@ test('缺樓層：release 失敗、draft 通過', () => {
   assert.deepEqual(rules({ levels: null }), ['missing-levels']);
   assert.deepEqual(rules({ levels: null }, undefined, false), []);
 });
+test('pier 碼頭免樓層：release 不報 missing-levels', () => {
+  assert.deepEqual(rules({ kind: 'pier', levels: null, levels_source: null, levels_checked_on: null }), []);
+});
 test('缺來源或查核日期', () => {
   assert.deepEqual(rules({ levels_source: null }), ['missing-source']);
   assert.deepEqual(rules({ levels_checked_on: null }), ['missing-source']);
@@ -37,10 +40,10 @@ test('ID 重複', () => {
   const f = { properties: good, geometry: square(121.775, 25.15) };
   assert.deepEqual(validateBuildings({ features: [f, f] }).map((e) => e.rule), ['duplicate-id']);
 });
-test('repo 內資料含基隆 57 + 馬祖 7 共 64 棟並通過 draft 驗證', () => {
+test('repo 內資料含基隆 58 + 馬祖 7 共 65 棟並通過 draft 驗證', () => {
   const data = JSON.parse(readFileSync('data/campus-buildings.geojson', 'utf8'));
-  assert.equal(data.features.length, 64);
-  assert.equal(data.features.filter((f) => f.properties.campus === 'keelung').length, 57);
+  assert.equal(data.features.length, 65);
+  assert.equal(data.features.filter((f) => f.properties.campus === 'keelung').length, 58);
   assert.equal(data.features.filter((f) => f.properties.campus === 'matsu').length, 7);
   const mulan = data.features.find((f) => f.properties.osm_id === 'way/1495014006');
   assert.ok(mulan, '應包含木蘭海洋海事教育大樓');
