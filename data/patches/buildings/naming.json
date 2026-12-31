@@ -1,0 +1,134 @@
+{
+  "group": "naming",
+  "generated_on": "2026-12-31",
+  "entries": [
+    {
+      "osm_id": "way/367832868",
+      "name_zh": "郵局",
+      "name_en": "Post Office",
+      "name_evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/752429059.jpg",
+          "quote": "7 郵局 F4",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/690289344.jpg",
+          "quote": "7 Post Office F4",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "high",
+      "note": "官方「基隆主校區地圖」（中文版 JPG 與英文版 JPG，頁面 https://ga.ntou.edu.tw/p/405-1015-44293,c13816.php?Lang=zh-tw）圖例 #7 為郵局／Post Office（F4），圖上緊鄰濱海校門與綜合研究中心。把圖例 #1–#10、#21–#23 等 20 個已具名建物做仿射對位後，本多邊形落在圖上 #7 圖釘與郵局標誌處。另有獨立佐證：OSM node/8405679190「海洋大學郵局」（amenity=post_office，北寧路2號，source=data.gov.tw 中華郵政資料）距本多邊形中心約 1 m（景點 p20）。限制：quote 取自圖片內的圖例文字（頁面 HTML 只有圖片 alt），非網頁文字。"
+    },
+    {
+      "osm_id": "way/1495010199",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "未能以官方資料確認，name_zh 維持 null。官方地圖上此位置（工學院 #61 與海洋工程綜合實驗館 #56 之間）有 #58 河工一館、#60 造船系館。把 OSM 多邊形疊到官方地圖後，這個 301 m² 的細長矩形最接近 #58 河工一館緊貼主棟的低矮長條附屬翼（圖上無獨立編號），不是 #60。但 OSM 的「工學院」way/367832850（3247 m²）涵蓋 #58 主棟、#60、#61 一帶，圖是示意性斜視插畫，定位誤差約 20–30 m，無法確認這個多邊形等同「河工一館」整棟、僅其附屬翼，或另一棟，故不填。候選：河工一館（可能性較高，可能只是其附屬翼）、造船系館（可能性低）。建議：由人用全景確認；若只是河工一館的附屬翼，建議地圖上不單獨標名稱。另外 data/spots.geojson 的 p44 河工一館、p45 造船系館目前也沒有座標，也沒有 OSM 專屬多邊形可對應。"
+    },
+    {
+      "osm_id": "way/1495028535",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "未能以官方資料確認，name_zh 維持 null。129 m² 的小型建物，OSM building:levels=2（僅線索）。疊到官方地圖後最接近 #47 食安所館（H3，圖上為緊貼 #46 海洋系館的小棟深色屋頂建物），次要候選為 #46 海洋系館、#53 食品科學系館（後者已有具名多邊形 way/367832846）。因圖為示意斜視插畫且鄰近建物密集（定位誤差約 20–30 m），不能在 #46／#47 之間定案，故不填。建議由人用全景確認。"
+    },
+    {
+      "osm_id": "way/1495029475",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "未能以官方資料確認，name_zh 維持 null。754 m²，OSM building:levels=2（僅線索）。疊到官方地圖後最接近 #44 養殖溫室（H3；圖上灰色屋頂的方正建物，鄰近 #41 海事大樓丙棟）。但圖上 #41／#44 一帶建物重疊且為斜視，定位誤差約 20–30 m，且「養殖溫室」是否為本棟沒有官方文字可佐證，故不填。候選：養殖溫室（較可能）、海洋系館 #46。建議由人用全景確認。"
+    },
+    {
+      "osm_id": "way/1495030738",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "未能以官方資料確認，name_zh 維持 null。427 m² 的 L 形多邊形，OSM building:levels=2（僅線索）。疊到官方地圖後最接近 #42 校史博物館（H3；圖上為與海事大樓甲棟 #39 相連、帶煙囪狀塔樓的小棟建築）。但定位誤差約 20–30 m，緊鄰 #39 海事大樓甲棟與 #44，沒有官方文字說明此多邊形就是校史博物館，故不填。候選：校史博物館（較可能）、海事大樓甲棟 #39 的附屬部分（OSM way/367832837 已具名為海事大樓）。建議由人用全景確認。"
+    },
+    {
+      "osm_id": "way/1519743828",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "OSM 標籤為 amenity=toilets（building=yes，約 14–17 m²），是附屬設施而非教學或行政建物。官方基隆主校區地圖 #1–#70 的圖例沒有廁所項目，查無官方名稱，故維持 null，不自創名稱。位於體育館（#23）東側、學生活動中心（#22）西側約 50 m 內。 提議：地圖上不標名稱、不拉伸成 3D 量體（只提議，本批未改任何資料）。"
+    },
+    {
+      "osm_id": "way/1519743829",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "OSM 標籤為 amenity=toilets（building=yes，約 14–17 m²），是附屬設施而非教學或行政建物。官方基隆主校區地圖 #1–#70 的圖例沒有廁所項目，查無官方名稱，故維持 null，不自創名稱。位於海事大樓南側約 56 m、女一舍約 70 m；同區已有名為「男厠」的 way/1519743830，但那是 OSM 使用者自訂名稱，不是官方名稱，故不沿用。 提議：地圖上不標名稱、不拉伸成 3D 量體（只提議，本批未改任何資料）。"
+    },
+    {
+      "osm_id": "way/1519743831",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "OSM 標籤為 amenity=toilets（building=yes，約 14–17 m²），是附屬設施而非教學或行政建物。官方基隆主校區地圖 #1–#70 的圖例沒有廁所項目，查無官方名稱，故維持 null，不自創名稱。位於學生活動中心（#22）東側約 13 m。 提議：地圖上不標名稱、不拉伸成 3D 量體（只提議，本批未改任何資料）。"
+    },
+    {
+      "osm_id": "way/1520837769",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "未能以官方資料確認，name_zh 維持 null（原名 Amungus 為惡搞名，已清除；OSM v2 仍帶 layer=1、building:levels=1）。371 m²，輪廓不規則（圓弧狀凸塊，不像一般建物）。疊到官方地圖後整個多邊形落在 #57 壘球場（B4）紅色場地的內部，不在任何已編號建物上；官方地圖圖例 #1–#70 沒有任何建物位於該處。判斷：很可能不是建物（可能是場地內的看台、土丘或誤繪）。提議：地圖上不標名稱、不拉伸成 3D 量體（只提議，本批未改任何資料）；建議由人用全景或衛星影像確認，必要時向 OSM 回報。"
+    }
+  ]
+}
