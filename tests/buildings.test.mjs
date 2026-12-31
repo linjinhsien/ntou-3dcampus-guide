@@ -37,10 +37,14 @@ test('ID 重複', () => {
   const f = { properties: good, geometry: square(121.775, 25.15) };
   assert.deepEqual(validateBuildings({ features: [f, f] }).map((e) => e.rule), ['duplicate-id']);
 });
-test('repo 內資料含基隆 56 + 馬祖 7 共 63 棟並通過 draft 驗證', () => {
+test('repo 內資料含基隆 57 + 馬祖 7 共 64 棟並通過 draft 驗證', () => {
   const data = JSON.parse(readFileSync('data/campus-buildings.geojson', 'utf8'));
-  assert.equal(data.features.length, 63);
-  assert.equal(data.features.filter((f) => f.properties.campus === 'keelung').length, 56);
+  assert.equal(data.features.length, 64);
+  assert.equal(data.features.filter((f) => f.properties.campus === 'keelung').length, 57);
   assert.equal(data.features.filter((f) => f.properties.campus === 'matsu').length, 7);
+  const mulan = data.features.find((f) => f.properties.osm_id === 'way/1495014006');
+  assert.ok(mulan, '應包含木蘭海洋海事教育大樓');
+  assert.equal(mulan.properties.campus, 'keelung');
+  assert.equal(mulan.properties.levels, 7);
   assert.deepEqual(validateBuildings(data), []);
 });

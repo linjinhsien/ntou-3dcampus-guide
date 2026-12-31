@@ -10,6 +10,9 @@ writeFileSync(`${out}/spots.public.geojson`, JSON.stringify(sanitizeSpotsForPubl
   read('data/spots.geojson'), read('data/campus-buildings.geojson'),
 )));
 copyFileSync('data/campus-buildings.geojson', `${out}/campus-buildings.geojson`);
+if (existsSync('data/campus-facilities.geojson')) {
+  copyFileSync('data/campus-facilities.geojson', `${out}/campus-facilities.geojson`);
+}
 copyFileSync('data/LICENSE-ODbL.md', `${out}/LICENSE-ODbL.md`);
 copyFileSync('data/links.json', `${out}/links.json`);
 

@@ -6,6 +6,7 @@ import { isPointInRing } from './lib/geo.mjs';
 const OUT = 'data/campus-buildings.geojson';
 const EXCLUSIONS = 'data/buildings-exclusions.md';
 const CAMPUS_WAYS = [220816325, 197748876]; // 基隆 relation/5473923 的 outer ways
+const EXTRA_KEELUNG_WAYS = [1495014006]; // 校外但列於海大官方基隆主校區圖 #54（木蘭海洋海事教育大樓）
 const MATSU_CAMPUS_WAY = 237174204; // 馬祖校區（北竿鄉坂里村 59 號）
 const SCHOOL_WAY = 220821517; // 海大附中
 const UA = { 'User-Agent': 'ntou-3dcampus-guide/0.1 (github.com/linjinhsien/ntou-3dcampus-guide)' };
@@ -116,7 +117,8 @@ for (const el of keelungElements) {
     excluded.push(`| ${el.type}/${el.id} | ${el.tags?.name ?? '（未命名）'} | 位於海大附中範圍（way/${SCHOOL_WAY}） |`);
     continue;
   }
-  if (!keelungRings.some((r) => isPointInRing(centre, r))) continue;
+  const isExtra = el.type === 'way' && EXTRA_KEELUNG_WAYS.includes(el.id);
+  if (!isExtra && !keelungRings.some((r) => isPointInRing(centre, r))) continue;
   keelungFeatures.push(toFeature(el, ring, 'keelung'));
 }
 

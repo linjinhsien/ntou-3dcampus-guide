@@ -9,7 +9,7 @@ Contains information from OpenStreetMap, which is made available here under the 
 
 ## 修改方式（ODbL §4.6）
 
-網站提供完整的衍生資料庫（`data/campus-buildings.geojson`，涵蓋基隆 `relation/5473923` 56 棟與馬祖 `way/237174204` 7 棟 OSM 建物）供下載。產生方式為 `scripts/init-buildings.mjs`，之後以 Git 追蹤人工修正：名稱勘誤、移除惡搞名稱、補樓層與來源。
+網站提供完整的衍生資料庫（`data/campus-buildings.geojson`，涵蓋基隆 57 棟（含 `relation/5473923` 內 56 棟及校外 `way/1495014006`）與馬祖 `way/237174204` 7 棟，共 64 棟 OSM 建物；另附校外門牌點位 `data/campus-facilities.geojson`）供下載。產生方式為 `scripts/init-buildings.mjs`，之後以 Git 追蹤人工修正：名稱勘誤、移除惡搞名稱、補樓層與來源。
 
 ## 分享要求
 

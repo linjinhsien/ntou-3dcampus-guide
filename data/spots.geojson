@@ -341,7 +341,15 @@
         "campus": "xiangfeng",
         "name_zh": "綜合一館",
         "name_en": "General Purpose Building 1",
-        "aliases": [],
+        "aliases": [
+          "海洋科學與資源學院",
+          "地球科學研究所",
+          "應用地球科學研究所",
+          "應用地球科學所",
+          "海洋事務與資源管理研究所",
+          "海洋資源管理研究所",
+          "海洋資源研究所"
+        ],
         "desc_zh": null,
         "desc_en": null,
         "desc_status": "missing",
@@ -412,7 +420,10 @@
         "name_en": "College of Life Science",
         "aliases": [
           "生科院",
-          "生命科學院館"
+          "生命科學院館",
+          "水產養殖學系",
+          "水產養殖系館",
+          "海洋中心"
         ],
         "desc_zh": null,
         "desc_en": null,
