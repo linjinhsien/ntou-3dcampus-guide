@@ -13,7 +13,7 @@ test('_redirects 與 .htaccess 已知入口一致，Apache 另有舊路徑備援
   const cf = toCloudflareRedirects(mapping).split('\n').filter(l => l && !l.startsWith('#'));
   const ap = toHtaccess(mapping, headers).split('\n').filter(l => l.startsWith('RewriteRule '));
   const exact = redirectRules(mapping);
-  assert.equal(exact.length, 4);
+  assert.equal(exact.length, 5);
   assert.equal(cf.length, exact.length + LEGACY_ASSET_DIRS.length * 2);
   assert.equal(ap.length, exact.length + LEGACY_ASSET_DIRS.length + 1);
   assert.match(ap.at(-1), /R=301,L,QSD/);
@@ -80,4 +80,72 @@ test('混合內容掃描：抓到 http 圖片，放行命名空間與已登錄�
   const html = '<img src="http://example.com/a.png">\n<svg xmlns="http://www.w3.org/2000/svg"></svg>\n<a href="http://old.dept.edu/">x</a>';
   const hits = findHttpUrls(html, ['http://old.dept.edu/']);
   assert.deepEqual(hits.map(h => [h.line, h.url]), [[1, 'http://example.com/a.png']]);
+});
+
+// ---- WP-I：舊站 web720/ 與根目錄樣式表轉址 ----
+const NEW_SITE_TOP = ['assets', 'data', 'pano', '.well-known', 'index.html', 'src', '404.html', '_redirects', '_headers', '.htaccess'];
+
+// 以 Cloudflare Pages 規則語意比對：精確或結尾 /* 前綴；先出現者優先。
+function cfMatch(rules, path) {
+  for (const l of rules) {
+    const [from, to] = l.split(' ');
+    if (from === path) return to;
+    if (from.endsWith('/*') && path.startsWith(from.slice(0, -1))) return to;
+  }
+  return null;
+}
+const cfRules = () => toCloudflareRedirects(mapping).split('\n').filter(l => l && !l.startsWith('#'));
+
+test('web720 與其子路徑（含 Panorama_Figures）一律 301 到首頁', () => {
+  assert.ok(LEGACY_ASSET_DIRS.includes('web720'));
+  const rules = cfRules();
+  for (const p of ['/web720', '/web720/map.js', '/web720/information.js', '/web720/style.css',
+    '/web720/Panorama_Figures/school/p01.jpg', '/web720/Panorama_Figures/school/list.png', '/index_style.css']) {
+    assert.equal(cfMatch(rules, p), '/', p);
+  }
+  const ap = toHtaccess(mapping, headers);
+  assert.match(ap, /\^web720\(\/\.\*\)\?\$/);
+  assert.match(ap, /\^index_style\\\.css\$/);
+});
+
+test('舊路徑前綴不與新站資源衝突', () => {
+  const rules = cfRules();
+  for (const d of LEGACY_ASSET_DIRS) {
+    assert.ok(!NEW_SITE_TOP.includes(d), `${d} 與新站頂層名稱衝突`);
+    assert.ok(!NEW_SITE_TOP.some(t => d.startsWith(t + '/') || t.startsWith(d + '/')));
+  }
+  for (const p of ['/assets/index-abc.js', '/data/spots.geojson', '/data/campus-buildings.geojson', '/pano/index.json',
+    '/pano/p12-2k.webp', '/.well-known/security.txt', '/index.html-not', '/web7200/x', '/webx']) {
+    if (p === '/index.html-not') continue;
+    assert.equal(cfMatch(rules, p), null, `${p} 不應被轉址`);
+  }
+  // Apache 備援也必須排除新站目錄。
+  assert.match(toHtaccess(mapping, headers), /\(\?!\(\?:assets\|data\|pano\|\\\.well-known\)/);
+  // 所有轉址目標都是新站首頁（含查詢字串），不得指向舊前綴。
+  for (const l of rules) assert.ok(/^\/(\?[^ ]*)? 301$/.test(l.split(' ').slice(1).join(' ')), l);
+});
+
+test('Apache 與 Pages 規則數一致（每條 Pages 規則在 Apache 都有對應）', () => {
+  const cf = cfRules();
+  const ap = toHtaccess(mapping, headers).split('\n').filter(l => l.startsWith('RewriteRule '));
+  const exact = redirectRules(mapping).length;
+  const dirs = LEGACY_ASSET_DIRS.length;
+  assert.equal(cf.length, exact + dirs * 2);
+  assert.equal(ap.length, exact + dirs + 1);       // 另加 1 條未知路徑備援
+  for (const d of LEGACY_ASSET_DIRS) {
+    assert.ok(cf.includes(`/${d} / 301`) && cf.includes(`/${d}/* / 301`));
+    assert.ok(ap.some(l => l.startsWith(`RewriteRule "^${d}(/.*)?$"`)));
+  }
+});
+
+test('來源 JSON 的 assetDirs 與匯出常數一致', () => {
+  assert.deepEqual(mapping.assetDirs, LEGACY_ASSET_DIRS);
+  assert.equal(new Set(LEGACY_ASSET_DIRS).size, LEGACY_ASSET_DIRS.length);
+});
+
+test('反例：若加入 /data 或 /pano 前綴，衝突檢查會抓到', () => {
+  const bad = ['/data/* / 301', '/pano/* / 301'];
+  assert.equal(cfMatch(bad, '/data/spots.geojson'), '/');
+  assert.equal(cfMatch(bad, '/pano/index.json'), '/');
+  assert.equal(cfMatch(['/web720/* / 301'], '/web7200/x'), null);
 });
