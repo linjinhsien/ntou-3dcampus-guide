@@ -6,6 +6,8 @@ if (apache) args.push(`--ignore-certificate-errors-spki-list=${process.env.APACH
 
 export default defineConfig({
   testDir: 'e2e',
+  // 線上 smoke 只對已上線網址執行，請用 `npm run test:live`。
+  testIgnore: 'live-pages.spec.mjs',
   timeout: 90_000,
   workers: 1,
   use: {

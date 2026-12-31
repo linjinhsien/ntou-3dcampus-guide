@@ -15,7 +15,7 @@
 ## 3. 轉址
 
 - [x] 3.1 由 `data/legacy-mapping.json` 產生 `_redirects`（全部 301）與 `.htaccess`，驗證：單元測試比對兩種產出的規則數與內容一致（`node --test tests/deploy.test.mjs` 通過，Apache 容器已實測 `/` 不迴圈且 `?pos=60` 保留）
-- [ ] 3.2 `Build/*`、`Build2/*`、`TemplateData/*` 轉到首頁，未知路徑由前端改回 `/`，驗證：E2E 測試請求這些路徑與 3 個隨機舊網址，最終都在首頁（Apache HTTPS 已驗證 301 與最終網址；Pages 仍待受控 preview 驗證初始狀態碼）
+- [ ] 3.2 `Build/*`、`Build2/*`、`TemplateData/*` 轉到首頁，未知路徑由前端改回 `/`，驗證：E2E 測試請求這些路徑與 3 個隨機舊網址，最終都在首頁（Apache HTTPS 已驗證 301 與最終網址；Pages 仍待受控 preview 驗證初始狀態碼）（2026-12-31 PR #22：已補 `web720/*` 與 `/index_style.css` 轉址並以單元測試證明不與新站資源衝突；對線上 pages.dev 的唯讀 smoke 見 `docs/fact-check/live-pages-smoke.md`。未涵蓋的任意舊路徑在 Pages 仍為 404＋meta refresh，與 spec「MUST NOT 回傳 404」有落差，需人決定接受或改用其他方案）
 - [ ] 3.3 撰寫轉址自動測試（逐條檢查 301 與最終網址），驗證：在 preview 與 Apache 測試環境都通過（`e2e/apache.spec.mjs` 已在 Apache 逐條驗證 301、Location、最終 200 和瀏覽器網址，待 preview 環境）
 
 ## 4. 混合內容與安全標頭
@@ -23,7 +23,7 @@
 - [x] 4.1 實作建置產出 `http://` 靜態掃描（排除已登錄的外連），驗證：加入一張 http 圖片的測試分支讓 CI 失敗（2026-12-31 測試 PR #15 在 `web/public/mixed-test.html` 刻意加入 `http://example.com/mixed-test.jpg`，CI run https://github.com/linjinhsien/ntou-3dcampus-guide/actions/runs/52893966620 於 `Generate deploy files and scan mixed content` 步驟精準失敗並報 `dist/mixed-test.html:1  http://example.com/mixed-test.jpg`，Apache E2E 與 Lighthouse CI 皆通過，PR #15 已關閉未合併）
 - [x] 4.2 E2E 收集主控台混合內容警告（首頁、2 校區、77 景點、全景），驗證：警告數 0（本機 HTTPS Apache 驗證 77/77 景點及合成全景，主控台、CDP 混合內容事件與 HTTP 請求皆為 0。正式環境 AC3 尚未驗收）
 - [ ] 4.3 由 `deploy/headers.json` 產生 `_headers` 與 Apache `Header set`（CSP、HSTS），驗證：以 curl 檢查兩種環境的回應標頭相同（產生器、單元測試與 Apache 容器已驗證；待 Cloudflare preview）
-- [ ] 4.4 外連改用 https（可用者），其餘標註，並加每月排程重測，驗證：排程工作執行一次並產出報告（同一工作已由 PR 試跑並上傳報告，本機 31/35、GitHub 29/35 通過，兩張圖憑證結果不一致。待首次月排程驗收）
+- [ ] 4.4 外連改用 https（可用者），其餘標註，並加每月排程重測，驗證：排程工作執行一次並產出報告（同一工作已由 PR 試跑並上傳報告，本機 31/35、GitHub 29/35 通過，兩張圖憑證結果不一致。待首次月排程驗收）（2026-12-31 PR #25：6 筆無 https 的外連已查證 4 筆新官網、2 張舊地圖維持不納入並記錄憑證原因；其中 ios 與 files/11-1000-97 對應的是繼承單位或總覽頁，需人確認原意）
 
 ## 5. 部署流程、回復與退場
 
