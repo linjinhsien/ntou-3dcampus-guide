@@ -15,7 +15,7 @@ test('30 筆雙語草稿已同步至 spots.geojson 為 draft、符合文案規�
   const exported = sanitizeSpotsForPublicBuild(spots, buildings);
   const statusCount = { missing: 0, draft: 0, approved: 0 };
   for (const f of spots.features) statusCount[f.properties.desc_status]++;
-  assert.deepEqual(statusCount, { missing: 47, draft: 30, approved: 0 });
+  assert.deepEqual(statusCount, { missing: 39, draft: 38, approved: 0 });
 
   let matsu = 0;
   for (const [pos, draft] of Object.entries(drafts)) {

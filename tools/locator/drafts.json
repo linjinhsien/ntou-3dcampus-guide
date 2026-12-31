@@ -85,12 +85,14 @@
     "details": "樓層 10（學務處）；新舊名稱（第三宿舍）待確認；完工／啟用年、床位、面積 missing，待向學務處／總務處核對。"
   },
   "p35": {
-    "zh": "男三女二舍現稱為第四宿舍，位於北寧校區南側，提供學生住宿空間。建築師事務所作品資料記載，男三舍於一九九四年竣工，地下層設有餐廳，一樓為交誼空間，二至十樓規劃為寢室，反映九十年代校內宿舍的立體機能配置。實際床位與住宿辦法以校方公告為準。",
-    "en": "Men's Dormitory 3 and Women's Dormitory 2, now referred to as Dormitory 4, provide student housing on the south side of the Beining Campus. The project architect's record notes that Men's Dormitory 3 was completed in 1994, with a basement dining area, a first-floor lounge and residence rooms on floors two to ten. Current room arrangements follow official university housing notices.",
+    "zh": "男三女二舍現稱第四宿舍，為男女同棟、分樓層住宿的學生宿舍，並以電梯管制樓層，共提供 880 個床位。地下一樓設有第二餐廳，寢室於 2020 年暑假更新冷氣、冷氣計費系統與床組。床位與申請辦法以學務處公告為準。",
+    "en": "Men's Dormitory 3 and Women's Dormitory 2, now referred to as Dormitory 4, is a co-ed building where men and women live on separate floors, with elevator access controlled by floor. It offers 880 beds and has the second cafeteria on the basement level. In summer 2020 all rooms received new air conditioning, a new air-conditioning billing system and new bed sets. Bed numbers and applications follow Office of Student Affairs announcements.",
     "sources": [
-      "https://www.jjpan.com/project/residential/mens-student-dormitory-no-3-for-NTOU"
+      "https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=zh-tw",
+      "https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=en",
+      "https://stu.ntou.edu.tw/p/412-1023-7549.php?Lang=zh-tw"
     ],
-    "details": "樓層 10；完工年 1994（建築師事務所資料所載男三舍竣工年）；新舊名對應（第四宿舍）與合併棟 844 床核定數待確認；面積 missing。"
+    "details": "樓層：未寫（ntou.edu.tw 頁面未載）；床位 880（學務處第四宿舍頁）；2020 年暑假更新寢室設備（同頁）。舊稿的 1994 年竣工與樓層配置來自非校方網站，已移除。新舊名對應（男三女二舍＝第四宿舍）仍無 ntou.edu.tw 頁面直接載明，待審閱者確認。"
   },
   "p49": {
     "zh": "運動場位於濱海校區，設有田徑場、人工草皮球場及籃球場等設施，是海大師生進行體育課程、運動訓練與校內大型賽事活動的主要場地。開闊的場域鄰近海岸線，也支援全校性集會與日常體能活動，借用與開放時間以體育室公告為準。",

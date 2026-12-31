@@ -672,9 +672,9 @@
         "aliases": [
           "陸生動物實驗中心"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "陸生動物實驗中心隸屬生命科學院，前身為民國 83 年（1994 年）設立的動物房，民國 99 年（2010 年）12 月更名為現名。中心占地約 129 坪，分上下兩層，內有準備室、操作室與多間動物室，提供教師進行陸生動物實驗，並支援校內生物相關教學。",
+        "desc_en": "The Terrestrial Animal Experimental Center belongs to the College of Life Sciences. It grew out of an animal room established in 1994 and was renamed in December 2010. The center covers about 129 ping (roughly 425 square metres) on two floors, with a preparation room, handling rooms and several animal rooms. It provides facilities for terrestrial animal experiments by faculty and supports biology teaching.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p67.jpg",
           "id": "p67"
@@ -684,7 +684,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：陸生動物實驗中心（way/367832845），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://fs.ntou.edu.tw/p/405-1073-14383,c3531.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 52
         }
@@ -1228,9 +1233,9 @@
         "name_zh": "機械A館",
         "name_en": "Mechanical and Mechatronic Engineering Building A",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "機械與機電工程學系的系辦公室，依該系官網所載位於機械系A館 215 室。該系教學與研究涵蓋固體力學與材料科學、能源工程與流體力學、機電與控制、設計與製造，以及奈微米系統等領域。",
+        "desc_en": "According to its official website, the office of the Department of Mechanical and Mechatronic Engineering is in Room 215 of Mechanical and Mechatronic Engineering Building A. Teaching and research in the department cover solid mechanics and materials science, energy engineering and fluid mechanics, mechatronics and control, design and manufacturing, and nano/micro systems.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p26.jpg",
           "id": "p26"
@@ -1240,7 +1245,16 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：機械A館（way/1488646510），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://me.ntou.edu.tw/?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://me.ntou.edu.tw/?Lang=en",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 9
         }
@@ -1261,9 +1275,9 @@
         "name_zh": "育樂館",
         "name_en": "Recreation Building",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "育樂館提供籃球場與排球場，場地借用與相關洽詢由體育室體育活動組受理。開放時間、收費與預排時段會依體育室公告調整，使用前請先查詢。",
+        "desc_en": "The Recreation Building provides basketball and volleyball courts. Venue booking and enquiries are handled by the activities division of the Physical Education Office. Opening hours, fees and pre-arranged time slots may change, so please check the office's announcements before you visit.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p27.jpg",
           "id": "p27"
@@ -1273,7 +1287,16 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：育樂館（way/367681566），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://peadmin.ntou.edu.tw/p/412-1012-2912.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://peadmin.ntou.edu.tw/p/412-1012-2857.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 10
         }
@@ -1445,9 +1468,9 @@
         "name_zh": "海空大樓",
         "name_en": "Hai-Kong Building",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "海空大樓位於北寧校區（基隆市北寧路 2 號）。依各單位官網所載，海運暨管理學院院館位於 2 樓，海洋觀光管理學士學位學程（學系）系館位於 7 樓，海洋法律研究所位於 1 樓。各單位位置與樓層可能調整，請以單位官網公告為準。",
+        "desc_en": "The Hai-Kong Building is on the Beining Campus at No. 2, Beining Rd., Keelung. According to each unit's official website, the College of Maritime Science and Management is on the 2nd floor, the Bachelor Degree Program in Ocean Tourism Management is on the 7th floor, and the Institute of the Law of the Sea is on the 1st floor. Locations and floors may change, so please check each unit's website.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p32.jpg",
           "id": "p32"
@@ -1457,7 +1480,32 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：海空大樓（way/367681572），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://cmsm.ntou.edu.tw/?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://cmsm.ntou.edu.tw/?Lang=en",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://dotm.ntou.edu.tw/?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://r005.ntou.edu.tw/p/412-1005-3456.php?Lang=en",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://ils.ntou.edu.tw/?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://ils.ntou.edu.tw/?Lang=en",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 17
         }
@@ -1543,8 +1591,8 @@
         "name_zh": "男三女二舍",
         "name_en": "Men's Dorm 3 and Women's Dorm 2",
         "aliases": [],
-        "desc_zh": "男三女二舍現稱為第四宿舍，位於北寧校區南側，提供學生住宿空間。建築師事務所作品資料記載，男三舍於一九九四年竣工，地下層設有餐廳，一樓為交誼空間，二至十樓規劃為寢室，反映九十年代校內宿舍的立體機能配置。實際床位與住宿辦法以校方公告為準。",
-        "desc_en": "Men's Dormitory 3 and Women's Dormitory 2, now referred to as Dormitory 4, provide student housing on the south side of the Beining Campus. The project architect's record notes that Men's Dormitory 3 was completed in 1994, with a basement dining area, a first-floor lounge and residence rooms on floors two to ten. Current room arrangements follow official university housing notices.",
+        "desc_zh": "男三女二舍現稱第四宿舍，為男女同棟、分樓層住宿的學生宿舍，並以電梯管制樓層，共提供 880 個床位。地下一樓設有第二餐廳，寢室於 2020 年暑假更新冷氣、冷氣計費系統與床組。床位與申請辦法以學務處公告為準。",
+        "desc_en": "Men's Dormitory 3 and Women's Dormitory 2, now referred to as Dormitory 4, is a co-ed building where men and women live on separate floors, with elevator access controlled by floor. It offers 880 beds and has the second cafeteria on the basement level. In summer 2020 all rooms received new air conditioning, a new air-conditioning billing system and new bed sets. Bed numbers and applications follow Office of Student Affairs announcements.",
         "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p35.jpg",
@@ -1557,7 +1605,15 @@
         "coord_note": "OSM 自動候選比對：男三女二舍（way/367681576），待人工依全景移至實際拍攝點",
         "desc_sources": [
           {
-            "url": "https://www.jjpan.com/project/residential/mens-student-dormitory-no-3-for-NTOU",
+            "url": "https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=en",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://stu.ntou.edu.tw/p/412-1023-7549.php?Lang=zh-tw",
             "checked_on": "2026-12-31"
           }
         ],
@@ -1583,9 +1639,9 @@
         "aliases": [
           "體育館"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "體育館設有健身房、韻律教室、桌球教室、羽球教室、網球教室與室內跑道，於民國 100 年（2011 年）9 月 13 日正式營運。收費時段須辦理運動證或購票入場；開放時間與收費以體育室公告為準。",
+        "desc_en": "The Gymnasium offers a gym room, dance studio, table tennis room, badminton court, tennis court and indoor track. According to the Physical Education Office, it began official operation on 13 September 2011 (ROC year 100). Entry during chargeable hours requires a membership card or a ticket. Opening hours and fees may change, so please check the office's announcements.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p36.jpg",
           "id": "p36"
@@ -1595,7 +1651,16 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：體育館（way/367900184），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://peadmin.ntou.edu.tw/p/412-1012-2907.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://peadmin.ntou.edu.tw/p/412-1012-9931.php?Lang=en",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 23
         }
@@ -1771,9 +1836,9 @@
           "第二餐廳",
           "勇泉商場"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "第二餐廳（湧泉商場）設於第四宿舍地下一樓，與宿舍位於同一棟建築。本導覽不列出個別櫃位與營業時間，請以校方公告為準。",
+        "desc_en": "The 2nd Restaurant (Yongchuan Market) is on the basement level of Dormitory 4, in the same building as the dormitory. This guide does not list individual stalls or opening hours, so please check university announcements for current information.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p63.jpg",
           "id": "p63"
@@ -1783,7 +1848,16 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=en",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 20
         }
@@ -2114,9 +2188,9 @@
         "name_zh": "河工二館",
         "name_en": "Harbor and River Engineering Building 2",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "河工二館是河海工程學系（Department of Harbor and River Engineering）官方網站所列系址中的館舍之一，系址同時列出河工一館與河工二館。該系辦公與教學空間的實際分布，請以系所網站與現場標示為準。",
+        "desc_en": "Harbor and River Engineering Building 2 is one of two buildings, Building 1 being the other, that the Department of Harbor and River Engineering lists in the address on its official website. For the actual layout of offices and teaching spaces, please refer to the department website and on-site signs.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p42.jpg",
           "id": "p42"
@@ -2126,7 +2200,16 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：河工二館（way/367832852），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://hreweb.ntou.edu.tw/?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://hreweb.ntou.edu.tw/?Lang=en",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 54
         }
@@ -2176,9 +2259,9 @@
         "name_zh": "河工一館",
         "name_en": "Harbor and River Engineering Building 1",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "河工一館是河海工程學系（Department of Harbor and River Engineering）官方網站所列系址中的館舍之一，系址同時列出河工一館與河工二館。該系辦公與教學空間的實際分布，請以系所網站與現場標示為準。",
+        "desc_en": "Harbor and River Engineering Building 1 is one of two buildings, Building 2 being the other, that the Department of Harbor and River Engineering lists in the address on its official website. For the actual layout of offices and teaching spaces, please refer to the department website and on-site signs.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p44.jpg",
           "id": "p44"
@@ -2188,7 +2271,16 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://hreweb.ntou.edu.tw/?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://hreweb.ntou.edu.tw/?Lang=en",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 58
         }
