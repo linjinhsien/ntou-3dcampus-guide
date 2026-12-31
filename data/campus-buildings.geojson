@@ -1717,10 +1717,10 @@
     "campus": "keelung",
     "name_zh": "延平技術大樓",
     "name_en": null,
-    "levels": null,
+    "levels": 11,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
+    "levels_source": "survey",
+    "levels_checked_on": "2026-12-31",
     "levels_source_url": null,
     "osm_levels_hint": null
    }
@@ -2919,10 +2919,10 @@
     "campus": "keelung",
     "name_zh": "大型空蝕水槽實驗室",
     "name_en": null,
-    "levels": null,
+    "levels": 4,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
+    "levels_source": "survey",
+    "levels_checked_on": "2026-12-31",
     "levels_source_url": null,
     "osm_levels_hint": null
    }
