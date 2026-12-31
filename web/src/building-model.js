@@ -1,7 +1,9 @@
 // 建物渲染的純函式：不得 import maplibre 或碰 DOM，才能用 node:test 測。
 export const METERS_PER_LEVEL = 3.5;
 export const LABEL_DEDUP_METERS = 25;
-export const COLORS = { verified: '#8fb3c9', 'lower-bound': '#d9b86c', flat: '#c9c9c9', pier: '#9fc3d1' };
+// 缺樓層資料的建物以此預設層數擠出，只供顯示，不得寫回 data 的 levels。
+export const DEFAULT_UNKNOWN_LEVELS = 3;
+export const COLORS = { verified: '#8fb3c9', 'lower-bound': '#d9b86c', 'unknown-default': '#c58fd6', pier: '#9fc3d1' };
 
 const hasLevels = (p) => p.levels !== null && p.levels !== undefined;
 const validMin = (n) => Number.isInteger(n) && n >= 1 && n <= 15;
@@ -10,7 +12,7 @@ export function classifyBuilding(props) {
   if (props.kind === 'pier') return 'pier';
   if (hasLevels(props)) return 'verified';
   if (validMin(props.levels_min)) return 'lower-bound';
-  return 'flat';
+  return 'unknown-default';
 }
 
 export function renderHeightMeters(props) {
@@ -19,7 +21,7 @@ export function renderHeightMeters(props) {
   if (typeof props.height_m === 'number' && Number.isFinite(props.height_m)) return props.height_m;
   if (kind === 'verified') return props.levels * METERS_PER_LEVEL;
   if (kind === 'lower-bound') return props.levels_min * METERS_PER_LEVEL;
-  return 0;
+  return DEFAULT_UNKNOWN_LEVELS * METERS_PER_LEVEL;
 }
 
 export function prepareBuildings(collection) {

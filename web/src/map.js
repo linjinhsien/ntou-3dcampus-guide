@@ -62,9 +62,9 @@ function addBuildings(map, buildingsData, initialLabels, campus, lang) {
     source: 'buildings',
     filter: ['==', ['get', 'campus'], campus],
     paint: {
-      // 高度與顏色由 prepareBuildings 算好：已查證、至少 N 層（下限）、平面三類。
+      // 高度與顏色由 prepareBuildings 算好：已查證、至少 N 層（下限）、未查證（預設高度）三類。
       'fill-extrusion-height': ['get', 'render_height_m'],
-      'fill-extrusion-color': ['match', ['get', 'render_kind'], 'verified', COLORS.verified, 'lower-bound', COLORS['lower-bound'], COLORS.flat],
+      'fill-extrusion-color': ['match', ['get', 'render_kind'], 'verified', COLORS.verified, 'lower-bound', COLORS['lower-bound'], COLORS['unknown-default']],
       'fill-extrusion-opacity': 0.85,
     },
   }, 'spots');
