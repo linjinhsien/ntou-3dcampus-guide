@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [121.766473, 25.144371]
+      },
+      "properties": {
+        "osm_id": "node/12309892859",
+        "campus": "keelung",
+        "name_zh": "第五宿舍（國際學生宿舍）",
+        "name_en": "Dormitory 5 (International Student Dormitory)",
+        "address": "基隆市中正區祥豐街277號及279號",
+        "levels": 5,
+        "levels_source": "official",
+        "levels_checked_on": "2026-12-31",
+        "levels_source_url": "https://stu.ntou.edu.tw/p/404-1023-45219.php?Lang=zh-tw"
+      }
+    }
+  ]
+}

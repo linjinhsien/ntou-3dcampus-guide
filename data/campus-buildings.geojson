@@ -460,6 +460,48 @@
     "coordinates": [
      [
       [
+       121.7714391,
+       25.1514566
+      ],
+      [
+       121.7717091,
+       25.1513377
+      ],
+      [
+       121.7719267,
+       25.1516824
+      ],
+      [
+       121.7716896,
+       25.1517939
+      ],
+      [
+       121.7714391,
+       25.1514566
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1495014006",
+    "campus": "keelung",
+    "name_zh": "木蘭海洋海事教育大樓",
+    "name_en": "Mulan Maritime Education Building",
+    "levels": 7,
+    "height_m": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://stu.ntou.edu.tw/p/404-1023-97417.php?Lang=zh-tw",
+    "osm_levels_hint": 6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        121.7735027,
        25.1501542
       ],

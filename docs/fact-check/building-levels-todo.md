@@ -1,7 +1,7 @@
 # 建物樓層待查清單（F-10）
 
 - 查核日期：2026-12-31
-- 總計：`data/campus-buildings.geojson` 共 **63 棟**（基隆 56 棟、馬祖 7 棟），已確認地上總樓層數 **21/63 棟**（基隆 19/56 棟詳見 [add-map-landing-view.md](add-map-landing-view.md#f-10建物樓層基隆-1956馬祖-27合計-2163-已查證4263-待查)；馬祖 2/7 棟詳見 [add-matsu-campus-switch.md](add-matsu-campus-switch.md#馬祖校區-osm-建物與樓層查核2026-12-31)），尚待確認 **42/63 棟**（基隆 37 棟、馬祖 5 棟，本表全部維持 `levels: null`）。
+- 總計：`data/campus-buildings.geojson` 共 **64 棟**（基隆 57 棟〔含校外主校區圖 #54 木蘭大樓〕、馬祖 7 棟），已確認地上總樓層數 **22/64 棟**（基隆 20/57 棟詳見 [add-map-landing-view.md](add-map-landing-view.md#f-10建物樓層基隆-2057馬祖-27合計-2264-已查證4264-待查)；馬祖 2/7 棟詳見 [add-matsu-campus-switch.md](add-matsu-campus-switch.md#馬祖校區-osm-建物與樓層查核2026-12-31)），尚待確認 **42/64 棟**（基隆 37 棟、馬祖 5 棟，本表全部維持 `levels: null`）。
 - 嚴格原則：僅在官方或可驗證來源明確記載「地上總樓層數」時才填入 `levels`。凡僅有部分樓層線索（例如「某單位位於 4 樓」）、清潔範圍表未明載全棟、來源互有矛盾，或僅有 `osm_levels_hint` 者，一律保留 `null`。
 
 ## 建議人工處理方式
