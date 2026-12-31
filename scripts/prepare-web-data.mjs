@@ -6,7 +6,9 @@ import { LEVELS, publishablePositions } from './lib/pano.mjs';
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const out = 'web/public/data';
 mkdirSync(out, { recursive: true });
-writeFileSync(`${out}/spots.public.geojson`, JSON.stringify(sanitizeSpotsForPublicBuild(read('data/spots.geojson'))));
+writeFileSync(`${out}/spots.public.geojson`, JSON.stringify(sanitizeSpotsForPublicBuild(
+  read('data/spots.geojson'), read('data/campus-buildings.geojson'),
+)));
 copyFileSync('data/campus-buildings.geojson', `${out}/campus-buildings.geojson`);
 copyFileSync('data/LICENSE-ODbL.md', `${out}/LICENSE-ODbL.md`);
 copyFileSync('data/links.json', `${out}/links.json`);
