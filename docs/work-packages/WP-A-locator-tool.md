@@ -10,7 +10,7 @@
 
 必須做到：
 - 逐校區列出景點與狀態（missing / candidate / placed / verified），可跳到下一個未完成的點。
-- 寫入與驗證**重用 `scripts/review-spots.mjs` 與 `scripts/validate-data.mjs` 的邏輯**（匯入函式，不要複製規則）：定位者 ≠ 複核者、點必須落在校區邊界（含 30 公尺緩衝）、馬祖必須在北竿。
+- 寫入與驗證**重用 `scripts/review-spots.mjs` 與 `scripts/validate-data.mjs` 的邏輯**（匯入函式，不要複製規則；已匯出 `runReview(path, args)` 與 `validateProjectSpots(geojson, mode)`）：定位者 ≠ 複核者、點必須落在校區邊界（含 30 公尺緩衝）、馬祖必須在北竿。
 - 複核時顯示原定位者與依據，要求複核者輸入自己的代號；同一人不可複核自己的點。
 - 伺服器只綁 `127.0.0.1`，不接受外部連線；寫入前先備份 `data/spots.geojson` 到 `.cache/`。
 - 地圖上顯示 OSM candidate 座標作為參考，但**不得**一鍵標為 verified。
