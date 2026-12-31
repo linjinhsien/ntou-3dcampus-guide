@@ -79,11 +79,13 @@
 
 來源：<https://www.openstreetmap.org/copyright>、<https://opendatacommons.org/licenses/odbl/1-0/>
 
-## F-10：建物樓層（19/56 已查證，37/56 待查）
+## F-10：建物樓層（基隆 19/56、馬祖 2/7，合計 21/63 已查證、42/63 待查）
 
 查核日期：2026-12-31。嚴格紀律：僅在官方或可驗證來源明確記載該建物「**地上總樓層數**」（例如「地上 5 層」、「共 10 層」或完整 1F～NF 配置）時填入 `levels`、`levels_source: "official"`、`levels_checked_on: "2026-12-31"`、`levels_source_url`。其餘僅有部分樓層線索、清潔表未涵蓋全棟、來源矛盾，或僅有 `osm_levels_hint` 者一律維持 `levels: null`，詳列於 [building-levels-todo.md](building-levels-todo.md)。
 
-### 已填入官方／可驗證地上總樓層數（19/56 棟）
+> 馬祖校區 `way/237174204` 內 7 棟建物之查核紀錄（已查證 **2/7 棟**：`way/1448325165` 教學大樓 2F、`way/238452370` 王光祥暨海大校友國際學舍 3F；尚餘 5 棟待查）另詳見 [add-matsu-campus-switch.md](add-matsu-campus-switch.md#馬祖校區-osm-建物與樓層查核2026-12-31)。
+
+### 基隆校區：已填入官方／可驗證地上總樓層數（19/56 棟）
 
 > 以下 15 棟以 `ntou.edu.tw` 官方頁面為主要來源；另 4 棟（育樂館、海空大樓、男三女二舍、生命科學院館）以設計建築師事務所、承造商或合建專用單位國立空中大學官方頁面為主要來源，並已於備註列明交叉佐證來源。
 
