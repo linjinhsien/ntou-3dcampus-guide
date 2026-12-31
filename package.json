@@ -31,7 +31,9 @@
     "check:links": "node scripts/check-external-links.mjs",
     "scan:mixed": "node scripts/scan-mixed-content.mjs dist",
     "check:gate0": "node scripts/check-gate0.mjs",
-    "test:apache": "PANO_PREVIEW=0 npm run build && npm run deploy:gen && bash scripts/test-apache.sh"
+    "test:apache": "PANO_PREVIEW=0 npm run build && npm run deploy:gen && bash scripts/test-apache.sh",
+    "check:licenses": "node scripts/license-check.mjs",
+    "test:live": "playwright test -c playwright.live.config.mjs"
   },
   "devDependencies": {
     "@photo-sphere-viewer/core": "^5.15.1",
