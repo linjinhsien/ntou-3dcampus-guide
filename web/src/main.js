@@ -133,12 +133,9 @@ async function renderPano() {
   try {
     // 2k 圖與 PSV 區塊並行下載；2k 失敗時交回 PSV 自行請求（沿用原本的錯誤與重試流程）。
     const pos = state.pano;
-    const twoK = fetch(`./pano/${pos}-2k.webp`).then((r) => (r.ok ? r.blob() : null)).then((b) => (b ? URL.createObjectURL(b) : undefined), () => undefined);
+    const twoK = fetch(`./pano/${pos}-2k.webp`).then((r) => (r.ok ? r.blob() : undefined), () => undefined);
     const { openPanorama } = await import('./pano.js');
-    if (key !== viewerKey) {
-      twoK.then((u) => u && URL.revokeObjectURL(u));
-      return;
-    }
+    if (key !== viewerKey) return;
     viewer = openPanorama({
       preloaded2k: twoK,
       container: $('pano-view'),

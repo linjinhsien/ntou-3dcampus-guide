@@ -169,3 +169,18 @@ test('預取不抓 4k：最大貼圖 2048 且預取後仍無 4k', async ({ page 
   await page.waitForLoadState('networkidle');
   expect(log.images.filter((i) => i.u.includes('4k'))).toEqual([]);
 });
+
+test('在正式 CSP（deploy/headers.json）下進入全景不出錯', async ({ page }) => {
+  const csp = JSON.parse(readFileSync('deploy/headers.json', 'utf8'));
+  const policy = JSON.stringify(csp).match(/"Content-Security-Policy":"([^"]+)"/)[1];
+  await page.route(/\/(index\.html)?(\?.*)?$/, async (route) => {
+    const response = await route.fetch();
+    await route.fulfill({ response, headers: { ...response.headers(), 'content-security-policy': policy } });
+  });
+  await fake(page);
+  await page.goto('/?spot=p12');
+  await page.click('#card-pano');
+  await expect(page.locator('#pano-view canvas').first()).toBeVisible();
+  await page.waitForLoadState('networkidle');
+  await expect(page.locator('#pano-error')).toBeHidden();
+});

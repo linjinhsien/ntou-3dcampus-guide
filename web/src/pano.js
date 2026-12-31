@@ -1,4 +1,4 @@
-import { Viewer } from '@photo-sphere-viewer/core';
+import { Cache, Viewer } from '@photo-sphere-viewer/core';
 import { GyroscopePlugin } from '@photo-sphere-viewer/gyroscope-plugin';
 import { MarkersPlugin } from '@photo-sphere-viewer/markers-plugin';
 import '@photo-sphere-viewer/core/index.css';
@@ -33,14 +33,14 @@ export function openPanorama({ container, pos, caption, links, nameOf, onLink, o
   });
   viewer.getPlugin(MarkersPlugin).addEventListener('select-marker', ({ marker }) => onLink(marker.id));
   let destroyed = false;
-  let blobUrl;
   (async () => {
     try {
-      // preloaded2k：主程式與本區塊並行下載的 2k blob URL（Promise）；沒有時照舊請求。
+      // preloaded2k：主程式與本區塊並行下載的 2k Blob（Promise）。放進 PSV 快取並沿用原 URL，
+      // 避免 blob: URL 被正式 CSP 的 connect-src 擋下；沒有時 PSV 照舊自行請求。
       const preloaded = await preloaded2k;
-      blobUrl = preloaded;
-      if (destroyed) { if (blobUrl) URL.revokeObjectURL(blobUrl); return; }
-      await viewer.setPanorama(preloaded ?? url('2k'));
+      if (destroyed) return;
+      if (preloaded) Cache.add(url('2k'), url('2k'), preloaded);
+      await viewer.setPanorama(url('2k'));
       if (!destroyed && pick4k(maxTextureSize(), navigator.connection?.saveData)) {
         // 4k 升級失敗時保留 2k 畫面。
         await viewer.setPanorama(url('4k'), { showLoader: false, transition: false }).catch(() => {});
@@ -49,5 +49,5 @@ export function openPanorama({ container, pos, caption, links, nameOf, onLink, o
       if (!destroyed) onError();
     }
   })();
-  return { destroy() { destroyed = true; viewer.destroy(); if (blobUrl) URL.revokeObjectURL(blobUrl); } };
+  return { destroy() { destroyed = true; viewer.destroy(); } };
 }
