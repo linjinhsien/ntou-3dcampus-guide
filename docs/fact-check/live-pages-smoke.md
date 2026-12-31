@@ -61,3 +61,15 @@
 
 - `scripts/test-apache.sh`：本沙箱沒有 Docker（`docker: podman is not available in this session`），未執行。改以 `node scripts/gen-deploy-files.mjs /tmp/gen` 檢查產出，Apache 含 `^web720(/.*)?$` 與 `^index_style\.css$` 規則，並由 `tests/deploy.test.mjs` 驗證與 Pages 規則一致。
 - Pages 上隨機的未知舊路徑（如 `/old/x.php`）無法用 `_redirects` 涵蓋，仍會是 404 加 meta refresh。
+
+## 2026-12-31 複測（PR #22、#30 合併後）
+
+- 嚴格模式 `EXPECT_LEGACY_FIX=1 npm run test:live`：**5 passed (3.6s)**，總請求數 26（上限 59）。
+  - `/` 回 `200`，四項安全標頭與 `deploy/headers.json` 一致。
+  - `/pano/index.json` 為 `{}`、`/pano/p12-2k.webp` 為 `404`。
+  - `/index_style.css`、`/web720`、`/web720/map.js`、`/web720/Panorama_Figures/school/p01.jpg` 皆回 `301` 且 `Location: /`。
+  - `/?campus=matsu&spot=m02` 載入後網址保持。
+- 雙環境安全標頭 `curl -sI` 比對（本地 Apache `httpd:2.4` HTTPS 容器 vs <https://ntou-3dcampus-guide.pages.dev/>，並同步抽檢 PR #30 preview <https://8733f4d2.ntou-3dcampus-guide.pages.dev/> 首頁與 `/data/campus-facilities.geojson`）：
+  - `content-security-policy`、`strict-transport-security`、`x-content-type-options`、`referrer-policy` 四項數值 **完全一致（`IDENTICAL`）**（僅 HTTP/2 回應標頭名稱為小寫）。
+  - 說明：`pages.dev` 仍非 Access 受控 preview（W5 task 5.1 尚未設定），隨機未知舊路徑在 Pages 仍為 404＋meta refresh，故 3.2／3.3 暫維持未勾選。
+
