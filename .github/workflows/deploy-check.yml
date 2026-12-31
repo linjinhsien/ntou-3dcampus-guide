@@ -48,7 +48,7 @@ jobs:
         run: npm run validate:panoramas -- --release
 
       - name: Production build and generate deploy files
-        run: PANO_PREVIEW=0 npm run build && npm run deploy:gen
+        run: npm run build:release && npm run deploy:gen
 
       - name: Scan mixed content
         run: npm run scan:mixed
