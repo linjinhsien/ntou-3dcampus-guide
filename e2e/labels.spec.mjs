@@ -148,17 +148,21 @@ test.describe('假資料：下限樓層與碼頭', () => {
       return { lower: at(c[0] + 0.00006, c[1] + 0.00006), verified: at(c[0] + 0.0006 + 0.00006, c[1] + 0.00006), flat: at(c[0] + 0.0012 + 0.00006, c[1] + 0.00006), pier: at(c[0] + 0.00015, c[1] + 0.0006 + 0.00015), empty: at(c[0] - 0.002, c[1] - 0.002) };
     }, [FAKE_AT]);
     const png = (await page.screenshot()).toString('base64');
-    const px = await page.evaluate(async ([b64, pts]) => {
-      const img = await createImageBitmap(await (await fetch(`data:image/png;base64,${b64}`)).blob());
-      const cv = new OffscreenCanvas(img.width, img.height);
+    const rectOf = await page.locator('#map').boundingBox();
+    // 在沒有 CSP 的空白分頁解碼 PNG（正式 CSP 的 connect-src 不允許 fetch data:）。
+    const decoder = await page.context().newPage();
+    await decoder.goto('about:blank');
+    const px = await decoder.evaluate(async ([b64, pts, rect]) => {
+      const img = await new Promise((resolve, reject) => { const i = new Image(); i.onload = () => resolve(i); i.onerror = reject; i.src = `data:image/png;base64,${b64}`; });
+      const cv = new OffscreenCanvas(img.naturalWidth, img.naturalHeight);
       const ctx = cv.getContext('2d');
       ctx.drawImage(img, 0, 0);
       // 地圖畫布在 header 下方，取得其偏移
-      const rect = document.querySelector('#map').getBoundingClientRect();
       const out = {};
-      for (const [k, [x, y]] of Object.entries(pts)) { const d = ctx.getImageData(Math.round(rect.left + x), Math.round(rect.top + y), 1, 1).data; out[k] = [d[0], d[1], d[2]]; }
+      for (const [k, [x, y]] of Object.entries(pts)) { const d = ctx.getImageData(Math.round(rect.x + x), Math.round(rect.y + y), 1, 1).data; out[k] = [d[0], d[1], d[2]]; }
       return out;
-    }, [png, probe]);
+    }, [png, probe, rectOf]);
+    await decoder.close();
     // fill-extrusion 有光照與 0.85 不透明度，不比對精確色碼，改比對色相關係；pier 用 fill 圖層，無光照，比對色碼。
     const [lr, lg, lb] = px.lower;
     expect(lr - lb, `lower ${px.lower}`).toBeGreaterThan(30);
