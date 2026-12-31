@@ -3216,6 +3216,65 @@
     "coordinates": [
      [
       [
+       121.7753765,
+       25.152134
+      ],
+      [
+       121.7750859,
+       25.1518231
+      ],
+      [
+       121.7758097,
+       25.1513273
+      ],
+      [
+       121.7764219,
+       25.1520449
+      ],
+      [
+       121.7757193,
+       25.1525326
+      ],
+      [
+       121.7756168,
+       25.1523972
+      ],
+      [
+       121.775826,
+       25.1522102
+      ],
+      [
+       121.7756344,
+       25.1519505
+      ],
+      [
+       121.7753765,
+       25.152134
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/704093649",
+    "campus": "keelung",
+    "kind": "pier",
+    "name_zh": "海洋大學小艇碼頭",
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        119.9741808,
        26.2153244
       ],

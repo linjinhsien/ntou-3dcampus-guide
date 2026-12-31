@@ -44,6 +44,18 @@
 - `way/367832849`（`電機二館`）：OSM 歷史紀錄顯示 `NoHead001` 於 2026-04-01（`changeset/180714229`）至 2026-05-22（`changeset/183017461`）將 `building:levels` 依序改為 `6 → 7 → 100 → 20`，明顯不可信，已在 `data/campus-buildings.geojson` 維持 `levels: null` 與 `osm_levels_hint: null`。
 
 
+## 納入小艇碼頭 `way/704093649`（2026-12-31，目前唯一的 `kind: "pier"`）
+
+**結論（信心：高）**：把 OSM `way/704093649`「海洋大學小艇碼頭」新增為 `data/campus-buildings.geojson` 的第 58 個基隆 Feature（全檔 65 個），屬性 `kind: "pier"`，渲染為平面外形、不拉伸（規則見 `LEVELS-MIN-FORMAT`）。
+
+- **為什麼納入**：它不是 `building=*`（標籤只有 `area=yes`、`man_made=pier`、`name=海洋大學小艇碼頭`），所以上方的盤點與 `scripts/init-buildings.mjs` 都不會匯出它，上一節也把它列為「非建物」。但它是景點 **p52「小艇碼頭」**（`data/spots.geojson`，別名「海洋大學小艇碼頭」）實際所在的水上平台，地圖上沒有外形與文字，景點就像漂在海上。納入它只是為了畫出外形與標籤。
+- **例外範圍**：這是建物檔中唯一不是建物的 Feature。它沒有樓層概念，`levels`、`height_m`、`levels_source`、`levels_checked_on`、`levels_source_url`、`osm_levels_hint` 全部為 `null`，也沒有 `levels_min*`；不得補樓層。
+- **幾何來源**：`https://www.openstreetmap.org/api/0.6/way/704093649/full.json`（查核 2026-12-31，way v2，changeset 113831425，2021-11-16）。8 個節點、閉合外環（9 個座標，首尾相同），座標原樣照錄、未簡化，OSM 順序已是逆時針。
+- **校區**：`campus: "keelung"`（建物檔只有 `keelung` 與 `matsu`）。`data/campus-boundaries.geojson` 的北寧校區多邊形本來就把這個碼頭納入來源（`way/704093649`），測試以北寧或祥豐邊界加 30 m 緩衝檢查。
+- **不改動其他資料**：只新增一個 Feature，插在最後一個基隆 Feature 之後，其餘位元組不變（`git diff` 為純新增、0 行刪除）。
+- **驗證器**：`npm run validate:buildings`（draft）仍通過。驗證器目前不認得 `kind`，所以 `--release` 會因這個 Feature 的 `levels` 為 null 而回報 `missing-levels`；格式文件規定 `kind: "pier"` 免除此項，需待驗證器更新（不在本工作包範圍）。
+- **既有測試**：`tests/buildings.test.mjs` 斷言全檔 64 棟、基隆 57 棟，納入碼頭後須改為 65 與 58（該檔不在本工作包的可修改範圍，已在 PR 說明提出）。
+
 ## 排除的海大附中建物
 
 relation 本身不含下列建物，仍列出以免日後誤收。

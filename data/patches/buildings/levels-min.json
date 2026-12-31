@@ -1,0 +1,331 @@
+{
+  "group": "levels-min",
+  "generated_on": "2026-12-31",
+  "entries": [
+    {
+      "osm_id": "way/367832849",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 6,
+      "levels_min_basis": "電機系官方分機表「電機2館(EE2)電話分機」與教師研究室表列出 EE2-632（房號首碼 6 = 6 樓）→ 地上至少 6 層；僅證明至少 6 層，不排除更高（表中無 7xx）",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+          "quote": "電機2館(EE2)電話分機",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+          "quote": "EE2-632",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：房號首碼代表樓層，B01/B03 為地下，最高為 EE2-632，頁面無 7xx。只證明至少 6 層；OSM 曾被改成 6→7→100→20，不採用。專案負責人未提供此棟。"
+    },
+    {
+      "osm_id": "way/603542079",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 6,
+      "levels_min_basis": "電機系官方分機表「電機1館(EE1)電話分機」與教師研究室表列出 EE1-610（6 樓）→ 地上至少 6 層；僅證明至少 6 層，不排除更高（表中無 7xx）",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+          "quote": "電機1館(EE1)電話分機",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+          "quote": "EE1-610",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：房號首碼代表樓層，教師研究室最高 EE1-610，實驗室／機房房號至 620，頁面無 7xx。只證明至少 6 層。106-1 行政會議紀錄的「電機 1 館 5、6 樓陽台」為前人所查，本次未重讀，不計入證據。"
+    },
+    {
+      "osm_id": "way/1488646510",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 4,
+      "levels_min_basis": "機械系官方師資頁列「機械A館409」（4 樓）→ 地上至少 4 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://me.ntou.edu.tw/p/412-1057-7946.php?Lang=zh-tw",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://me.ntou.edu.tw/p/412-1057-7946.php?Lang=zh-tw",
+          "quote": "機械A館409",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：房號首碼 4 = 4 樓。專案負責人提供機械A館 ≥4，與官方一致（相等，取官方來源）。機械系研究室頁另列 A401、A402、A406，同樣是 4 樓。清潔表把機械系、商船系、輪機工廠、電算中心合稱「航運大樓」，與 OSM 分成多個多邊形的切法不同，此處只取最保守的 4。"
+    },
+    {
+      "osm_id": "way/367681568",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 4,
+      "levels_min_basis": "圖書暨資訊處官網寫「機械B館四樓」→ 地上至少 4 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://li.ntou.edu.tw/",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://li.ntou.edu.tw/",
+          "quote": "機械B館四樓(可從行政大樓進出)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "多邊形為「機械B館和圖資處」合併，高度可能不一，只取官方明寫的 4 樓。專案負責人提供 ≥4，與官方一致（相等，取官方來源）。機械系研究室頁列 B121～B328，最高 3 樓，不影響下限。"
+    },
+    {
+      "osm_id": "way/367681567",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 6,
+      "levels_min_basis": "總務處飲水機表列「商船系館 3台(2、5、6樓)」→ 6 樓有飲水機，地上至少 6 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "商船系館 3台(2、5、6樓)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：飲水機設置樓層證明該樓層存在。專案負責人提供 ≥6，與官方一致（相等，取官方來源）。商船系研究室頁另列 R706B（可能為 7 樓），但頁面未說明 R 開頭房號屬於哪一棟，故不採用 7。「商船學系系館」已確認為官方「商船系館」。"
+    },
+    {
+      "osm_id": "way/1484287274",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 5,
+      "levels_min_basis": "海洋生物研究所官方演講資訊表在「綜合二館 506 教室」舉辦 → 房號首碼 5 = 5 樓，地上至少 5 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://imb.ntou.edu.tw/p/412-1075-4015.php",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://imb.ntou.edu.tw/p/412-1075-4015.php",
+          "quote": "綜合二館 506 教室",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：房號首碼代表樓層。專案負責人提供 ≥5，與官方一致（相等，取官方來源）。OSM 提示 6 層無官方佐證，不採用；總務處飲水機表只到 4 樓（飲水機不一定每層都有）。前人記錄的 511 室、402 室本次未重讀。"
+    },
+    {
+      "osm_id": "way/367681562",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 4,
+      "levels_min_basis": "總務處營繕組簡介寫「搬遷至綜合三館4樓」→ 地上至少 4 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://ga.ntou.edu.tw/p/412-1015-7372.php",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7372.php",
+          "quote": "搬遷至綜合三館4樓",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "綜合三館 3台(3樓*1台、4樓*2台)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "官方 4 樓下限大於專案負責人提供的 ≥2，取較大值，來源記為官方。兩者不矛盾（負責人的值較保守）。飲水機表同列 4 樓。"
+    },
+    {
+      "osm_id": "way/367832837",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 6,
+      "levels_min_basis": "專案負責人提供「海事大樓 ≥6」（未附來源）；官方證據只確認各棟至少 4 層：甲棟 5 樓、乙棟與丙棟 4 樓（見 note）",
+      "levels_min_source": "survey",
+      "levels_min_source_url": null,
+      "levels_min_checked_on": "2026-12-31",
+      "provided_by": "專案負責人",
+      "provided_on": "2026-12-31",
+      "evidence": [],
+      "confidence": "medium",
+      "note": "海事大樓有甲、乙、丙三棟，OSM 多邊形 way/367832837 對應哪一棟尚未確認。官方可查到的下限：共同教育中心「海事大樓４樓乙棟及丙棟各2間」E 化教室（https://gec.ntou.edu.tw/p/404-1027-68300.php?Lang=zh-tw ）→ 乙、丙棟至少 4 層；經濟所「海事大樓甲棟5樓」→ 甲棟至少 5 層；各棟取最保守為 ≥4。專案負責人的 ≥6 較大，故採 6 並記為 survey。兩者不矛盾，但 6 沒有官方佐證；前人記錄的 625／MAF626 房號本次在官方頁找不到，不採用。若此多邊形其實是較矮的棟別，6 可能過高，請人確認。"
+    },
+    {
+      "osm_id": "way/367832842",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 4,
+      "levels_min_basis": "環境生物與漁業科學學系官方師資頁列「環漁系館412室」（4 樓）→ 地上至少 4 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://fd.ntou.edu.tw/p/412-1053-8169.php",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://fd.ntou.edu.tw/p/412-1053-8169.php",
+          "quote": "環漁系館412室",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "環漁系 2台(2、4樓)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：房號首碼 4 = 4 樓；總務處飲水機表同列 4 樓。專案負責人未提供此棟。"
+    },
+    {
+      "osm_id": "way/367832844",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 3,
+      "levels_min_basis": "食品科學系官方頁寫「食品工程館三樓」→ 地上至少 3 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://fs.ntou.edu.tw/p/405-1073-14383,c3531.php",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://fs.ntou.edu.tw/p/405-1073-14383,c3531.php",
+          "quote": "食品工程館三樓",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "食品工程館 2台(2、3樓)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "食科系頁的敘述是歷史（民國 83 年以前陸生動物實驗室在食品工程館三樓），但足以證明有 3 樓；飲水機表同列 3 樓。"
+    },
+    {
+      "osm_id": "way/367681578",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 3,
+      "levels_min_basis": "總務處飲水機表列「第一餐廳 2台(2、3樓)」→ 3 樓有飲水機，地上至少 3 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "第一餐廳 2台(2、3樓)",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ccdi.ntou.edu.tw/p/412-1066-85.php?Lang=zh-tw",
+          "quote": "夢泉商場三樓",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://olife.ntou.edu.tw/?p=rd&n=1",
+          "quote": "第一餐廳(夢泉商場)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：飲水機設置樓層證明該樓層存在。官方餐飲資訊網把第一餐廳與夢泉商場並列為同一處，海洋文創設計產業學位學程地址在「夢泉商場三樓」，兩者一致。OSM 名稱為「第一餐廳FRB」。"
+    },
+    {
+      "osm_id": "way/367903052",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 6,
+      "levels_min_basis": "總務處飲水機表列「活動中心 7台(B1~6樓各1台)」→ 6 樓有飲水機，地上至少 6 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw",
+          "quote": "活動中心 7台(B1~6樓各1台)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "取保守值 6。清潔範圍表寫「活動中心新建大樓(一至七樓及地下室)」（項次二八，暗示至少 7 層），但同表項次十一另列「學生活動中心」，無法確認此多邊形對應哪一項，所以不採 7。與相鄰體育館是否同一棟 7 層合建樓也未確認（見 patch-b3.md）。OSM 提示 3 層與官方不符，不採用。學務處場地規則只列地下一樓至三樓的可借用場地，不是總樓層。"
+    },
+    {
+      "osm_id": "way/367832868",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 2,
+      "levels_min_basis": "總務處清潔範圍表寫「祥豐及濱海警衛室(郵局二樓)：廁所」→ 郵局有二樓，地上至少 2 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+          "quote": "祥豐及濱海警衛室(郵局二樓)：廁所",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：括號「郵局二樓」指警衛室的廁所位於郵局二樓，因此該棟至少有 2 層；這是清潔表的間接敘述，不是樓層資料，故為 medium。專案負責人未提供此棟。"
+    },
+    {
+      "osm_id": "way/367900184",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_min": 3,
+      "levels_min_basis": "總務處清潔範圍表寫「體育館新建大樓(一至三樓)」→ 地上至少 3 層",
+      "levels_min_source": "official",
+      "levels_min_source_url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+      "levels_min_checked_on": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+          "quote": "體育館新建大樓(一至三樓)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：清潔樓層到三樓表示至少有 3 層。若此多邊形與學生活動中心是同一棟 7 層合建樓的一翼，實際可能更高；3 在兩種情況下都成立。OSM 提示 4 層不採用。"
+    }
+  ]
+}
