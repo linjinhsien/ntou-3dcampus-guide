@@ -25,7 +25,17 @@ function campusView(spots, campus) {
   return { data: { type: 'FeatureCollection', features }, bounds, pitch: 45 };
 }
 
-function addBuildings(map, campus) {
+function buildingLabelField(lang) {
+  return lang === 'en'
+    ? ['coalesce', ['get', 'name_en'], ['get', 'name_zh'], '']
+    : ['coalesce', ['get', 'name_zh'], ['get', 'name_en'], ''];
+}
+
+function buildingLabelFilter(campus) {
+  return ['all', ['==', ['get', 'campus'], campus], ['!=', ['coalesce', ['get', 'name_zh'], ['get', 'name_en'], ''], '']];
+}
+
+function addBuildings(map, campus, lang) {
   map.addSource('buildings', { type: 'geojson', data: './data/campus-buildings.geojson' });
   map.addLayer({
     id: 'campus-buildings',
@@ -37,6 +47,24 @@ function addBuildings(map, campus) {
       'fill-extrusion-height': ['coalesce', ['get', 'height_m'], ['*', ['coalesce', ['get', 'levels'], 0], METERS_PER_LEVEL]],
       'fill-extrusion-color': ['case', ['==', ['get', 'levels'], null], '#c9c9c9', '#8fb3c9'],
       'fill-extrusion-opacity': 0.85,
+    },
+  }, 'clusters');
+  map.addLayer({
+    id: 'campus-building-labels',
+    type: 'symbol',
+    source: 'buildings',
+    filter: buildingLabelFilter(campus),
+    layout: {
+      'text-field': buildingLabelField(lang),
+      'text-font': ['Noto Sans Regular'],
+      'text-size': 11,
+      'text-max-width': 8,
+      'text-optional': true,
+    },
+    paint: {
+      'text-color': '#1f3b4d',
+      'text-halo-color': '#ffffff',
+      'text-halo-width': 1.5,
     },
   }, 'clusters');
 }
@@ -95,6 +123,8 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
       center: (() => { const c = map.getCenter(); return { lat: c.lat, lng: c.lng }; })(),
       buildingsVisible: buildingsVisible(),
       buildingsFilter: map.getLayer('campus-buildings') ? map.getFilter('campus-buildings') : null,
+      buildingLabelsVisible: Boolean(map.getLayer('campus-building-labels') && map.getLayoutProperty('campus-building-labels', 'visibility') !== 'none'),
+      buildingLabelsFilter: map.getLayer('campus-building-labels') ? map.getFilter('campus-building-labels') : null,
       inBounds: (lng, lat) => map.getBounds().contains([lng, lat]),
       project: (lng, lat) => { const p = map.project([lng, lat]); return { x: p.x, y: p.y }; },
     }),
@@ -102,9 +132,12 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
 
   function applyView(view) {
     map.setMaxPitch(60);
-    if (!map.getLayer('campus-buildings')) addBuildings(map, campus);
+    if (!map.getLayer('campus-buildings')) addBuildings(map, campus, lang);
     map.setFilter('campus-buildings', ['==', ['get', 'campus'], campus]);
     map.setLayoutProperty('campus-buildings', 'visibility', 'visible');
+    map.setFilter('campus-building-labels', buildingLabelFilter(campus));
+    // 該校區尚無景點座標時顯示建物名稱；已有景點標記時隱藏，避免與圓點及景點標籤重疊重複。
+    map.setLayoutProperty('campus-building-labels', 'visibility', view.data.features.length === 0 ? 'visible' : 'none');
     container.dataset.markers = view.data.features.length;
     container.dataset.campus = campus;
     syncDebug();
@@ -135,7 +168,13 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
       map.getSource('spots').setData(view.data);
       map.fitBounds(view.bounds, { padding: 40, pitch: view.pitch, duration: 0 });
     },
-    setLang: (next) => map.setLayoutProperty('spot-labels', 'text-field', ['get', `name_${next}`]),
+    setLang: (next) => {
+      lang = next;
+      map.setLayoutProperty('spot-labels', 'text-field', ['get', `name_${next}`]);
+      if (map.getLayer('campus-building-labels')) {
+        map.setLayoutProperty('campus-building-labels', 'text-field', buildingLabelField(next));
+      }
+    },
     focus: (feature) => feature.geometry && map.easeTo({ center: feature.geometry.coordinates, zoom: 18 }),
   };
 }

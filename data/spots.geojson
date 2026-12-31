@@ -401,8 +401,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.772535,
-          25.150246
+          121.7727,
+          25.1505
         ]
       },
       "properties": {
@@ -425,7 +425,7 @@
         "coord_source": "overpass-candidate",
         "coord_by": null,
         "coord_checked_by": null,
-        "coord_note": "OSM 自動候選比對：生命科學院館（way/367832843），待人工依全景移至實際拍攝點",
+        "coord_note": "依使用者回報修正至生命科學院館（way/367832843）東北側 [121.7727, 25.1505]（仍位於該建物範圍內），待獨立複核",
         "desc_sources": [],
         "legacy": {
           "npc_tlabel": 50

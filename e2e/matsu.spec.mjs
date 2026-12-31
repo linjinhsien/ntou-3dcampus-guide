@@ -48,7 +48,7 @@ async function waitCampusIdle(page, campus) {
   await expect(map).toHaveAttribute('data-idle-campus', campus, { timeout: 30_000 });
 }
 
-async function assertMatsu3DView(page) {
+async function assertMatsu3DView(page, expectLabelsVisible) {
   const map = page.locator('#map');
   const state = await map.evaluate((el) => ({
     datasetPitch: el.dataset.pitch,
@@ -57,6 +57,8 @@ async function assertMatsu3DView(page) {
     pitch: el.mapDebug.pitch,
     buildingsVisible: el.mapDebug.buildingsVisible,
     buildingsFilter: el.mapDebug.buildingsFilter,
+    buildingLabelsVisible: el.mapDebug.buildingLabelsVisible,
+    buildingLabelsFilter: el.mapDebug.buildingLabelsFilter,
     center: el.mapDebug.center,
   }));
   expect(state.pitch).toBe(45);
@@ -64,6 +66,8 @@ async function assertMatsu3DView(page) {
   expect(state.buildingsVisible).toBe(true);
   expect(state.datasetBuildingsVisible).toBe('true');
   expect(state.buildingsFilter).toEqual(['==', ['get', 'campus'], 'matsu']);
+  expect(state.buildingLabelsVisible).toBe(expectLabelsVisible);
+  expect(state.buildingLabelsFilter).toEqual(['all', ['==', ['get', 'campus'], 'matsu'], ['!=', ['coalesce', ['get', 'name_zh'], ['get', 'name_en'], ''], '']]);
   expect(state.datasetCenter).toBe(`${state.center.lat.toFixed(6)},${state.center.lng.toFixed(6)}`);
   const distance = haversineMeters(state.center, BEIGAN_CAMPUS);
   expect(distance).toBeLessThan(2000);
@@ -76,7 +80,7 @@ test('真實資料切到馬祖後為 3D 視圖、顯示馬祖建物圖層且中�
   await waitCampusIdle(page, 'keelung');
   await page.click('#matsu');
   await waitCampusIdle(page, 'matsu');
-  await assertMatsu3DView(page);
+  await assertMatsu3DView(page, true);
 });
 
 test('馬祖 8 標記全數在可視範圍內，逐一點擊開卡片並以合成全景開啟', async ({ page }) => {
@@ -104,7 +108,7 @@ test('馬祖 8 標記全數在可視範圍內，逐一點擊開卡片並以合�
 
   const map = page.locator('#map');
   await expect(map).toHaveAttribute('data-markers', '8');
-  await assertMatsu3DView(page);
+  await assertMatsu3DView(page, false);
 
   const box = await map.boundingBox();
   expect(box).not.toBeNull();
