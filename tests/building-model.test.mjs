@@ -23,6 +23,7 @@ test('classifyBuilding：四種分類', () => {
   assert.equal(classifyBuilding({ levels: null }), 'unknown-default');
   assert.equal(classifyBuilding({}), 'unknown-default');
   assert.equal(classifyBuilding({ kind: 'pier', levels: null }), 'pier');
+  assert.equal(classifyBuilding({ kind: 'minor', levels: null }), 'minor');
 });
 
 test('classifyBuilding：levels 與 levels_min 並存以 levels 為準；碼頭優先於樓層', () => {
@@ -43,6 +44,7 @@ test('renderHeightMeters：各類高度', () => {
   assert.equal(renderHeightMeters({ levels: null }), 10.5);
   assert.equal(renderHeightMeters({}), 10.5);
   assert.equal(renderHeightMeters({ kind: 'pier', levels: null }), 0);
+  assert.equal(renderHeightMeters({ kind: 'minor', levels: null }), 0);
 });
 
 test('renderHeightMeters：levels 與 levels_min 並存取 levels；height_m 優先', () => {
@@ -68,9 +70,9 @@ test('prepareBuildings：加上 render_height_m / render_kind，不修改輸入'
   assert.equal('render_kind' in input.features[0].properties, false);
 });
 
-test('COLORS：四種顏色互不相同且符合規格', () => {
-  assert.deepEqual(COLORS, { verified: '#8fb3c9', 'lower-bound': '#d9b86c', 'unknown-default': '#c58fd6', pier: '#9fc3d1' });
-  assert.equal(new Set(Object.values(COLORS)).size, 4);
+test('COLORS：六種顏色互不相同且符合規格', () => {
+  assert.deepEqual(COLORS, { verified: '#8fb3c9', 'lower-bound': '#d9b86c', 'unknown-default': '#c58fd6', pier: '#9fc3d1', minor: '#b8b8c0', underground: '#0b3a8c' });
+  assert.equal(new Set(Object.values(COLORS)).size, 6);
 });
 
 test('預設高度只供顯示：prepareBuildings 不寫回 levels，且不影響已查證與下限', () => {
@@ -80,11 +82,11 @@ test('預設高度只供顯示：prepareBuildings 不寫回 levels，且不影�
   assert.equal(out.features[0].properties.render_height_m, DEFAULT_UNKNOWN_LEVELS * METERS_PER_LEVEL);
 });
 
-test('真實資料：基隆 23／馬祖 2 已查證、14 下限、25 未查證預設高度、1 碼頭；data levels 不被填補', () => {
+test('真實資料：基隆 23／馬祖 2 已查證、14 下限、20 未查證預設高度、5 附屬設施（平面）、1 碼頭；data levels 不被填補', () => {
   const data = JSON.parse(readFileSync(new URL('../data/campus-buildings.geojson', import.meta.url), 'utf8'));
   const counts = {};
   for (const f of data.features) counts[classifyBuilding(f.properties)] = (counts[classifyBuilding(f.properties)] ?? 0) + 1;
-  assert.deepEqual(counts, { verified: 25, 'lower-bound': 14, 'unknown-default': 25, pier: 1 });
+  assert.deepEqual(counts, { verified: 25, underground: 1, 'lower-bound': 14, 'unknown-default': 20, minor: 5, pier: 1 });
   const unknown = data.features.filter((f) => classifyBuilding(f.properties) === 'unknown-default');
   assert.ok(unknown.every((f) => f.properties.levels === null && renderHeightMeters(f.properties) > 0));
 });
@@ -191,4 +193,39 @@ test('多個景點共用別名或僅距離接近，保留建物下限，不誤�
   assert.ok(points.every(f => f.properties.label_zh === f.properties.name_zh));
   const labels = buildingLabelData(buildings, {}, points, 'keelung');
   assert.deepEqual(labels.features.map(f => f.properties.label_zh), ['甲\n≥6 層']);
+});
+
+test('真實資料：4 間廁所與誤標於壘球場內的 way/1520837769 為 minor，且 levels 仍為 null', () => {
+  const data = JSON.parse(readFileSync('data/campus-buildings.geojson', 'utf8'));
+  const minor = data.features.filter((f) => f.properties.kind === 'minor');
+  assert.deepEqual(
+    minor.map((f) => f.properties.osm_id).sort(),
+    ['way/1519743828', 'way/1519743829', 'way/1519743830', 'way/1519743831', 'way/1520837769'],
+  );
+  for (const f of minor) assert.equal(f.properties.levels, null);
+  for (const f of prepareBuildings({ features: minor }).features) assert.equal(f.properties.render_height_m, 0);
+});
+
+test('地下設施：underground_levels 為正整數才分 underground，高度仍依地上層數', () => {
+  assert.equal(classifyBuilding({ levels: 4, underground_levels: 2 }), 'underground');
+  assert.equal(renderHeightMeters({ levels: 4, underground_levels: 2 }), 4 * METERS_PER_LEVEL);
+  assert.equal(classifyBuilding({ levels: 4, underground_levels: 0 }), 'verified');
+  assert.equal(classifyBuilding({ levels: null, underground_levels: 2 }), 'unknown-default');
+});
+
+test('真實資料：空蝕水槽 underground_levels=2、地上 4 層；國際學舍為 5 層估計外形且不重複標籤', () => {
+  const data = JSON.parse(readFileSync('data/campus-buildings.geojson', 'utf8'));
+  const lab = data.features.find((f) => f.properties.osm_id === 'way/367832853').properties;
+  assert.equal(lab.underground_levels, 2);
+  assert.equal(lab.levels, 4);
+  assert.equal(classifyBuilding(lab), 'underground');
+  const dorm = data.features.filter((f) => f.properties.name_zh === '第五宿舍（國際學生宿舍）');
+  assert.equal(dorm.length, 1);
+  assert.equal(dorm[0].properties.levels, 5);
+  assert.equal(dorm[0].properties.footprint_source, 'estimated');
+  assert.equal(renderHeightMeters(dorm[0].properties), 5 * METERS_PER_LEVEL);
+  const facilities = JSON.parse(readFileSync('data/campus-facilities.geojson', 'utf8'));
+  const labels = buildingLabelData(data, facilities, [], 'keelung').features.filter((f) => f.properties.name_zh === '第五宿舍（國際學生宿舍）');
+  assert.equal(labels.length, 1);
+  assert.equal(labels[0].properties.facility, false);
 });

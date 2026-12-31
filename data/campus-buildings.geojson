@@ -753,6 +753,7 @@
    "properties": {
     "osm_id": "way/1519743828",
     "campus": "keelung",
+    "kind": "minor",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -827,6 +828,7 @@
    "properties": {
     "osm_id": "way/1519743829",
     "campus": "keelung",
+    "kind": "minor",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -901,6 +903,7 @@
    "properties": {
     "osm_id": "way/1519743830",
     "campus": "keelung",
+    "kind": "minor",
     "name_zh": "男厠",
     "name_en": null,
     "levels": null,
@@ -975,6 +978,7 @@
    "properties": {
     "osm_id": "way/1519743831",
     "campus": "keelung",
+    "kind": "minor",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -1109,6 +1113,7 @@
    "properties": {
     "osm_id": "way/1520837769",
     "campus": "keelung",
+    "kind": "minor",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -2974,7 +2979,9 @@
     "levels_source": "survey",
     "levels_checked_on": "2026-12-31",
     "levels_source_url": null,
-    "osm_levels_hint": null
+    "osm_levels_hint": null,
+    "underground_levels": 2,
+    "underground_source_url": "https://se.ntou.edu.tw/p/405-1058-69347,c8037.php?Lang=zh-tw"
    }
   },
   {
@@ -3336,6 +3343,50 @@
     "levels_checked_on": null,
     "levels_source_url": null,
     "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.7663865,
+       25.1443545
+      ],
+      [
+       121.7664758,
+       25.1444508
+      ],
+      [
+       121.7665595,
+       25.1443873
+      ],
+      [
+       121.7664702,
+       25.144291
+      ],
+      [
+       121.7663865,
+       25.1443545
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "estimate/keelung-dorm5",
+    "campus": "keelung",
+    "name_zh": "第五宿舍（國際學生宿舍）",
+    "name_en": "Dormitory 5 (International Student Dormitory)",
+    "levels": 5,
+    "height_m": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://stu.ntou.edu.tw/p/404-1023-45219.php?Lang=zh-tw",
+    "osm_levels_hint": null,
+    "footprint_source": "estimated",
+    "footprint_note": "OSM 尚無此棟 building 多邊形（Overpass 於祥豐街277/279號 200 m 內只查到醫院與公寓建物）。此為估計外形：以 OSM 門牌點 node/12309892863（277號）與 node/12309892859（279號）中點為中心，約 14×11 m、方位 40°（平行祥豐街177巷）的矩形，僅供示意，非實測。"
    }
   },
   {

@@ -1,6 +1,6 @@
 // 使用 v5：v6 的主程式與 worker 各含一份共用碼，gzip 合計約 407 KB，超過 350 KB 預算。
 import { campusOf } from './campus.js';
-import { COLORS, spotLabelFeatures, buildingLabelData, buildingLabelField, buildingLabelSize, prepareBuildings } from './building-model.js';
+import { COLORS, WATER_EDGE, spotLabelFeatures, buildingLabelData, buildingLabelField, buildingLabelSize, prepareBuildings } from './building-model.js';
 import boundaries from '../../data/campus-boundaries.geojson?raw';
 import facilitiesRaw from '../../data/campus-facilities.geojson?raw';
 import maplibregl from 'maplibre-gl';
@@ -50,11 +50,14 @@ function campusView(spots, campus, buildingsData) {
 }
 
 function addBuildings(map, buildingsData, initialLabels, campus, lang) {
-  // 碼頭（kind: pier）高度固定 0，另放在 piers 來源，以 fill 圖層畫平面外形，不進 fill-extrusion。
+  // 碼頭（kind: pier）與附屬設施／非建物（kind: minor）高度固定 0，另放在 piers 來源，以 fill 圖層畫平面外形，不進 fill-extrusion。
   const prepared = prepareBuildings(buildingsData);
-  const isPier = (f) => f.properties.render_kind === 'pier';
-  map.addSource('buildings', { type: 'geojson', data: { ...prepared, features: prepared.features.filter((f) => !isPier(f)) } });
-  map.addSource('piers', { type: 'geojson', data: { ...prepared, features: prepared.features.filter(isPier) } });
+  const isFlat = (f) => ['pier', 'minor'].includes(f.properties.render_kind);
+  const isUnderground = (f) => f.properties.render_kind === 'underground';
+  map.addSource('buildings', { type: 'geojson', data: { ...prepared, features: prepared.features.filter((f) => !isFlat(f) && !isUnderground(f)) } });
+  // 地下設施（空蝕水槽）獨立來源與圖層，樣式不同於一般建物。
+  map.addSource('underground', { type: 'geojson', data: { ...prepared, features: prepared.features.filter(isUnderground) } });
+  map.addSource('piers', { type: 'geojson', data: { ...prepared, features: prepared.features.filter(isFlat) } });
   map.addSource('building-labels', { type: 'geojson', data: initialLabels });
   map.addLayer({
     id: 'campus-buildings',
@@ -68,12 +71,28 @@ function addBuildings(map, buildingsData, initialLabels, campus, lang) {
       'fill-extrusion-opacity': 0.85,
     },
   }, 'spots');
+  // 地下設施（空蝕水槽）：同樣依樓層擠出，但用深藍半透明，外加亮青水紋邊框，與一般建物一眼可分。
+  map.addLayer({
+    id: 'campus-underground',
+    type: 'fill-extrusion',
+    source: 'underground',
+    filter: ['==', ['get', 'campus'], campus],
+    paint: {
+      'fill-extrusion-height': ['get', 'render_height_m'],
+      'fill-extrusion-color': COLORS.underground,
+      'fill-extrusion-opacity': 0.72,
+    },
+  }, 'spots');
+  const undergroundFilter = ['==', ['get', 'campus'], campus];
+  map.addLayer({ id: 'campus-underground-glow', type: 'line', source: 'underground', filter: undergroundFilter, layout: { 'line-join': 'round' }, paint: { 'line-color': WATER_EDGE, 'line-width': 9, 'line-blur': 6, 'line-opacity': 0.45 } }, 'spots');
+  map.addLayer({ id: 'campus-underground-edge', type: 'line', source: 'underground', filter: undergroundFilter, layout: { 'line-join': 'round' }, paint: { 'line-color': WATER_EDGE, 'line-width': 2.5 } }, 'spots');
+  map.addLayer({ id: 'campus-underground-ripple', type: 'line', source: 'underground', filter: undergroundFilter, layout: { 'line-join': 'round' }, paint: { 'line-color': '#e8fdff', 'line-width': 1.2, 'line-offset': -3, 'line-dasharray': [3, 2] } }, 'spots');
   map.addLayer({
     id: 'campus-piers',
     type: 'fill',
     source: 'piers',
     filter: ['==', ['get', 'campus'], campus],
-    paint: { 'fill-color': COLORS.pier, 'fill-opacity': 0.9, 'fill-outline-color': '#4b7a96' },
+    paint: { 'fill-color': ['match', ['get', 'render_kind'], 'minor', COLORS.minor, COLORS.pier], 'fill-opacity': 0.9, 'fill-outline-color': '#4b7a96' },
   }, 'spots');
   map.addLayer({
     id: 'campus-facility-points',
@@ -245,6 +264,7 @@ export async function createMap({ container, spots, campus, lang, onSelect, onWa
     else map.getSource('building-labels').setData(labels);
     map.setFilter('campus-buildings', ['==', ['get', 'campus'], campus]);
     map.setFilter('campus-piers', ['==', ['get', 'campus'], campus]);
+    for (const id of ['campus-underground', 'campus-underground-glow', 'campus-underground-edge', 'campus-underground-ripple']) map.setFilter(id, ['==', ['get', 'campus'], campus]);
     map.setLayoutProperty('campus-buildings', 'visibility', 'visible');
     map.setLayoutProperty('campus-building-labels', 'visibility', 'visible');
     map.setLayoutProperty('campus-facility-labels', 'visibility', 'visible');

@@ -6,7 +6,7 @@ export const BANNED_NAMES = ['Amungus', '綜合2管'];
 // 暫定上限：校內最高建物樓層尚未查證（docs/fact-check/add-map-landing-view.md F-10）。
 export const MAX_LEVELS = 15;
 const SOURCES = ['osm', 'official', 'survey'];
-const KINDS = ['building', 'pier'];
+const KINDS = ['building', 'pier', 'minor'];
 const MIN_SOURCES = ['official', 'survey'];
 export const MIN_FIELDS = ['levels_min', 'levels_min_basis', 'levels_min_source', 'levels_min_source_url', 'levels_min_checked_on'];
 const CAMPUSES = ['keelung', 'matsu'];
@@ -31,11 +31,12 @@ function validateLevelsMin(p, fail) {
   if (!isValidDate(p.levels_min_checked_on)) fail('invalid-levels-min-date');
 }
 
-/** 樓層資料概況：碼頭（kind: pier）單獨計，不計入 total。 */
+/** 樓層資料概況：碼頭（pier）與附屬設施（minor）單獨計，不計入 total。 */
 export function summarizeLevels(collection) {
-  const out = { verified: 0, lower: 0, none: 0, pier: 0, total: 0 };
+  const out = { verified: 0, lower: 0, none: 0, pier: 0, minor: 0, total: 0 };
   for (const { properties: p } of collection.features) {
     if (p.kind === 'pier') { out.pier += 1; continue; }
+    if (p.kind === 'minor') { out.minor += 1; continue; }
     out.total += 1;
     if (!isBlank(p.levels)) out.verified += 1;
     else if (!isBlank(p.levels_min)) out.lower += 1;
@@ -61,7 +62,7 @@ export function validateBuildings(collection, { release = false } = {}) {
     if (p.kind !== undefined && !KINDS.includes(p.kind)) fail('invalid-kind');
     validateLevelsMin(p, fail);
     if (p.levels === null) {
-      if (release && p.kind !== 'pier') fail('missing-levels');
+      if (release && p.kind !== 'pier' && p.kind !== 'minor') fail('missing-levels');
       continue;
     }
     if (!Number.isInteger(p.levels) || p.levels < 1) fail('invalid-levels');
@@ -82,7 +83,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const matsuDone = matsu.filter((f) => f.properties.levels !== null).length;
   console.log(`[validate-buildings] ${release ? '--release' : '--draft'}：${done}/${data.features.length} 棟樓層已查證（基隆 ${keelungDone}/${keelung.length}、馬祖 ${matsuDone}/${matsu.length}），${errors.length} 項錯誤`);
   const sm = summarizeLevels(data);
-  console.log(`[validate-buildings] 樓層資料：已查證 ${sm.verified}、下限 ${sm.lower}、無資料 ${sm.none}（共 ${sm.total} 棟）${sm.pier ? `；碼頭 ${sm.pier} 處，不計入` : ''}`);
+  console.log(`[validate-buildings] 樓層資料：已查證 ${sm.verified}、下限 ${sm.lower}、無資料 ${sm.none}（共 ${sm.total} 棟）${sm.pier ? `；碼頭 ${sm.pier} 處，不計入` : ''}${sm.minor ? `；附屬設施／非建物 ${sm.minor} 處，不計入` : ''}`);
   for (const e of errors) console.log(`  - ${e.id}: ${e.rule}`);
   process.exit(errors.length ? 1 : 0);
 }

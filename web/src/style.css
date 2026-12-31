@@ -44,5 +44,7 @@ footer { padding: 2px 8px; font-size: 12px; text-align: right; }
 .swatch.lower-bound { background: #d9b86c; }
 .swatch.unknown-default { background: #c58fd6; }
 .swatch.pier { background: #9fc3d1; }
+.swatch.minor { background: #b8b8c0; }
+.swatch.underground { background: repeating-linear-gradient(135deg, #0b3a8c 0 4px, #1a5cc0 4px 6px); border: 2px solid #22e5ff; }
 #map[hidden] ~ #legend { display: none; }
 #map-retry { margin: 4px 8px; align-self: flex-start; }

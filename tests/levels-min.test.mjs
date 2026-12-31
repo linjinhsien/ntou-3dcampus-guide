@@ -102,7 +102,7 @@ test('summarizeLevels：已查證、下限、無資料與碼頭分開計', () =>
     f({ osm_id: 'way/4' }),
     f({ osm_id: 'way/5', kind: 'pier' }),
   ] };
-  assert.deepEqual(summarizeLevels(c), { verified: 1, lower: 2, none: 1, pier: 1, total: 4 });
+  assert.deepEqual(summarizeLevels(c), { verified: 1, lower: 2, none: 1, pier: 1, minor: 0, total: 4 });
 });
 
 test('CLI：draft 輸出列出已查證／下限／無資料（碼頭單獨列出）', () => {
