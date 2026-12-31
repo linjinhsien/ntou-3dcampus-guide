@@ -136,7 +136,7 @@ spec、design、文案與資料中所有來自外部的事實（校區建築樓�
 | F-07 | 行動裝置 WebGL `MAX_TEXTURE_SIZE` 常見為 4096 | change 3 | 待查證 | WebGL 統計資料或 MDN；至少兩個來源 |
 | F-08 | MapLibre GL `fill-extrusion` 以屬性驅動高度的方式與版本 | change 2 | 待查證 | MapLibre 官方 style spec |
 | F-09 | 免費、免金鑰且可商用/校用的向量底圖服務與其署名要求 | change 2、4 | 已查證三候選，待 G0-7 決定（2026-12-31，高；台灣切片體積中） | 見 `docs/fact-check/add-map-landing-view.md`（OpenFreeMap、Protomaps 自託管 PMTiles、MapTiler 條款與比較表） |
-| F-10 | 基隆三校區 56 棟建物各自的樓層數 | change 2 | 部分完成：18/56 已查證，38/56 待查（2026-12-31，高） | 見 `docs/fact-check/add-map-landing-view.md` 與 `docs/fact-check/building-levels-todo.md`；其餘須校舍清冊或現場觀察 |
+| F-10 | 基隆三校區 56 棟建物各自的樓層數 | change 2 | 部分完成：19/56 已查證，37/56 待查（2026-12-31，高） | 見 `docs/fact-check/add-map-landing-view.md` 與 `docs/fact-check/building-levels-todo.md`；其餘須校舍清冊或現場觀察 |
 | F-11 | 馬祖校區地址（連江縣北竿鄉坂里村 59 號）與座標 | change 1、4 | 已查證（2026-12-30，高） | 見 `docs/fact-check/add-spot-data-layer.md`（`matsu.ntou.edu.tw`、`bmb.ntou.edu.tw`、OSM `way/237174204`） |
 | F-12 | 77 個景點介紹文案引用的事實（建物年份、用途、系所） | change 1 | 待查證（逐點） | 官網或校方確認，記錄在文案 PR |
 | F-13 | OSM 資料（ODbL）衍生資料庫的署名與分享要求 | change 2 | 待查證 | https://www.openstreetmap.org/copyright 與 ODbL 全文 |

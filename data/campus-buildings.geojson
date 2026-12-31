@@ -1338,11 +1338,11 @@
     "osm_id": "way/367681564",
     "name_zh": "行政大樓",
     "name_en": null,
-    "levels": null,
+    "levels": 4,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://ga.ntou.edu.tw/var/file/15/1015/img/482215815.pdf",
     "osm_levels_hint": null
    }
   },

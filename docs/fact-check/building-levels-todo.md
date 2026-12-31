@@ -1,12 +1,12 @@
 # 建物樓層待查清單（F-10）
 
 - 查核日期：2026-12-31
-- 總計：`data/campus-buildings.geojson` 共 **56 棟**，已確認地上總樓層數 **18/56 棟**（詳見 [add-map-landing-view.md](add-map-landing-view.md#f-10建物樓層1856-已查證3856-待查)），尚待確認 **38/56 棟**（本表全部維持 `levels: null`）。
+- 總計：`data/campus-buildings.geojson` 共 **56 棟**，已確認地上總樓層數 **19/56 棟**（詳見 [add-map-landing-view.md](add-map-landing-view.md#f-10建物樓層1956-已查證3756-待查)），尚待確認 **37/56 棟**（本表全部維持 `levels: null`）。
 - 嚴格原則：僅在官方或可驗證來源明確記載「地上總樓層數」時才填入 `levels`。凡僅有部分樓層線索（例如「某單位位於 4 樓」）、清潔範圍表未明載全棟、來源互有矛盾，或僅有 `osm_levels_hint` 者，一律保留 `null`。
 
 ## 建議人工處理方式
 
-1. **優先向總務處（營繕組／保管組）索取校舍清冊**：可一次解決全部衝突與缺值，並補齊 38 棟的 `levels`、`levels_source: "official"`、`levels_checked_on`、`levels_source_url`（書面清冊可填公文或函覆說明）。
+1. **優先向總務處（營繕組／保管組）索取校舍清冊**：可一次解決全部衝突與缺值，並補齊 37 棟的 `levels`、`levels_source: "official"`、`levels_checked_on`、`levels_source_url`（書面清冊可填公文或函覆說明）。
 2. **現場目視盤點**：針對無名稱建物（8 棟）及資料矛盾建物逐棟確認地上層數與邊界，填入 `levels_source: "survey"` 與 `levels_checked_on: "YYYY-MM-DD"`（`survey` 依規範可免填 `levels_source_url`）。
 
 ## 優先核對的衝突與異常項目
@@ -21,7 +21,7 @@
 - 總務處清潔維護範圍一覽：<https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw>（註：該表對海空大樓、延平技術大樓未列最高層，故僅在明寫「地上 N 層」或與其他獨立來源交叉相符時採認）
 - 總務處飲水機位置表：<https://ga.ntou.edu.tw/p/412-1015-7379.php?Lang=zh-tw>（僅能作樓層下界線索，不可推論地上總樓層數）
 
-## 待查建物清單（38 棟）
+## 待查建物清單（37 棟）
 
 | OSM ID | 建物名稱 | 中心座標（`lat, lng`）與地圖連結 | `osm_levels_hint` | 已查得線索／待核對衝突 |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@
 | [way/1484287823](https://www.openstreetmap.org/way/1484287823) | 五南文化廣場（海洋書坊） | [`25.150466, 121.775096`](https://www.openstreetmap.org/?mlat=25.150466&mlon=121.775096#map=18/25.150466/121.775096) | `null` | 2026-03-01 自圖書館拆分之附屬書坊建物；無官方總樓層數資料。 |
 | [way/1488646510](https://www.openstreetmap.org/way/1488646510) | 機械A館 | [`25.150065, 121.777087`](https://www.openstreetmap.org/?mlat=25.150065&mlon=121.777087#map=18/25.150065/121.777087) | `null` | 未查獲明載地上總樓層數之官方文件。 |
 | [way/1488866463](https://www.openstreetmap.org/way/1488866463) | 聲學實驗中心 | [`25.151228, 121.781211`](https://www.openstreetmap.org/?mlat=25.151228&mlon=121.781211#map=18/25.151228/121.781211) | `null` | 又稱昭奎樓；未查獲明載地上總樓層數之官方文件。 |
-| [way/1495010199](https://www.openstreetmap.org/way/1495010199) | （未命名） | [`25.150569, 121.781750`](https://www.openstreetmap.org/?mlat=25.150569&mlon=121.781750#map=18/25.150569/121.781750) | `null` | 無名稱與樓層線索，建議現場辨識用途與層數。 |
+| [way/1495010199](https://www.openstreetmap.org/way/1495010199) | （未命名） | [`25.150569, 121.781750`](https://www.openstreetmap.org/?mlat=25.150569&mlon=121.781750#map=18/25.150569/121.781750) | `null` | 位於工學院與海洋工程綜合試驗館之間；總務處 114R-02 房屋表（https://ga.ntou.edu.tw/var/file/15/1015/img/482215815.pdf ）另列建號 `491-39` 河工一館為 6 層，待現場或圖籍確認是否對應此多邊形。 |
 | [way/1495028535](https://www.openstreetmap.org/way/1495028535) | （未命名） | [`25.150144, 121.773586`](https://www.openstreetmap.org/?mlat=25.150144&mlon=121.773586#map=18/25.150144/121.773586) | 2 | OSM hint=2（2026-04-01 由 `fadesshaker` 建立）；無名稱與官方來源，建議現場確認。 |
 | [way/1495029475](https://www.openstreetmap.org/way/1495029475) | （未命名） | [`25.149775, 121.773828`](https://www.openstreetmap.org/?mlat=25.149775&mlon=121.773828#map=18/25.149775/121.773828) | 2 | OSM hint=2（2026-04-01 由 `fadesshaker` 建立）；無名稱與官方來源，建議現場確認。 |
 | [way/1495030738](https://www.openstreetmap.org/way/1495030738) | （未命名） | [`25.149764, 121.774141`](https://www.openstreetmap.org/?mlat=25.149764&mlon=121.774141#map=18/25.149764/121.774141) | 2 | OSM hint=2（2026-04-01 由 `fadesshaker` 建立）；無名稱與官方來源，建議現場確認。 |
@@ -42,7 +42,6 @@
 | [way/1520837769](https://www.openstreetmap.org/way/1520837769) | （未命名） | [`25.150872, 121.782252`](https://www.openstreetmap.org/?mlat=25.150872&mlon=121.782252#map=18/25.150872/121.782252) | 1 | OSM hint=1（原 OSM 名稱 `Amungus`，2026-05-29 由 `NoHead001` 建立，已清為 `null`）；建議現場確認用途與層數。 |
 | [way/367681562](https://www.openstreetmap.org/way/367681562) | 綜合三館 | [`25.149394, 121.775481`](https://www.openstreetmap.org/?mlat=25.149394&mlon=121.775481#map=18/25.149394/121.775481) | `null` | 環安組位於綜合三館 4 樓（≥4 層）；飲水機表列 3、4 樓；未見官方明載地上總樓層數。 |
 | [way/367681563](https://www.openstreetmap.org/way/367681563) | 會議中心 | [`25.149770, 121.775838`](https://www.openstreetmap.org/?mlat=25.149770&mlon=121.775838#map=18/25.149770/121.775838) | `null` | 內含海洋廳；未查獲明載地上總樓層數之官方文件。 |
-| [way/367681564](https://www.openstreetmap.org/way/367681564) | 行政大樓 | [`25.150162, 121.776127`](https://www.openstreetmap.org/?mlat=25.150162&mlon=121.776127#map=18/25.150162/121.776127) | `null` | 飲水機表列 1～4 樓，處本部／副校長室位於 4 樓（≥4 層）；未見官方明載地上總樓層數。 |
 | [way/367681565](https://www.openstreetmap.org/way/367681565) | 操船模擬機室 | [`25.149515, 121.778113`](https://www.openstreetmap.org/?mlat=25.149515&mlon=121.778113#map=18/25.149515/121.778113) | `null` | 未查獲明載地上總樓層數之官方文件。 |
 | [way/367681567](https://www.openstreetmap.org/way/367681567) | 商船學系系館 | [`25.149789, 121.777799`](https://www.openstreetmap.org/?mlat=25.149789&mlon=121.777799#map=18/25.149789/121.777799) | `null` | 飲水機表列 2、5、6 樓（≥6 層）；未見官方明載地上總樓層數。 |
 | [way/367681568](https://www.openstreetmap.org/way/367681568) | 機械B館和圖資處 | [`25.150208, 121.776736`](https://www.openstreetmap.org/?mlat=25.150208&mlon=121.776736#map=18/25.150208/121.776736) | `null` | 圖資處網頁記載系統網路服務位於機械 B 館 4 樓（≥4 層）；飲水機表列機械系館 2、3 樓與電算中心 2、3 樓；未見官方明載地上總樓層數。 |
@@ -56,7 +55,7 @@
 | [way/367832844](https://www.openstreetmap.org/way/367832844) | 食品工程館 | [`25.150752, 121.773094`](https://www.openstreetmap.org/?mlat=25.150752&mlon=121.773094#map=18/25.150752/121.773094) | `null` | 飲水機表列 2、3 樓；陸生動物實驗中心沿革提及曾設於食品工程館 3 樓（≥3 層）；未見官方明載地上總樓層數。 |
 | [way/367832846](https://www.openstreetmap.org/way/367832846) | 食品科學學系館 | [`25.150613, 121.773684`](https://www.openstreetmap.org/?mlat=25.150613&mlon=121.773684#map=18/25.150613/121.773684) | `null` | 飲水機表列 1 樓；未見官方明載地上總樓層數。 |
 | [way/367832849](https://www.openstreetmap.org/way/367832849) | 電機二館 | [`25.150936, 121.780195`](https://www.openstreetmap.org/?mlat=25.150936&mlon=121.780195#map=18/25.150936/121.780195) | `null` | **【已知錯誤】** OSM 歷史紀錄顯示 `NoHead001` 於 2026-04-01～05-22 將 `building:levels` 依序改為 `6→7→100→20`，原值 20 層不可信；總務會議紀錄提及 3 樓女廁（≥3 層），查無官方總樓層數。 |
-| [way/367832850](https://www.openstreetmap.org/way/367832850) | 工學院 | [`25.150527, 121.781180`](https://www.openstreetmap.org/?mlat=25.150527&mlon=121.781180#map=18/25.150527/121.781180) | `null` | 飲水機表列 B1；未見官方明載地上總樓層數。 |
+| [way/367832850](https://www.openstreetmap.org/way/367832850) | 工學院 | [`25.150527, 121.781180`](https://www.openstreetmap.org/?mlat=25.150527&mlon=121.781180#map=18/25.150527/121.781180) | `null` | 飲水機表列 B1；未見官方明載工學院地上總樓層數。註：總務處 114R-02 房屋表（https://ga.ntou.edu.tw/var/file/15/1015/img/482215815.pdf ）另列建號 `491-39` 河工一館為 6 層，待確認是否與本多邊形或鄰近 `way/1495010199` 對應。 |
 | [way/367832851](https://www.openstreetmap.org/way/367832851) | 海洋工程綜合試驗館 | [`25.150174, 121.782212`](https://www.openstreetmap.org/?mlat=25.150174&mlon=121.782212#map=18/25.150174/121.782212) | `null` | 飲水機表列 1 樓；未見官方明載地上總樓層數。 |
 | [way/367832853](https://www.openstreetmap.org/way/367832853) | 大型空蝕水槽實驗室 | [`25.149801, 121.782950`](https://www.openstreetmap.org/?mlat=25.149801&mlon=121.782950#map=18/25.149801/121.782950) | `null` | **【官方矛盾待核對】** 延平水下科技中心官網（https://se.ntou.edu.tw/p/405-1058-69347,c8037.php?Lang=zh-tw ）寫「地下兩層、地面四層」，但清潔範圍表（項次 27「水下噪音暨流體動力中心」）寫「地下二層、地上三層」，飲水機表列 3 樓；須向總務處核對。 |
 | [way/367832868](https://www.openstreetmap.org/way/367832868) | （未命名） | [`25.150637, 121.775856`](https://www.openstreetmap.org/?mlat=25.150637&mlon=121.775856#map=18/25.150637/121.775856) | `null` | 無名稱與樓層線索，建議現場辨識。 |
