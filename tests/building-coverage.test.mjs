@@ -486,7 +486,7 @@ test('(c)(d) 反例：竄改文件的每一類內容都會被抓到', () => {
   // 景點被移除、重複
   const dropped = text.split('\n').filter((l) => !l.startsWith(`| ${row.pos} |`)).join('\n');
   assert.ok(hasErr(checkCoverageDoc(dropped, data), /景點未列入/));
-  assert.ok(hasErr(mut((t) => `${t}\n${dRow}`), /重複出現/));
+  assert.ok(hasErr(mut((t) => t.replace(dRow, `${dRow}\n${dRow}`)), /重複出現/));
   // 資料改變（例如 levels_min 更新）後文件過期要被抓到
   const stale = { ...data, entries: data.entries.slice(1) };
   assert.ok(checkCoverageDoc(text, stale).length > 0);
