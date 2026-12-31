@@ -53,7 +53,7 @@
 - **幾何來源**：`https://www.openstreetmap.org/api/0.6/way/704093649/full.json`（查核 2026-12-31，way v2，changeset 113831425，2021-11-16）。8 個節點、閉合外環（9 個座標，首尾相同），座標原樣照錄、未簡化，OSM 順序已是逆時針。
 - **校區**：`campus: "keelung"`（建物檔只有 `keelung` 與 `matsu`）。`data/campus-boundaries.geojson` 的北寧校區多邊形本來就把這個碼頭納入來源（`way/704093649`），測試以北寧或祥豐邊界加 30 m 緩衝檢查。
 - **不改動其他資料**：只新增一個 Feature，插在最後一個基隆 Feature 之後，其餘位元組不變（`git diff` 為純新增、0 行刪除）。
-- **驗證器**：`npm run validate:buildings`（draft）仍通過。驗證器目前不認得 `kind`，所以 `--release` 會因這個 Feature 的 `levels` 為 null 而回報 `missing-levels`；格式文件規定 `kind: "pier"` 免除此項，需待驗證器更新（不在本工作包範圍）。
+- **驗證器**：`npm run validate:buildings`（draft）仍通過。驗證器已認得 `kind: "pier"`，`--release` 對這個 Feature 免除 `missing-levels`（平面外形、不拉伸）。
 - **既有測試**：`tests/buildings.test.mjs` 斷言全檔 64 棟、基隆 57 棟，納入碼頭後須改為 65 與 58（該檔不在本工作包的可修改範圍，已在 PR 說明提出）。
 
 ## 排除的海大附中建物
