@@ -9,7 +9,7 @@
 ## 2. 建置與部署閘門
 
 - [x] 2.1 建立 `gate0.json` 與依目標託管（`cloudflare` / `on-campus`）讀取它的部署閘門，驗證：任一項為 `pending` 時兩種目標皆失敗並列出項目；G0-4 為 `fallback_on_campus` 且其餘為 `passed` 時，`cloudflare` 失敗而 `on-campus` 通過
-- [ ] 2.2 在 CI 串接部署前檢查（資料、建物、全景素材、連結、效能、混合內容），驗證：刻意讓其中一項失敗時部署步驟不執行（已新增 `.github/workflows/deploy-check.yml` 並本機驗證 `check:gate0` 對 `cloudflare`／`on-campus` 皆以 exit code 1 失敗並列出 G0-1～G0-8；GitHub Actions `workflow_dispatch` 因檔案尚未合入預設分支 `main` 回傳 404，待本 PR 合併至 `main` 後即可手動觸發驗證；部署 workflow 本體待 W5 1.1 決定後新增）
+- [x] 2.2 在 CI 串接部署前檢查（資料、建物、全景素材、連結、效能、混合內容），驗證：刻意讓其中一項失敗時部署步驟不執行（2026-12-31 於 `main` 手動觸發 `.github/workflows/deploy-check.yml`，Actions run https://github.com/linjinhsien/ntou-3dcampus-guide/actions/runs/52895828386 以 `target=cloudflare` 於 `Check Gate 0` 失敗並列出 G0-1～G0-8 `pending`，後續所有 release 驗證、建置、掃描與 Lighthouse 步驟皆為 `skipped`；部署 workflow 本體待 W5 1.1 決定後新增）
 - [x] 2.3 確認建置產出可在一般 Apache 靜態主機運作，驗證：在本地 Apache 容器中 E2E 測試全部通過（`npm run test:apache` 在本機 httpd:2.4 HTTPS 容器通過 22/22 項 Playwright 測試）
 
 ## 3. 轉址
