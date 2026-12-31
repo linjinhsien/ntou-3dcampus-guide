@@ -7,6 +7,6 @@ const { headers } = JSON.parse(readFileSync('deploy/headers.json', 'utf8'));
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/_redirects`, toCloudflareRedirects(mapping));
 writeFileSync(`${outDir}/_headers`, toCloudflareHeaders(headers));
-writeFileSync(`${outDir}/.htaccess`, toHtaccess(mapping, headers));
+if (!process.argv.includes('--pages-only')) writeFileSync(`${outDir}/.htaccess`, toHtaccess(mapping, headers));
 writeFileSync(`${outDir}/404.html`, NOT_FOUND_HTML);
-console.log(`deploy files -> ${outDir}: _redirects, _headers, .htaccess, 404.html`);
+console.log(`deploy files -> ${outDir}`);
