@@ -1,0 +1,134 @@
+{
+  "group": "b2",
+  "generated_on": "2026-12-31",
+  "entries": [
+    {
+      "osm_id": "way/367832839",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": 4,
+      "levels_source": "official",
+      "levels_checked_on": "2026-12-31",
+      "levels_source_url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+          "quote": "綜合一館(一至四樓)：各樓層男、女廁所",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ies.ntou.edu.tw/p/412-1080-5094.php?Lang=zh-tw",
+          "quote": "辦公室 ：綜合一館 401",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "推論：總務處清潔範圍表以「(一至四樓)」界定整棟綜合一館的清潔樓層，且系所辦公室最高見 401 室(4 樓)，兩個官方來源一致，故採 4。但清潔表不是樓層資料表，未明寫「地上四層」，且前一輪(building-levels-todo.md)曾保守留 null；請現場確認有無 5 樓或屋突。OSM 無 building:levels 線索。"
+    },
+    {
+      "osm_id": "way/1484287274",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "官方只找到下限：綜合二館 511 室(研究室，某教師頁)、506 教室(https://imb.ntou.edu.tw/p/412-1075-4015.php)、402 室(海生所辦公室)，故至少 5 層；未找到任何 6xx 房號或明載總樓層的官方文件，OSM 線索 6 層無法佐證，不採用。清潔表只寫「綜合二館：各樓層男、女廁所」未列樓層。已試：總務處清潔維護範圍表(ga.ntou.edu.tw/p/412-1015-7381)、營繕組頁(7372)、建築物維護管理手冊 PDF(僅通則，無各棟資料)、空間借用管理頁(7363)、114R-02 房屋表(僅電綜/河工/體育館/宿舍/行政大樓)、校內約 28 個系所／單位網站爬取(關鍵字：館名＋樓/層/房號)、Wayback(ga 頁無存檔)。"
+    },
+    {
+      "osm_id": "way/367681562",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "官方只有下限：營繕組辦公室位於綜合三館 4 樓(https://ga.ntou.edu.tw/p/412-1015-7372.php 「搬遷至綜合三館4樓」)，環安組亦在 4 樓，故至少 4 層；未找到最高樓層或總樓層。已試：總務處清潔維護範圍表(ga.ntou.edu.tw/p/412-1015-7381)、營繕組頁(7372)、建築物維護管理手冊 PDF(僅通則，無各棟資料)、空間借用管理頁(7363)、114R-02 房屋表(僅電綜/河工/體育館/宿舍/行政大樓)、校內約 28 個系所／單位網站爬取(關鍵字：館名＋樓/層/房號)、Wayback(ga 頁無存檔)。"
+    },
+    {
+      "osm_id": "way/367681563",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "查無任何官方頁面載明會議中心的樓層數；搜尋「會議中心」「海洋廳」「萬海廳」+樓/層未得結果(僅見萬海廳一樓會議室，屬海運暨管理學院，非本棟)。已試：總務處清潔維護範圍表(ga.ntou.edu.tw/p/412-1015-7381)、營繕組頁(7372)、建築物維護管理手冊 PDF(僅通則，無各棟資料)、空間借用管理頁(7363)、114R-02 房屋表(僅電綜/河工/體育館/宿舍/行政大樓)、校內約 28 個系所／單位網站爬取(關鍵字：館名＋樓/層/房號)、Wayback(ga 頁無存檔)。"
+    },
+    {
+      "osm_id": "way/367832837",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "海事大樓有甲、乙、丙三棟(清潔表「海事大樓甲、乙、丙三棟」)，OSM 此 way 對應哪一棟未能確認。官方下限：甲棟 5 樓為研究所所在地(https://iae.ntou.edu.tw/p/412-1049-7466.php 「海事大樓甲棟5樓」)、甲棟 524/525-1 室、乙棟 416 室及 4 樓 E 化教室(gec 頁)、丙棟 203/207 室；前一輪另記 625／MAF626(≥6 層)。各棟高度不同且無明載總樓層，不填。已試：總務處清潔維護範圍表(ga.ntou.edu.tw/p/412-1015-7381)、營繕組頁(7372)、建築物維護管理手冊 PDF(僅通則，無各棟資料)、空間借用管理頁(7363)、114R-02 房屋表(僅電綜/河工/體育館/宿舍/行政大樓)、校內約 28 個系所／單位網站爬取(關鍵字：館名＋樓/層/房號)、Wayback(ga 頁無存檔)。"
+    },
+    {
+      "osm_id": "way/367832840",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "OSM 名稱「海洋環境資訊系系館」，官方多稱「海洋系館」。官方只有低樓層線索：清潔表「海洋系館：各樓層男、女廁所」未列層數；飲水機表列 1、2 樓；系網教師辦公室見綜合一館 203/211 室，與本棟(海洋系館)的對應關係未確認。無法確認地上總樓層。已試：總務處清潔維護範圍表(ga.ntou.edu.tw/p/412-1015-7381)、營繕組頁(7372)、建築物維護管理手冊 PDF(僅通則，無各棟資料)、空間借用管理頁(7363)、114R-02 房屋表(僅電綜/河工/體育館/宿舍/行政大樓)、校內約 28 個系所／單位網站爬取(關鍵字：館名＋樓/層/房號)、Wayback(ga 頁無存檔)。"
+    },
+    {
+      "osm_id": "way/367832842",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "官方下限：環漁系館 410、412 室(https://fd.ntou.edu.tw/p/412-1053-8169.php 「環漁系館412室」)，故至少 4 層；未找到最高樓層或總樓層。已試：總務處清潔維護範圍表(ga.ntou.edu.tw/p/412-1015-7381)、營繕組頁(7372)、建築物維護管理手冊 PDF(僅通則，無各棟資料)、空間借用管理頁(7363)、114R-02 房屋表(僅電綜/河工/體育館/宿舍/行政大樓)、校內約 28 個系所／單位網站爬取(關鍵字：館名＋樓/層/房號)、Wayback(ga 頁無存檔)。"
+    },
+    {
+      "osm_id": "way/367832844",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "官方下限：陸生動物實驗室曾在「食品工程館三樓」(https://fs.ntou.edu.tw/p/405-1073-14383,c3531.php)，故至少 3 層；清潔表食科系館及工程館(食品工廠)未列層數。未找到總樓層。已試：總務處清潔維護範圍表(ga.ntou.edu.tw/p/412-1015-7381)、營繕組頁(7372)、建築物維護管理手冊 PDF(僅通則，無各棟資料)、空間借用管理頁(7363)、114R-02 房屋表(僅電綜/河工/體育館/宿舍/行政大樓)、校內約 28 個系所／單位網站爬取(關鍵字：館名＋樓/層/房號)、Wayback(ga 頁無存檔)。"
+    },
+    {
+      "osm_id": "way/367832846",
+      "name_zh": null,
+      "name_en": null,
+      "name_evidence": [],
+      "levels": null,
+      "levels_source": null,
+      "levels_checked_on": null,
+      "levels_source_url": null,
+      "evidence": [],
+      "confidence": "low",
+      "note": "官方只有「食品科學館218室」(某教師研究室)與 116 室等零星房號，下限 2 層；清潔表未列層數；未找到總樓層。館名對應(食品科學館 vs 食品科學系館)亦未經官方確認。已試：總務處清潔維護範圍表(ga.ntou.edu.tw/p/412-1015-7381)、營繕組頁(7372)、建築物維護管理手冊 PDF(僅通則，無各棟資料)、空間借用管理頁(7363)、114R-02 房屋表(僅電綜/河工/體育館/宿舍/行政大樓)、校內約 28 個系所／單位網站爬取(關鍵字：館名＋樓/層/房號)、Wayback(ga 頁無存檔)。"
+    }
+  ]
+}
