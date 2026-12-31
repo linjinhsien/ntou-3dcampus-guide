@@ -1,0 +1,57 @@
+name: Deploy Check
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 部署目標（cloudflare 或 on-campus）
+        type: choice
+        options:
+          - cloudflare
+          - on-campus
+        default: cloudflare
+
+permissions:
+  contents: read
+
+jobs:
+  deploy-check:
+    name: Pre-deploy Quality Gates
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check Gate 0
+        env:
+          DEPLOY_TARGET: ${{ inputs.target }}
+        run: npm run check:gate0 -- --target="${DEPLOY_TARGET}"
+
+      - name: Validate spot dataset (release)
+        run: npm run validate:data:release
+
+      - name: Validate building dataset (release)
+        run: node scripts/validate-buildings.mjs --release
+
+      - name: Validate panorama manifest and links (release)
+        run: npm run validate:panoramas -- --release
+
+      - name: Production build and generate deploy files
+        run: PANO_PREVIEW=0 npm run build && npm run deploy:gen
+
+      - name: Scan mixed content
+        run: npm run scan:mixed
+
+      - name: Performance budget (Lighthouse CI)
+        run: npx -y @lhci/cli@0.15.1 autorun

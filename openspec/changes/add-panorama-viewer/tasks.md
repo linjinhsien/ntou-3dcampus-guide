@@ -22,7 +22,7 @@
 - [x] 3.2 依 `MAX_TEXTURE_SIZE` 與省流量選擇 2k/4k，驗證：E2E 測試模擬 2048 上限時 4k 請求數為 0
 - [x] 3.3 thumb 預覽、進度、失敗重試，驗證：E2E 測試攔截圖片請求使其失敗時出現重試按鈕
 - [x] 3.4 拍攝年份與署名標註（中英），驗證：E2E 測試在 77 張全景都找到標註
-- [ ] 3.5 量測進入全景到 2k 可見的時間，驗證：Lighthouse 行動版節流下 ≤ 3 秒並記錄於 `docs/performance.md`（尚未量測）
+- [ ] 3.5 量測進入全景到 2k 可見的時間，驗證：Lighthouse 行動版節流下 ≤ 3 秒並記錄於 `docs/performance.md`（2026-12-31 以 `e2e/measure-pano-perf.mjs`、合成 2k 135,140 B／thumb 512×256 10,802 B、CDP Slow 4G 1.6 Mbps／150 ms／4× CPU 與 gzip 壓縮量測各 3 次：`p12` 中位數 3,027 ms／最大 3,054 ms，`m02` 中位數 2,909 ms／最大 2,911 ms，整體中位數 2,966 ms；因 `p12` 略超 3,000 ms 且未壓縮對照達 5,402～6,507 ms，不放寬門檻且暫不勾選，詳見 `docs/performance.md`）
 
 ## 4. links.json 與 northOffset
 
