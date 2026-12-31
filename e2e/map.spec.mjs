@@ -78,3 +78,15 @@ test('無 WebGL 時顯示可搜尋的清單', async ({ page }) => {
   await page.locator('#list button[data-pos="p12"]').click();
   await expect(page.locator('#card')).toBeVisible();
 });
+
+test('樓層卡可切換語言，未查證建物不沿用上一筆資訊', async ({ page }) => {
+  await page.goto('/?spot=g03&lang=zh');
+  await expect(page.locator('#levels')).toHaveText('地上 6 層');
+  await expect(page.locator('#level-source')).toHaveAttribute('href', /^https:\/\/dstm\.ntou\.edu\.tw\//);
+  await page.click('#lang');
+  await expect(page.locator('#levels')).toHaveText('6 above-ground floors');
+  await page.fill('#search', '大型空蝕水槽實驗室');
+  await page.click('#results [data-pos="p62"]');
+  await expect(page.locator('#building')).toBeHidden();
+  await expect(page.locator('#level-source')).not.toHaveAttribute('href', /.+/);
+});

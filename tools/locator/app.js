@@ -5,6 +5,8 @@ import '@photo-sphere-viewer/core/index.css';
 import boundaries from '../../data/campus-boundaries.geojson?raw';
 import buildings from '../../data/campus-buildings.geojson?raw';
 
+import drafts from './drafts.json';
+
 const $ = selector => document.querySelector(selector);
 const areas = JSON.parse(boundaries).features;
 const campus = $('#campus');
@@ -67,6 +69,23 @@ function renderList() {
   $('[aria-current=true]').scrollIntoView({ block: 'nearest' });
 }
 
+function showCopy(pos) {
+  const draft = drafts[pos];
+  $('#copy').hidden = !draft;
+  $('#review').value = draft ? pos : '';
+  $('#zh').textContent = draft?.zh ?? '';
+  $('#en').textContent = draft?.en ?? '';
+  $('#details').textContent = draft?.details ?? '';
+  $('#sources').replaceChildren(...(draft?.sources ?? []).map((url, i) => {
+    const link = document.createElement('a');
+    link.href = url;
+    link.textContent = `來源 ${i + 1} · ${new URL(url).hostname} ↗`;
+    link.target = '_blank';
+    link.rel = 'noreferrer';
+    return link;
+  }));
+}
+
 function select(feature) {
   current = feature;
   draft = null;
@@ -77,6 +96,7 @@ function select(feature) {
   const p = current.properties;
   const xy = current.geometry?.coordinates;
   renderList();
+  showCopy(p.pos);
   $('#title').textContent = p.name_zh + ' · ' + p.pos + '　' + states[p.coord_status];
   $('#message').textContent = '';
   $('#original').href = p.pano.source_url;
@@ -151,4 +171,14 @@ async function submit(event) {
 }
 $('#place').onsubmit = $('#verify').onsubmit = submit;
 data = await (await fetch('/spots')).json();
+for (const { properties: p } of data.features) {
+  if (drafts[p.pos]) $('#review').add(new Option(p.pos + ' · ' + p.name_zh, p.pos));
+}
+$('#review').onchange = () => {
+  const f = data.features.find(f => f.properties.pos === $('#review').value);
+  if (!f) return;
+  campus.value = f.properties.campus;
+  select(f);
+  $('#copy').open = true;
+};
 select(group()[0]);

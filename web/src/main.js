@@ -64,6 +64,15 @@ function renderCard() {
   const p = feature.properties;
   $('card-name').textContent = spotName(p, state.lang);
   $('card-campus').textContent = t.campus[p.campus];
+  $('building').hidden = !p.building;
+  if (p.building) {
+    $('levels').textContent = t.levels(p.building.levels);
+    $('level-source').textContent = t.floorSource;
+    $('level-source').href = p.building.source;
+  } else {
+    $('levels').textContent = '';
+    $('level-source').removeAttribute('href');
+  }
   const desc = p.desc_status === 'approved' ? p[`desc_${state.lang}`] : null;
   $('card-desc').textContent = desc ?? '';
   $('card-desc').hidden = !desc;

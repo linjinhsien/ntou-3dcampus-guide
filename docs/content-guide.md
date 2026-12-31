@@ -42,3 +42,9 @@
      2. 中英對照一致、無錯別字、符合字數與時效規範；
      3. Gate 0 的 `G0-3`（舊站文字與校方名稱使用許可）無衝突。
    - 審閱通過後，方可將該景點的 `desc_status` 改為 `"approved"`（注意：`spot.schema.json` 與 `validate-data` 強制要求 `approved` 景點必須同時具備非空 `desc_zh`、`desc_en` 與至少 1 筆 `desc_sources`）。
+
+## 本機圖文審閱
+
+執行 `npm run locator`，在「跳至雙語草稿」選取景點，即可對照地圖、全景或舊站原圖、中英文草稿和查核連結。切換景點不會寫入資料。定位與文案分別審閱，完成定位複核不代表文案已核准。
+
+`tools/locator/drafts.json` 依 [PR #17 基隆稿](https://github.com/linjinhsien/ntou-3dcampus-guide/blob/cf84344/docs/keelung-spot-copy-drafts.md) 與 [馬祖稿](https://github.com/linjinhsien/ntou-3dcampus-guide/blob/cf84344/docs/matsu-spot-copy-drafts.md) 的景點 ID 整理，共 22 + 8 筆。原稿標示查核日期 2026-12-31，來源仍須逐項審閱。宿舍新舊名、床位與建築資訊須確認，無景點 ID 的提案暫不納入。此檔僅供本機工具使用，不會寫入正式文案或隨導覽網站發布。

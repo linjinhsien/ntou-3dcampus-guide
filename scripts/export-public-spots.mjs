@@ -9,7 +9,18 @@ const ROOT = resolve(__dirname, '..');
  * Sanitize spot FeatureCollection for public build output:
  * Any spot whose desc_status is not 'approved' MUST NOT output desc_zh / desc_en (AC6 / Task 6.3).
  */
-export function sanitizeSpotsForPublicBuild(spotsGeoJSON) {
+export function sanitizeSpotsForPublicBuild(spotsGeoJSON, buildings) {
+  // 基隆建物與景點必須同名且唯一，避免用未複核的座標猜測建物。
+  const footprints = buildings?.features ?? [];
+  function buildingInfo(spot) {
+    if (spot.campus === 'matsu') return null;
+    const matches = footprints.filter(f => f.properties.name_zh === spot.name_zh);
+    if (matches.length !== 1) return null;
+    const { levels, levels_source_url: source } = matches[0].properties;
+    if (!Number.isInteger(levels) || levels < 1 || !source?.startsWith('https://')) return null;
+    return { levels, source };
+  }
+
   return {
     type: 'FeatureCollection',
     features: spotsGeoJSON.features.map((feature) => {
@@ -21,6 +32,7 @@ export function sanitizeSpotsForPublicBuild(spotsGeoJSON) {
         properties: {
           pos: props.pos,
           campus: props.campus,
+          building: buildingInfo(props),
           name_zh: props.name_zh,
           name_en: props.name_en,
           aliases: [...props.aliases],
@@ -42,7 +54,8 @@ function main() {
   const outputPath = outArg ? resolve(process.cwd(), outArg.split('=')[1]) : resolve(ROOT, 'dist/data/spots.public.geojson');
 
   const spotsGeoJSON = JSON.parse(readFileSync(inputPath, 'utf8'));
-  const publicGeoJSON = sanitizeSpotsForPublicBuild(spotsGeoJSON);
+  const buildings = JSON.parse(readFileSync(resolve(ROOT, 'data/campus-buildings.geojson'), 'utf8'));
+  const publicGeoJSON = sanitizeSpotsForPublicBuild(spotsGeoJSON, buildings);
   mkdirSync(dirname(outputPath), { recursive: true });
   writeFileSync(outputPath, `${JSON.stringify(publicGeoJSON, null, 2)}\n`, 'utf8');
   console.log(`Exported ${publicGeoJSON.features.length} public spots -> ${outputPath}`);

@@ -14,6 +14,8 @@
 <label>校區<select id="campus"></select></label>
 <p id="progress"></p>
 <button id="next">下一個未完成 ↓</button>
+<label for="review">跳至雙語草稿</label>
+<select id="review"><option value="">選擇景點</option></select>
 <nav aria-label="校區景點"></nav>
 </aside>
 <article>
@@ -28,6 +30,12 @@
 <p id="legend">橘色為 OSM 候選，藍色為人工定位，綠色為新落點。</p>
 </section>
 </div>
+<details id="copy" hidden>
+<summary>雙語草稿 · 尚未核准</summary>
+<div class="translations"><p id="zh"></p><p id="en" lang="en"></p></div>
+<p id="details"></p>
+<div id="sources"></div>
+</details>
 <div id="record"></div>
 <form id="place">
 <h2>儲存定位</h2>
