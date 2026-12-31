@@ -78,6 +78,26 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
     paint: { 'text-halo-color': '#fff', 'text-halo-width': 1.5 },
   });
 
+  function buildingsVisible() {
+    return Boolean(map.getLayer('campus-buildings') && map.getLayoutProperty('campus-buildings', 'visibility') !== 'none');
+  }
+  function syncDebug() {
+    const c = map.getCenter();
+    container.dataset.pitch = String(Math.round(map.getPitch() * 1000) / 1000);
+    container.dataset.buildingsVisible = String(buildingsVisible());
+    container.dataset.center = `${c.lat.toFixed(6)},${c.lng.toFixed(6)}`;
+  }
+  Object.defineProperty(container, 'mapDebug', {
+    configurable: true,
+    get: () => ({
+      pitch: map.getPitch(),
+      center: (() => { const c = map.getCenter(); return { lat: c.lat, lng: c.lng }; })(),
+      buildingsVisible: buildingsVisible(),
+      inBounds: (lng, lat) => map.getBounds().contains([lng, lat]),
+      project: (lng, lat) => { const p = map.project([lng, lat]); return { x: p.x, y: p.y }; },
+    }),
+  });
+
   function applyView(view) {
     const matsu = campus === 'matsu';
     map.setMaxPitch(matsu ? 0 : 60);
@@ -87,9 +107,14 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
     }
     container.dataset.markers = view.data.features.length;
     container.dataset.campus = campus;
+    syncDebug();
   }
   applyView(initial);
-  map.on('idle', () => { container.dataset.idleCampus = campus; });
+  map.on('moveend', syncDebug);
+  map.on('idle', () => {
+    container.dataset.idleCampus = campus;
+    syncDebug();
+  });
 
   map.on('click', 'spots', (e) => onSelect(e.features[0].properties.pos));
   map.on('click', 'clusters', async (e) => {

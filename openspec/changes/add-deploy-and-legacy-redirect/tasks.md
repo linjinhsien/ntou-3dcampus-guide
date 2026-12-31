@@ -9,7 +9,7 @@
 ## 2. 建置與部署閘門
 
 - [x] 2.1 建立 `gate0.json` 與依目標託管（`cloudflare` / `on-campus`）讀取它的部署閘門，驗證：任一項為 `pending` 時兩種目標皆失敗並列出項目；G0-4 為 `fallback_on_campus` 且其餘為 `passed` 時，`cloudflare` 失敗而 `on-campus` 通過
-- [ ] 2.2 在 CI 串接部署前檢查（資料、建物、全景素材、連結、效能、混合內容），驗證：刻意讓其中一項失敗時部署步驟不執行（CI 已加入 `deploy:gen` 與 `scan:mixed`，待部署 workflow 與失敗測試 PR）
+- [ ] 2.2 在 CI 串接部署前檢查（資料、建物、全景素材、連結、效能、混合內容），驗證：刻意讓其中一項失敗時部署步驟不執行（已新增 `.github/workflows/deploy-check.yml` 並本機驗證 `check:gate0` 對 `cloudflare`／`on-campus` 皆以 exit code 1 失敗並列出 G0-1～G0-8；GitHub Actions `workflow_dispatch` 因檔案尚未合入預設分支 `main` 回傳 404，待本 PR 合併至 `main` 後即可手動觸發驗證；部署 workflow 本體待 W5 1.1 決定後新增）
 - [x] 2.3 確認建置產出可在一般 Apache 靜態主機運作，驗證：在本地 Apache 容器中 E2E 測試全部通過（`npm run test:apache` 在本機 httpd:2.4 HTTPS 容器通過 22/22 項 Playwright 測試）
 
 ## 3. 轉址
@@ -20,7 +20,7 @@
 
 ## 4. 混合內容與安全標頭
 
-- [ ] 4.1 實作建置產出 `http://` 靜態掃描（排除已登錄的外連），驗證：加入一張 http 圖片的測試分支讓 CI 失敗（`scripts/scan-mixed-content.mjs`、單元測試與 CI 步驟已完成，本機 CLI 測試確認 HTTP 圖片令掃描以狀態碼 1 結束，待失敗測試 PR）
+- [x] 4.1 實作建置產出 `http://` 靜態掃描（排除已登錄的外連），驗證：加入一張 http 圖片的測試分支讓 CI 失敗（2026-12-31 測試 PR #15 在 `web/public/mixed-test.html` 刻意加入 `http://example.com/mixed-test.jpg`，CI run https://github.com/linjinhsien/ntou-3dcampus-guide/actions/runs/52893966620 於 `Generate deploy files and scan mixed content` 步驟精準失敗並報 `dist/mixed-test.html:1  http://example.com/mixed-test.jpg`，Apache E2E 與 Lighthouse CI 皆通過，PR #15 已關閉未合併）
 - [x] 4.2 E2E 收集主控台混合內容警告（首頁、2 校區、77 景點、全景），驗證：警告數 0（本機 HTTPS Apache 驗證 77/77 景點及合成全景，主控台、CDP 混合內容事件與 HTTP 請求皆為 0。正式環境 AC3 尚未驗收）
 - [ ] 4.3 由 `deploy/headers.json` 產生 `_headers` 與 Apache `Header set`（CSP、HSTS），驗證：以 curl 檢查兩種環境的回應標頭相同（產生器、單元測試與 Apache 容器已驗證；待 Cloudflare preview）
 - [ ] 4.4 外連改用 https（可用者），其餘標註，並加每月排程重測，驗證：排程工作執行一次並產出報告（同一工作已由 PR 試跑並上傳報告，本機 31/35、GitHub 29/35 通過，兩張圖憑證結果不一致。待首次月排程驗收）
