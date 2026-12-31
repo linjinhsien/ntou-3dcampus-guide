@@ -1,0 +1,248 @@
+{
+  "group": "c1",
+  "generated_on": "2026-12-31",
+  "entries": [
+    {
+      "pos": "p54",
+      "coordinates": null,
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "40 創校紀念公園 G2",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "note": "官方校園地圖 #40 創校紀念公園（G2）位於海事大樓甲/乙/丙棟圍成的中庭。OSM 在該處只有一個涵蓋整組海事大樓的 way/367832837，沒有公園、庭園（leisure=park/garden）或廣場物件；全景 p54 為齒輪圖案鋪面中庭，無可對應的獨立 OSM 物件。不給座標，需人以全景定位。"
+    },
+    {
+      "pos": "p14",
+      "coordinates": null,
+      "match": {
+        "type": "way",
+        "id": 1495028535,
+        "name": "",
+        "method": "官方校園地圖 #47 食安所館（H3，位於 #46 海洋系館與 #48 球場之間）；以 13 棟已知對應的祥豐建物擬合地圖→經緯度，#47 預測點距此建物約 7 m，且附近只有此一棟 OSM 建物（17×16 m、2 層、無名稱）"
+      },
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "47 食安所館 H3",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323EG-01_0_0.jpg",
+          "quote": "Institute of Food Safety and Risk Management Building",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ifsrm.ntou.edu.tw/p/412-1076-8300.php?Lang=zh-tw",
+          "quote": "食安所館",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "【協調者降為 low，不套用】位置是以示意地圖擬合推算，對應的 OSM 建物無名稱，且與相鄰建物可能互換；官方來源亦有矛盾。仍列出推算座標（suggested_coordinates）供人用全景確認。原註記：OSM 物件無名稱與 tag，對應全靠地圖位置推算（擬合殘差最大約 25 m，同區建物間距約 30 m）。全景 p14 能看到紅磚舊樓與路口，但沒有看到食安所招牌，未能獨立確認。ntou.edu.tw 導引頁寫「海事大樓113室」，與食安所自家官網「食安所館」不一致，位置請人確認。",
+      "suggested_coordinates": [
+        121.773586,
+        25.150144
+      ]
+    },
+    {
+      "pos": "g02",
+      "coordinates": null,
+      "confidence": "low",
+      "evidence": [],
+      "note": "十字路口是道路交叉口，不是建物或場地，OSM 沒有對應的點狀物件。全景 g02 是兩側有連通天橋的路口（天橋樓高限制標示「限高430公分」），舊站格網中 g02 同時出現在祥豐與北寧格網。不給座標，需人以全景定位。"
+    },
+    {
+      "pos": "p69",
+      "coordinates": [
+        121.772982,
+        25.150131
+      ],
+      "coord_status": "candidate",
+      "coord_source": "overpass-candidate",
+      "match": {
+        "type": "way",
+        "id": 367832841,
+        "name": "網球場",
+        "method": "官方校園地圖 #48「排球場、網球場」（H3）為同一個編號、同一片場地；OSM 只標了 sport=tennis 的 pitch，排球場沒有獨立物件。全景 p69 為紅綠色硬地球場，後方為紅磚大樓"
+      },
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "48 排球場、網球場 H3",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323EG-01_0_0.jpg",
+          "quote": "Volleyball Court、Tennis Court",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "OSM 物件是網球場，不是排球場；因官方地圖把兩者標成同一個 #48，才採用其中心作為起點。全景畫面能看到球場線，但無法由畫面分辨排球與網球分區，人定位時請以全景拍攝點為準。"
+    },
+    {
+      "pos": "p60",
+      "coordinates": null,
+      "match": {
+        "type": "way",
+        "id": 1495029475,
+        "name": "",
+        "method": "官方校園地圖 #44 養殖溫室（H3，在 #42 校史博物館西側、#46 海洋系館東側）；地圖擬合預測點距此建物約 18 m（距另一棟 way/1495030738 約 44 m）。全景 p60 看到舊混凝土樓頂有弧形玻璃屋頂，與溫室相符"
+      },
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "44 養殖溫室 H3",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323EG-01_0_0.jpg",
+          "quote": "Aquaculture Center",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "【協調者降為 low，不套用】位置是以示意地圖擬合推算，對應的 OSM 建物無名稱，且與相鄰建物可能互換；官方來源亦有矛盾。仍列出推算座標（suggested_coordinates）供人用全景確認。原註記：OSM 建物無名稱（41×39 m、2 層）。與 p55 校史博物館的候選建物（way/1495030738）是相鄰的兩棟，兩者有可能互換，請人以全景確認。全景 p60 的招牌未拍到。",
+      "suggested_coordinates": [
+        121.773828,
+        25.149775
+      ]
+    },
+    {
+      "pos": "p57",
+      "coordinates": null,
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "29 射箭場 F2",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "note": "官方校園地圖 #29 射箭場（F2）在靠山坡處、夢泉（OSM node/3717114078）與山邊之間。OSM 在該處沒有 sport=archery 或 leisure=pitch 物件，附近只有步道。全景 p57 為有鐵皮弧形頂棚、綠色防護網與靶位的山坡場地，無法對應到任何 OSM 物件。不給座標。"
+    },
+    {
+      "pos": "p55",
+      "coordinates": null,
+      "match": {
+        "type": "way",
+        "id": 1495030738,
+        "name": "",
+        "method": "官方校園地圖 #42 校史博物館（H3，在 #44 養殖溫室東側、海事大樓丙棟旁）；地圖擬合預測點距此建物約 18 m（距 way/1495029475 約 45 m）。全景 p55 可見「校史博物館」字樣的 2 層低矮建物與山坡停車場"
+      },
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "42 校史博物館 H3",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323EG-01_0_0.jpg",
+          "quote": "NTOU History Museum",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "low",
+      "note": "【協調者降為 low，不套用】位置是以示意地圖擬合推算，對應的 OSM 建物無名稱，且與相鄰建物可能互換；官方來源亦有矛盾。仍列出推算座標（suggested_coordinates）供人用全景確認。原註記：OSM 建物無名稱（28×31 m、2 層）。與 p60 的候選互為相鄰，請人以全景確認。全景 p55 的招牌字樣在畫面中偏小，是以辨識結果而非逐字讀出為準。",
+      "suggested_coordinates": [
+        121.774179,
+        25.149755
+      ]
+    },
+    {
+      "pos": "p40",
+      "coordinates": [
+        121.781664,
+        25.151078
+      ],
+      "coord_status": "candidate",
+      "coord_source": "overpass-candidate",
+      "match": {
+        "type": "way",
+        "id": 1495004812,
+        "name": "（OSM 無名稱：leisure=pitch, sport=beachvolleyball）",
+        "method": "OSM leisure=pitch + sport=beachvolleyball + surface=sand，是濱海校區唯一的沙灘排球場物件；官方校園地圖 #59 沙灘排球場（B4）在 #57 壘球場與 #67 聲學實驗中心之間，OSM 聲學實驗中心（way/1488866463）緊鄰此場。全景 p40 為沙地與球網，背景為海堤與海面"
+      },
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "59 沙灘排球場 B4",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323EG-01_0_0.jpg",
+          "quote": "Beach Volleyball Court",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "high",
+      "note": "同位置另有 node/13698059071（pitch，名稱 \"Apple's\"，位於同一多邊形內），疑為重複標註，未採用。座標取多邊形中心。"
+    },
+    {
+      "pos": "p41",
+      "coordinates": null,
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "57 壘球場 B4",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "note": "官方校園地圖 #57 壘球場（B4）在 #59 沙灘排球場的海堤側（OSM 東側）。OSM 該處沒有壘球或 baseball 的 pitch；僅有 way/1520837769（名稱 \"Amungus\"、building=yes、1 層、layer=1），形狀為惡搞圖案，不是壘球場。全景 p41 為紅土場地、鐵絲圍網與打擊練習網。不給座標。"
+    },
+    {
+      "pos": "p44",
+      "coordinates": null,
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "58 河工一館 B3",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://hreweb.ntou.edu.tw/p/412-1059-7469.php?Lang=zh-tw",
+          "quote": "北寧路2號(河工一館、河工二館)",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "note": "官方校園地圖 #58 河工一館（B3），河海工程學系官網地址為「北寧路2號(河工一館、河工二館)」。河工二館是 way/367832852（已確認為 #70），但 OSM 沒有獨立的河工一館；#58 的位置落在 way/367832850「工學院」（約 110×70 m 的合併輪廓）內，無法判定是哪一部分。相鄰的 way/1495010199 僅為 42×6 m 的細長無名建物，不像一棟系館。全景 p44 為有圓拱入口的米色面磚大樓與停車場。不給座標。"
+    },
+    {
+      "pos": "p45",
+      "coordinates": null,
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "60 造船系館 B3",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://www.ntou.edu.tw/academics/se",
+          "quote": "濱海校區工學院系工系館",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "note": "官方校園地圖 #60 造船系館（B3），緊鄰 #58 河工一館與 #61 工學院、第三餐廳。全景 p45 清楚拍到兩側入口門廊分別寫「造船學系」與「系統工程」，所以辨識本身沒有疑問；但 OSM 沒有獨立物件，位置落在 way/367832850「工學院」合併輪廓內。不給座標。"
+    },
+    {
+      "pos": "p61",
+      "coordinates": null,
+      "confidence": "low",
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "55 雨水公園 B2",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "note": "官方校園地圖 #55 雨水公園（B2），在濱海校區最東側靠海堤、大型空蝕水槽實驗室（#69）與河工二館（#70）旁。OSM 該處沒有 leisure=park/garden、water 或 man_made 物件。全景 p61 為圓形水池與草地，右側有「海洋工程綜合試驗館」指示牌。不給座標。"
+    }
+  ]
+}
