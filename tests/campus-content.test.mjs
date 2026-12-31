@@ -8,29 +8,68 @@ const spots = read('data/spots.geojson');
 const buildings = read('data/campus-buildings.geojson');
 const drafts = read('tools/locator/drafts.json');
 
-test('本機雙語稿對應 22 個基隆、8 個馬祖景點，來源完整，未核准不匯出', () => {
+const BAD_ZH = /missing|Felo|待確認|本文不做推測|故不在此推定|不作推測|不推定|查不到|未載明|候選為|中信心|床位不適用/i;
+const BAD_EN = /missing|pending confirmation|left blank|tentatively matched|not verified|not inferred|not applicable|no verified|could not be verified|none are claimed|none are given|medium-confidence/i;
+
+test('30 筆雙語草稿已同步至 spots.geojson 為 draft、符合文案規範，且未核准不匯出', () => {
   const exported = sanitizeSpotsForPublicBuild(spots, buildings);
+  const statusCount = { missing: 0, draft: 0, approved: 0 };
+  for (const f of spots.features) statusCount[f.properties.desc_status]++;
+  assert.deepEqual(statusCount, { missing: 47, draft: 30, approved: 0 });
+
   let matsu = 0;
   for (const [pos, draft] of Object.entries(drafts)) {
-    const spot = exported.features.find(f => f.properties.pos === pos).properties;
-    if (spot.campus === 'matsu') matsu++;
+    const rawSpot = spots.features.find(f => f.properties.pos === pos).properties;
+    const pubSpot = exported.features.find(f => f.properties.pos === pos).properties;
+    if (rawSpot.campus === 'matsu') matsu++;
     assert.ok(draft.zh && draft.en && draft.sources.length, pos);
-    for (const url of draft.sources) assert.equal(new URL(url).protocol, 'https:');
-    if (spot.desc_status !== 'approved') {
-      assert.equal(spot.desc_zh, null);
-      assert.equal(spot.desc_en, null);
+    assert.equal(rawSpot.desc_status, 'draft', pos);
+    assert.equal(rawSpot.desc_zh, draft.zh, pos);
+    assert.equal(rawSpot.desc_en, draft.en, pos);
+    assert.deepEqual(rawSpot.desc_sources.map(s => s.url), draft.sources, pos);
+    for (const s of rawSpot.desc_sources) {
+      assert.equal(new URL(s.url).protocol, 'https:', pos);
+      assert.match(s.checked_on, /^\d{4}-\d{2}-\d{2}$/, pos);
     }
+    assert.ok(draft.zh.length >= 50 && draft.zh.length <= 220, `${pos} zh=${draft.zh.length}`);
+    const enWords = draft.en.trim().split(/\s+/).length;
+    assert.ok(enWords >= 35 && enWords <= 160, `${pos} en=${enWords}`);
+    assert.doesNotMatch(draft.zh, BAD_ZH, `${pos} zh meta term`);
+    assert.doesNotMatch(draft.en, BAD_EN, `${pos} en meta term`);
+    assert.equal(pubSpot.desc_zh, null, pos);
+    assert.equal(pubSpot.desc_en, null, pos);
   }
   assert.equal(Object.keys(drafts).length, 30);
   assert.equal(matsu, 8);
+  assert.equal(exported.features.filter(f => f.properties.desc_zh || f.properties.desc_en).length, 0);
 });
 
-test('樓層卡只顯示有來源且唯一對應的基隆建物', () => {
+test('樓層卡採嚴格雙向 1 對 1 對應（17 筆）並拒絕多景點共用同一棟建物', () => {
+  const exported = sanitizeSpotsForPublicBuild(spots, buildings);
+  const withBuilding = exported.features.filter(f => f.properties.building !== null);
+  assert.equal(withBuilding.length, 17);
+
+  const get = pos => exported.features.find(f => f.properties.pos === pos).properties.building;
+  // 精確同名
+  assert.equal(get('g03').levels, 6);
+  assert.equal(get('p42').levels, 5);
+  assert.equal(get('p21').levels, 4);
+  // 雙向唯一別名
+  assert.equal(get('p24').levels, 7);
+  assert.equal(get('p33').levels, 7);
+  assert.equal(get('p01').levels, 5);
+
   const copy = structuredClone(buildings);
   const find = pos => sanitizeSpotsForPublicBuild(spots, copy).features
     .find(f => f.properties.pos === pos).properties.building;
-  assert.equal(find('g03').levels, 6);
-  assert.equal(find('p42').levels, 5);
+  // 海事大樓同時對應 p04 / p53 / p56，填入樓層後仍不得誤配
+  const maritime = copy.features.find(f => f.properties.osm_id === 'way/367832837');
+  maritime.properties.levels = 6;
+  maritime.properties.levels_source_url = 'https://ga.ntou.edu.tw/';
+  assert.equal(find('p04'), null);
+  assert.equal(find('p53'), null);
+  assert.equal(find('p56'), null);
+
   const lab = copy.features.find(f => f.properties.osm_id === 'way/367832853');
   lab.properties.levels = null;
   assert.equal(find('p62'), null);

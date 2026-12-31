@@ -10,13 +10,32 @@ const ROOT = resolve(__dirname, '..');
  * Any spot whose desc_status is not 'approved' MUST NOT output desc_zh / desc_en (AC6 / Task 6.3).
  */
 export function sanitizeSpotsForPublicBuild(spotsGeoJSON, buildings) {
-  // 基隆建物與景點必須同名且唯一，避免用未複核的座標猜測建物。
+  // 基隆建物與景點採嚴格雙向 1 對 1（同名優先，其次精確別名），避免多景點誤配同一棟。
   const footprints = buildings?.features ?? [];
-  function buildingInfo(spot) {
+  function matchFootprint(spot) {
     if (spot.campus === 'matsu') return null;
-    const matches = footprints.filter(f => f.properties.name_zh === spot.name_zh);
-    if (matches.length !== 1) return null;
-    const { levels, levels_source_url: source } = matches[0].properties;
+    const exact = footprints.filter(f => f.properties.name_zh === spot.name_zh);
+    if (exact.length === 1) return exact[0];
+    if (exact.length > 1) return null;
+    const aliases = Array.isArray(spot.aliases) ? spot.aliases : [];
+    const byAlias = footprints.filter(f => f.properties.name_zh && aliases.includes(f.properties.name_zh));
+    return byAlias.length === 1 ? byAlias[0] : null;
+  }
+
+  const matchedByPos = new Map();
+  const hitCounts = new Map();
+  for (const feature of spotsGeoJSON.features) {
+    const matched = matchFootprint(feature.properties);
+    if (!matched) continue;
+    matchedByPos.set(feature.properties.pos, matched);
+    const id = matched.properties.osm_id;
+    hitCounts.set(id, (hitCounts.get(id) ?? 0) + 1);
+  }
+
+  function buildingInfo(spot) {
+    const matched = matchedByPos.get(spot.pos);
+    if (!matched || hitCounts.get(matched.properties.osm_id) !== 1) return null;
+    const { levels, levels_source_url: source } = matched.properties;
     if (!Number.isInteger(levels) || levels < 1 || !source?.startsWith('https://')) return null;
     return { levels, source };
   }

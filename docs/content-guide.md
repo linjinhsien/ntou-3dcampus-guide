@@ -45,6 +45,6 @@
 
 ## 本機圖文審閱
 
-執行 `npm run locator`，在「跳至雙語草稿」選取景點，即可對照地圖、全景或舊站原圖、中英文草稿和查核連結。切換景點不會寫入資料。定位與文案分別審閱，完成定位複核不代表文案已核准。
+執行 `npm run locator`，在「跳至雙語草稿」選取景點，即可對照地圖、全景或舊站原圖、中英文草稿、實際文案狀態與查核連結（含日期）。切換景點不會寫入資料。定位與文案分別審閱，完成定位複核不代表文案已核准。
 
-`tools/locator/drafts.json` 依 [PR #17 基隆稿](https://github.com/linjinhsien/ntou-3dcampus-guide/blob/cf84344/docs/keelung-spot-copy-drafts.md) 與 [馬祖稿](https://github.com/linjinhsien/ntou-3dcampus-guide/blob/cf84344/docs/matsu-spot-copy-drafts.md) 的景點 ID 整理，共 22 + 8 筆。原稿標示查核日期 2026-12-31，來源仍須逐項審閱。宿舍新舊名、床位與建築資訊須確認，無景點 ID 的提案暫不納入。此檔僅供本機工具使用，不會寫入正式文案或隨導覽網站發布。
+原自 [PR #17 基隆稿](https://github.com/linjinhsien/ntou-3dcampus-guide/blob/cf84344/docs/keelung-spot-copy-drafts.md) 與 [馬祖稿](https://github.com/linjinhsien/ntou-3dcampus-guide/blob/cf84344/docs/matsu-spot-copy-drafts.md) 整理的 30 筆雙語草稿（22 基隆 + 8 馬祖）已依本規範修訂（移除內部研究語氣、未確認樓層與宣傳語，補上時效說明）並同步寫入 `data/spots.geojson`（`desc_status: "draft"`，`desc_sources` 皆附 `2026-12-31` 實測 HTTP 200 HTTPS 來源）。定位工具優先讀取 `data/spots.geojson` 的文案欄位與狀態，`tools/locator/drafts.json` 則保留審閱備註（`details`）供人工核對。未標為 `approved` 前，公開建置仍不輸出任何介紹文案。

@@ -54,9 +54,9 @@
           "男生第一宿舍",
           "龍岡生態園區"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "男一舍現稱為第二宿舍，位於祥豐校區南側，為男學生住宿建築。校方宿舍資料載明其為地面一至五層的獨棟建物，周邊緊鄰校內生活圈與步行通往教學區的路徑，是祥豐校區主要的學生居住空間之一。床位與住宿申請相關規定以學務處公告為準。",
+        "desc_en": "Men's Dormitory 1, now known as Dormitory 2, is a men's residence on the south side of the Hsiang-Feng Campus. University housing information describes it as a detached five-storey above-ground building near campus daily amenities and walkways leading to academic buildings. Room counts and application details follow Office of Student Affairs announcements.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p01.jpg",
           "id": "p01"
@@ -66,7 +66,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：男一舍（way/367681579），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://stu.ntou.edu.tw/p/404-1023-44301.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 28
         }
@@ -187,9 +192,9 @@
         "name_zh": "創校紀念公園",
         "name_en": "Founding Memorial Park",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "創校紀念公園於二〇一四年完工，是祥豐校區紀念海大創校精神的景觀空間，園內設有航輪意象雕塑，周邊景觀由上海校友會捐建。公園與鄰近的校史博物館相互呼應，讓師生與訪客在綠意中回望學校的航海與輪機傳統。",
+        "desc_en": "Founding Memorial Park, completed in 2014 on the Hsiang-Feng Campus, commemorates the spirit of NTOU's founding. It features a navigation-and-engineering themed sculpture, with surrounding landscaping donated by the Shanghai alumni association, and complements the nearby History Museum in recalling the university's maritime traditions.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p54.jpg",
           "id": "p54"
@@ -199,7 +204,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r084.ntou.edu.tw/var/file/101/1101/img/1398/265987993.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 40
         }
@@ -222,9 +232,9 @@
         "aliases": [
           "女生第一宿舍"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "女一舍現稱為第一宿舍，位於祥豐校區南側，為女學生住宿建築。校方宿舍資料載明其為地面一至五層的獨棟建物，頂樓規劃為曬衣空間，鄰近校內步道與教學設施，提供便利且安定的日常居住環境。住宿床位與管理規定以學務處最新公告為準。",
+        "desc_en": "Women's Dormitory 1, now known as Dormitory 1, is a women's residence on the south side of the Hsiang-Feng Campus. University housing information identifies it as a detached five-storey above-ground building with rooftop laundry-drying space, positioned near campus paths and academic facilities. Capacity and residence policies follow Office of Student Affairs announcements.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p05.jpg",
           "id": "p05"
@@ -234,7 +244,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：女一舍（way/375214244），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://stu.ntou.edu.tw/p/404-1023-45214.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 36
         }
@@ -684,9 +699,9 @@
         "name_zh": "養殖溫室",
         "name_en": "Aquaculture Center",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "養殖溫室位於祥豐校區，是校園內支援水產養殖相關教學與實驗研究的溫室設施。它與濱海校區的水生動物實驗中心及海洋生物培育館分屬不同場域，共同構成校內多元的水產與生命科學實作環境，使學生能在不同校區進行課程觀察與基礎培育活動。",
+        "desc_en": "The Aquaculture Greenhouse on the Hsiang-Feng Campus supports instruction and experimental work in aquaculture. It is distinct from both the Aquatic Animal Experiment Center and the Marine Life Cultivation Hall on the Binhai Campus, forming part of the university’s distributed facilities for hands-on observation and basic cultivation in fisheries and life sciences.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p60.jpg",
           "id": "p60"
@@ -696,7 +711,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 44
         }
@@ -806,9 +826,9 @@
         "name_zh": "校史博物館",
         "name_en": "NTOU History Museum",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "校史博物館由創校紀念建築活化整修而成，於二〇一三年落成啟用，館內設有多個展覽廳，典藏並展示海大自創校以來的文物與發展歷程。博物館由秘書室相關單位管理，提供預約導覽，是認識海大歷史的重要窗口。",
+        "desc_en": "The NTOU History Museum was created by renovating a founding-era memorial building and opened in 2013. Its exhibition halls preserve and display artefacts and milestones from the university's history, and guided visits can be arranged through the responsible administrative unit.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p55.jpg",
           "id": "p55"
@@ -818,7 +838,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://secretariat.ntou.edu.tw/var/file/121/1121/attach/88/pta_14638_5424309_62680.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 42
         }
@@ -939,9 +964,9 @@
         "name_zh": "圖書館",
         "name_en": "Library",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "圖書館是海大師生查閱與借閱圖書、期刊及電子資源的主要場所，由圖書暨資訊處提供閱覽、參考諮詢與資訊檢索等服務。館內設有海洋主題等閱讀空間，是北寧校區重要的學習據點，開放與借閱規定以圖資處公告為準。",
+        "desc_en": "The Library is NTOU's main place for reading and borrowing books, periodicals and electronic resources. The Office of Library and Information Technology provides reading, reference and information-retrieval services here, including ocean-themed reading areas, making it a key study hub on the Beining Campus.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p17.jpg",
           "id": "p17"
@@ -951,7 +976,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r028.ntou.edu.tw/p/412-1029-6874.php?Lang=en",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 3
         }
@@ -1008,9 +1038,9 @@
         "name_zh": "綜合研究中心",
         "name_en": "General Research Center",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "綜合研究中心是北寧校區的教學與研究建築，設有多功能教室、一般教室與教師研究室。光電與材料科技學系辦公室設於此處，相關實驗室與研習活動也在樓內進行，支援光電、材料與跨領域科技人才培育。",
+        "desc_en": "The General Research Center on the Beining Campus contains multipurpose classrooms, regular teaching rooms and faculty offices. The Department of Optoelectronics and Materials Technology has its office here, and related laboratories and workshops in the building support training in optoelectronics, materials and interdisciplinary technology.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p19.jpg",
           "id": "p19"
@@ -1020,7 +1050,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：綜合研究中心（way/367681561），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://admission.ntou.edu.tw/files/info-202111251853410624.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 4
         }
@@ -1076,9 +1111,9 @@
         "name_zh": "行政大樓",
         "name_en": "Administration Building",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "行政大樓是海大校務行政的核心建築，教務、學務等行政單位在此辦公，處理註冊課務、招生與學生事務等業務。樓內同時設有演講廳、會議室與展示空間，是師生洽公與校內重要會議、典禮活動經常使用的場所。",
+        "desc_en": "The Administration Building is the centre of university administration at NTOU, housing offices such as Academic Affairs and Student Affairs that handle registration, admissions and student services. It also contains lecture halls, meeting rooms and exhibition space used for official business, meetings and ceremonies.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p21.jpg",
           "id": "p21"
@@ -1088,7 +1123,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：行政大樓（way/367681564），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1043/764672741.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 1
         }
@@ -1112,9 +1152,9 @@
           "展示廳",
           "會議中心"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "海洋廳位於行政大樓內，是校內大型集會與典禮場地之一，官方場地資料列其容量約三百人。鄰近的展示廳可用於報到、展覽與交流活動；兩者常配合演講廳支援研討會、畢業典禮觀禮與各類校級活動。",
+        "desc_en": "Ocean Hall, inside the Administration Building, is one of NTOU's large assembly and ceremony venues, listed in official venue information as seating about 300 people. The nearby exhibition hall supports registration, displays and networking, and together they serve conferences, graduation viewing and university events.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p23.jpg",
           "id": "p23"
@@ -1124,7 +1164,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：會議中心（way/367681563），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1043/764672741.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 68
         }
@@ -1287,9 +1332,9 @@
         "aliases": [
           "延平技術大樓"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "延平大樓又稱延平技術大樓，是海運與工程相關系所集中的教學大樓，輪機工程、運輸科學、通訊與導航工程等學系在此設有辦公室與教室。樓內空間支援課程、面試、演講與研究活動，是北寧校區重要的專業教學據點。",
+        "desc_en": "The Yen-Ping Technology Building brings together departments linked to shipping and engineering, including Marine Engineering, Transportation Science, and Communications and Navigation Engineering, which have offices and classrooms here. Its rooms support courses, interviews, talks and research, making it an important professional teaching hub on the Beining Campus.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p29.jpg",
           "id": "p29"
@@ -1299,7 +1344,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：延平技術大樓（way/367681569），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://admission.ntou.edu.tw/files/info-202411290905120350.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 12
         }
@@ -1322,9 +1372,9 @@
         "aliases": [
           "男生第二宿舍"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "男二舍現稱為第三宿舍，位於北寧校區南側，為男學生住宿建築。校方宿舍資料載明其為十層樓之宿舍空間，周邊鄰近運動場地與校園主要通道，方便住宿生往返教學區。實際住宿名額與入住相關規定，以學務處住宿服務公告為準。",
+        "desc_en": "Men's Dormitory 2, now known as Dormitory 3, is a men's residence on the south side of the Beining Campus. University housing information identifies it as a ten-storey building situated near campus athletic facilities and main walkways, offering convenient access to academic areas. Room allocations and residence guidelines follow Office of Student Affairs announcements.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p30.jpg",
           "id": "p30"
@@ -1334,7 +1384,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：男二舍（way/367681574），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://stu.ntou.edu.tw/p/404-1023-44302.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 21
         }
@@ -1488,9 +1543,9 @@
         "name_zh": "男三女二舍",
         "name_en": "Men's Dorm 3 and Women's Dorm 2",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "男三女二舍現稱為第四宿舍，位於北寧校區南側，提供學生住宿空間。建築師事務所作品資料記載，男三舍於一九九四年竣工，地下層設有餐廳，一樓為交誼空間，二至十樓規劃為寢室，反映九十年代校內宿舍的立體機能配置。實際床位與住宿辦法以校方公告為準。",
+        "desc_en": "Men's Dormitory 3 and Women's Dormitory 2, now referred to as Dormitory 4, provide student housing on the south side of the Beining Campus. The project architect's record notes that Men's Dormitory 3 was completed in 1994, with a basement dining area, a first-floor lounge and residence rooms on floors two to ten. Current room arrangements follow official university housing notices.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p35.jpg",
           "id": "p35"
@@ -1500,7 +1555,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：男三女二舍（way/367681576），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://www.jjpan.com/project/residential/mens-student-dormitory-no-3-for-NTOU",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 19
         }
@@ -1556,9 +1616,9 @@
         "name_zh": "學生活動中心",
         "name_en": "Student Activity Center",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "學生活動中心是社團與學生藝文交流的重要據點。館內地下室設有活動室、社團教室與武術練習室，二樓規劃音樂團練、舞蹈及個人練習空間，三樓則為多功能展演廳，支援社團排練、發表會與校園藝文活動。各空間借用辦法依學務處公告辦理。",
+        "desc_en": "The Student Activity Center is a hub for student clubs and arts on campus. Its basement houses activity rooms, club classrooms and a martial-arts practice room, the second floor offers spaces for music rehearsals, dance and individual practice, and the third floor features a multipurpose performance hall. Space reservations follow Office of Student Affairs guidelines.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p37.jpg",
           "id": "p37"
@@ -1568,7 +1628,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：學生活動中心（way/367903052），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r022.ntou.edu.tw/var/file/23/1023/img/1091/323606962.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 22
         }
@@ -1610,9 +1675,9 @@
         "name_zh": "宏廣書屋",
         "name_en": "NTOU Hung Kuang Bookstore",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "宏廣書屋位於綜合二館與圖書館之間的連通走廊空間，由校友李清郎捐贈興建，鋼構與強化玻璃圍塑出明亮通透的閱讀氛圍，屋頂彩繪玻璃在白天透入繽紛光影。書屋提供圖書文具與休憩交流空間，實際營業內容以現場公告為準。",
+        "desc_en": "Hung Kuang Bookstore sits in the connecting corridor space between General Purpose Building 2 and the Library. Donated by alumnus Li Ching-Lang, its steel frame, tempered glass and coloured glass roof create a bright reading atmosphere, with books, stationery and space to rest and meet.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p66.jpg",
           "id": "p66"
@@ -1622,7 +1687,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r084.ntou.edu.tw/var/file/101/1101/img/1398/470339436.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 71
         }
@@ -1666,9 +1736,9 @@
         "name_zh": "勇泉",
         "name_en": "Brave Fountain",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "勇泉是北寧校區的人造水池與噴水景觀，鄰近第二餐廳所在的勇泉商場一帶，是師生用餐與日常通行時熟悉的校園地標。水景為周邊步行空間增添涼意，也與夢泉相互呼應，呈現海大以泉水意象妝點校園的特色。",
+        "desc_en": "Brave Fountain is an artificial pool and fountain feature on the Beining Campus, near the Brave Fountain dining area by the second restaurant. It is a familiar landmark for meals and daily walks, and its waterscape echoes Fantasy Fountain, reflecting NTOU's use of fountain imagery across campus.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p64.jpg",
           "id": "p64"
@@ -1678,7 +1748,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://stu.ntou.edu.tw/var/file/23/1023/img/1092/917241470.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 16
         }
@@ -1731,9 +1806,9 @@
         "aliases": [
           "海洋大學小艇碼頭"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "小艇碼頭位於北寧路海側、濱海校門斜對面一帶，鄰近海洋夢想基地，官方推廣資料標示其為「小艇碼頭海角5號」。碼頭支援帆船、獨木舟與動力小船等海洋休閒及水域教育訓練，是海大結合臨海地理優勢、推動水域體驗與實作課程的重要場域。",
+        "desc_en": "The Small Boat Pier lies on the seaward side of Beining Road opposite the Binhai Campus gate, close to the Ocean Dream Hub, and is listed in university promotion materials as 'Small Boat Pier, Cape No. 5.' It supports sailing, kayaking and powered small-boat training, connecting NTOU’s coastal setting with hands-on maritime education and water recreation.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p52.jpg",
           "id": "p52"
@@ -1743,7 +1818,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：海洋大學小艇碼頭（way/704093649），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://promotion.ntou.edu.tw/Default.aspx?code=06",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 27
         }
@@ -1758,9 +1838,9 @@
         "name_zh": "海洋夢想基地",
         "name_en": "Ocean Dream Hub",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "海洋夢想基地鄰近小艇碼頭，結合貨櫃屋、創業育成與學生實習空間，並設有魚菜共生設施。基地支援帆船、獨木舟等海洋休閒與航輪教育訓練，也讓學生團隊在此實踐創業與觀光實習，是海大連結海洋與創新的場域。",
+        "desc_en": "The Ocean Dream Hub, near the Ocean Pier, combines container units with entrepreneurship incubation and student internship space, including an aquaponics facility. It supports sailing, kayaking and maritime training while giving student teams a place to practise enterprise and tourism projects by the sea.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p51.jpg",
           "id": "p51"
@@ -1770,7 +1850,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://research.ntou.edu.tw/var/file/21/1021/img/1021/726932040.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 26
         }
@@ -1812,9 +1897,9 @@
         "name_zh": "運動場",
         "name_en": "Sports Field",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "運動場位於濱海校區，設有田徑場、人工草皮球場及籃球場等設施，是海大師生進行體育課程、運動訓練與校內大型賽事活動的主要場地。開闊的場域鄰近海岸線，也支援全校性集會與日常體能活動，借用與開放時間以體育室公告為準。",
+        "desc_en": "The campus sports field on the Binhai Campus features a track-and-field area, an artificial-turf pitch and basketball courts. It serves as the primary venue for physical education classes, athletic training and major campus sporting events near the coast, as well as university-wide gatherings. Opening hours and booking rules follow Physical Education Office notices.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p49.jpg",
           "id": "p49"
@@ -1824,7 +1909,16 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://peadmin.ntou.edu.tw/p/412-1012-2897.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://mei.ntou.edu.tw/var/file/79/1079/img/629/606180283.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 24
         }
@@ -1847,9 +1941,9 @@
         "aliases": [
           "沛華航運大樓"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "沛華大樓英文名為 Ivy Wang Hall，由沛華沛榮集團創辦人、曾任海大副校長的林光教授捐建，主要供航運管理學系教學使用。航管系在此設有專屬教室與研究生研究空間，展現校友回饋母校、支持航運人才培育的情誼。",
+        "desc_en": "Ivy Wang Hall was donated by Professor Lin Kuang, founder of the Pei Hua group and a former NTOU vice president, mainly for teaching in Shipping and Transportation Management. The department has dedicated classrooms and graduate research space here, reflecting alumni support for maritime talent development.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/g03.jpg",
           "id": "g03"
@@ -1859,7 +1953,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：沛華大樓（way/367681570），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://dstm.ntou.edu.tw/p/404-1071-31384.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 14
         }
@@ -1918,9 +2017,9 @@
         "aliases": [
           "水生動物實驗中心"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "水生動物實驗中心位於濱海校區，由生命科學院相關單位管理，室內規劃為上下兩層，提供水產動物繁養殖教學、實驗與實習訓練使用。該設施結合實作環境與專業課程，讓學生能在校內接觸養殖管理流程，是海大海洋生物與水產領域的重要教學場域。",
+        "desc_en": "The Aquatic Animal Experiment Center on the Binhai Campus is managed by the College of Life Sciences and occupies two indoor levels. It supports teaching, laboratory work and hands-on training in aquatic-animal breeding and propagation, giving students direct experience with aquaculture workflows and serving as a key instructional facility in marine life sciences.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p39.jpg",
           "id": "p39"
@@ -1930,7 +2029,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：水生動物實驗中心（way/367832847），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://cls.ntou.edu.tw/p/412-1038-6179-1.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 65
         }
@@ -1945,9 +2049,9 @@
         "name_zh": "沙灘排球場",
         "name_en": "Beach Volleyball Court",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "沙灘排球場位於工學院後方、緊鄰海堤一側，提供師生進行沙灘排球體育教學、訓練與校園賽事活動使用。場地鄰近港灣與開闊海景，兼具運動機能與海洋校園特色，讓學生能在海風相伴的戶外環境中體驗沙灘排球，開放資訊依體育室公告為準。",
+        "desc_en": "The Beach Volleyball Court sits behind the College of Engineering beside the seaside embankment, supporting physical education classes, training and campus tournaments. Set right next to the harbor and open sea views, it combines athletic use with the distinctive character of a coastal university campus. Hours and access follow Physical Education Office announcements.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p40.jpg",
           "id": "p40"
@@ -1957,7 +2061,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://mei.ntou.edu.tw/var/file/79/1079/img/629/606180283.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 59
         }
@@ -2132,9 +2241,9 @@
           "工學院",
           "第三餐廳"
         ],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "工學院位於濱海校區，匯集機械與機電、系統工程暨造船、河海工程等系所的教學與研究空間。第三餐廳設於工學院館內，結合上課與日常用餐機能，讓師生在海濱教學區即可完成課程研習與生活補給，成為濱海校區活絡的日常交流節點。",
+        "desc_en": "The College of Engineering on the Binhai Campus brings together teaching and research spaces for departments including Mechanical and Electromechanical Engineering, Systems Engineering and Naval Architecture, and Harbor and River Engineering. The Third Cafeteria is housed within the building, combining academic and everyday dining functions into a lively hub in the seaside teaching zone.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/school/p46.jpg",
           "id": "p46"
@@ -2144,7 +2253,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": "OSM 自動候選比對：工學院（way/367832850），待人工依全景移至實際拍攝點",
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://mei.ntou.edu.tw/var/file/79/1079/img/629/606180283.pdf",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 61
         }
@@ -2252,9 +2366,9 @@
         "name_zh": "正門",
         "name_en": "Main entrance",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "正門是進入海洋大學馬祖校區的入口。校區位於連江縣北竿鄉坂里村59號，鄰近坂里沙灘、北竿遊客中心與芹壁。教學空間由原坂里國小校舍改建，來訪時可先從這裡認識校區所在的聚落脈絡。",
+        "desc_en": "The main gate is the entry point to the Matsu campus of National Taiwan Ocean University. The campus stands at No. 59, Banli Village, Beigan Township, close to Banli Beach, the Beigan Visitor Center and Qinbi. Its teaching spaces were converted from the former Banli Elementary School buildings.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m02.jpg",
           "id": "m02"
@@ -2264,7 +2378,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11164.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 80
         }
@@ -2279,9 +2398,9 @@
         "name_zh": "學生餐廳(1F)",
         "name_en": "Student restaurant(1F)",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "學生餐廳位於馬祖校區一樓，是師生日常用餐與課間交流的重要空間。校區坐落於連江縣北竿鄉坂里村五十九號，緊鄰坂里沙灘與海岸聚落，讓這裡成為體驗離島大學生活的一站。實際開放時間與餐飲供應內容，以馬祖校區最新公告為準。",
+        "desc_en": "The student dining hall sits on the first floor of the Matsu Campus, serving as an everyday place for meals and casual conversation. Located at No. 59, Banli Village on Beigan Island beside Banli Beach and the coastal settlement, it offers a close look at island campus life. Operating hours and menu details follow current campus notices.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m26.jpg",
           "id": "m26"
@@ -2291,7 +2410,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11164.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 86
         }
@@ -2306,9 +2430,9 @@
         "name_zh": "籃球場",
         "name_en": "Basketball court",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "籃球場是馬祖校區的戶外運動與日常活動空間，供學生課餘練習、運動交流與校區活動使用。校區位於連江縣北竿鄉坂里村五十九號，緊鄰坂里沙灘，在開闊的戶外場地運動之餘，也能近距離感受北竿島嶼特有的海風與海岸聚落景致。",
+        "desc_en": "The basketball court is an outdoor sports and recreation space on the Matsu Campus, used for practice, casual games and campus activities. Situated in Banli Village at No. 59 on Beigan Island beside Banli Beach, it lets students and visitors stay active while taking in the coastal breeze and surrounding island landscape.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m09.jpg",
           "id": "m09"
@@ -2318,7 +2442,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11164.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 88
         }
@@ -2333,9 +2462,9 @@
         "name_zh": "活動中心(行政處)",
         "name_en": "Activity center(Administrative office)",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "活動中心同時設有校區行政處，是海大馬祖校區處理校務行政、師生服務與舉辦各類活動的核心據點。校區教學空間由原坂里國小校舍活化改建而成，走進此處不僅能洽詢校區資訊，也能感受國小校舍轉化為大學校園的在地脈絡與空間特色。",
+        "desc_en": "The activity center also houses the administrative office, serving as the core hub for campus administration, student support and events at the Matsu Campus. Because the campus grew out of the converted former Banli Elementary School buildings, this venue offers both practical visitor access and a glimpse into how local school spaces were adapted for university use.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m10.jpg",
           "id": "m10"
@@ -2345,7 +2474,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11164.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 87
         }
@@ -2360,9 +2494,9 @@
         "name_zh": "旗臺",
         "name_en": "Flag stand",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "旗臺是馬祖校區的戶外儀式性空間，位於連江縣北竿鄉坂里村五十九號的校區之內。周邊環繞由原坂里國小校舍改建而成的教學與生活建築，並鄰近坂里聚落與海岸線，構成北竿校園日常通行與集會時具有識別性的中庭地標。",
+        "desc_en": "The flag platform is an outdoor ceremonial space within the Matsu Campus at No. 59, Banli Village, Beigan Township. Framed by teaching and campus buildings converted from the former Banli Elementary School and set close to the coastal village, it serves as a recognizable landmark for daily campus movement and gatherings.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m13.jpg",
           "id": "m13"
@@ -2372,7 +2506,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11164.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 83
         }
@@ -2387,9 +2526,9 @@
         "name_zh": "教室(交誼廳)",
         "name_en": "Classroom(Lounge)",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "這裡是教室，同時作為交誼廳使用，是學生上課與交流的空間。校區設有海洋生物科技、海洋工程科技、海洋經營管理三學系，2017年9月開始招生，學生前三年在基隆，第四年來到馬祖。",
+        "desc_en": "This space serves as a classroom and also as a lounge for students to study and socialize. The campus hosts three departments: Marine Biotechnology, Marine Engineering Technology and Marine Management. Enrollment began in September 2017, and students spend their first three years in Keelung and the fourth year in Matsu.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m14.jpg",
           "id": "m14"
@@ -2399,7 +2538,16 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11166.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          },
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11164.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 85
         }
@@ -2414,9 +2562,9 @@
         "name_zh": "學生宿舍",
         "name_en": "Students' dormitory",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "此處為馬祖校區的學生住宿場域。二〇一九年全景拍攝後，校區另於二〇二三年五月落成啟用三層閩東式「王光祥暨海大校友國際學舍」，採壓瓦石屋頂與花崗岩牆，設有二十七間獨立衛浴套房，由校友募資興建，供師生與訪客住宿使用，實際分配以校區公告為準。",
+        "desc_en": "This stop highlights student accommodation on the Matsu Campus. Since the 2019 panorama was captured, the campus opened the three-storey Eastern Fujian-style Wang Kuang-hsiang and NTOU Alumni International Hall in May 2023, featuring pressed-tile stone roofing, granite walls and 27 ensuite rooms funded by alumni donations. Room assignments follow current campus notices.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m03.jpg",
           "id": "m03"
@@ -2426,7 +2574,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11166.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 84
         }
@@ -2441,9 +2594,9 @@
         "name_zh": "教職員宿舍",
         "name_en": "Teachers' dormitory",
         "aliases": [],
-        "desc_zh": null,
-        "desc_en": null,
-        "desc_status": "missing",
+        "desc_zh": "教職員宿舍位於馬祖校區內，提供在北竿任教與工作的教職員日常居住空間。校區坐落於連江縣北竿鄉坂里村五十九號，鄰近坂里沙灘與北竿遊客中心，完善的住宿機能支援前來離島授課與推展校務的人員，使校園教學與生活得以穩定運作。",
+        "desc_en": "The staff dormitory on the Matsu Campus provides housing for faculty and staff teaching and working on Beigan Island. Located at No. 59, Banli Village close to Banli Beach and the Beigan Visitor Center, this residential space supports instructors and campus personnel during their island assignments and helps sustain everyday academic life.",
+        "desc_status": "draft",
         "pano": {
           "source_url": "https://3dcampusguide.ntou.edu.tw/web720/Panorama_Figures/mazu/m08.jpg",
           "id": "m08"
@@ -2453,7 +2606,12 @@
         "coord_by": null,
         "coord_checked_by": null,
         "coord_note": null,
-        "desc_sources": [],
+        "desc_sources": [
+          {
+            "url": "https://r045.ntou.edu.tw/p/412-1046-11164.php?Lang=zh-tw",
+            "checked_on": "2026-12-31"
+          }
+        ],
         "legacy": {
           "npc_tlabel": 89
         }

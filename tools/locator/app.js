@@ -12,6 +12,7 @@ const areas = JSON.parse(boundaries).features;
 const campus = $('#campus');
 for (const { properties: p } of areas) campus.add(new Option(p.name_zh, p.campus));
 const states = { missing: '待定位', candidate: '候選', placed: '待複核', verified: '已複核' };
+const copyStates = { missing: '未撰寫', draft: '草稿 · 尚未核准', approved: '已核准' };
 const format = xy => xy.map(n => Number(n.toFixed(6)) === n ? n.toFixed(6) : String(n));
 let data, current, draft, viewer, marker, pin, busy = false;
 const group = () => data.features.filter(f => f.properties.campus === campus.value);
@@ -69,17 +70,24 @@ function renderList() {
   $('[aria-current=true]').scrollIntoView({ block: 'nearest' });
 }
 
-function showCopy(pos) {
-  const draft = drafts[pos];
-  $('#copy').hidden = !draft;
-  $('#review').value = draft ? pos : '';
-  $('#zh').textContent = draft?.zh ?? '';
-  $('#en').textContent = draft?.en ?? '';
-  $('#details').textContent = draft?.details ?? '';
-  $('#sources').replaceChildren(...(draft?.sources ?? []).map((url, i) => {
+function showCopy(feature) {
+  const p = feature.properties;
+  const note = drafts[p.pos];
+  const hasCopy = Boolean(p.desc_zh || p.desc_en || note);
+  $('#copy').hidden = !hasCopy;
+  $('#copy-summary').textContent = `雙語文案 · ${copyStates[p.desc_status] ?? p.desc_status}`;
+  $('#review').value = hasCopy ? p.pos : '';
+  $('#zh').textContent = p.desc_zh ?? note?.zh ?? '';
+  $('#en').textContent = p.desc_en ?? note?.en ?? '';
+  $('#details').textContent = note?.details ?? '';
+  const sources = p.desc_sources?.length
+    ? p.desc_sources
+    : (note?.sources ?? []).map(url => ({ url, checked_on: null }));
+  $('#sources').replaceChildren(...sources.map(({ url, checked_on }, i) => {
     const link = document.createElement('a');
     link.href = url;
-    link.textContent = `來源 ${i + 1} · ${new URL(url).hostname} ↗`;
+    const dateText = checked_on ? ` (${checked_on})` : '';
+    link.textContent = `來源 ${i + 1} · ${new URL(url).hostname}${dateText} ↗`;
     link.target = '_blank';
     link.rel = 'noreferrer';
     return link;
@@ -96,7 +104,7 @@ function select(feature) {
   const p = current.properties;
   const xy = current.geometry?.coordinates;
   renderList();
-  showCopy(p.pos);
+  showCopy(current);
   $('#title').textContent = p.name_zh + ' · ' + p.pos + '　' + states[p.coord_status];
   $('#message').textContent = '';
   $('#original').href = p.pano.source_url;
@@ -172,7 +180,9 @@ async function submit(event) {
 $('#place').onsubmit = $('#verify').onsubmit = submit;
 data = await (await fetch('/spots')).json();
 for (const { properties: p } of data.features) {
-  if (drafts[p.pos]) $('#review').add(new Option(p.pos + ' · ' + p.name_zh, p.pos));
+  if (p.desc_zh || p.desc_en || drafts[p.pos]) {
+    $('#review').add(new Option(p.pos + ' · ' + p.name_zh, p.pos));
+  }
 }
 $('#review').onchange = () => {
   const f = data.features.find(f => f.properties.pos === $('#review').value);
