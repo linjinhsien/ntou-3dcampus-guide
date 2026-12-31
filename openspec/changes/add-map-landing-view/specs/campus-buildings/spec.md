@@ -49,3 +49,33 @@
 #### Scenario: 建物被排除
 - **WHEN** 資料集建物數少於盤點數（基隆 57 棟、馬祖 7 棟）
 - **THEN** 排除紀錄中可找到每一棟被排除建物的 OSM ID 與理由
+
+### Requirement: 下限樓層必須標明為下限
+當某棟建物尚無已查證樓層，但有可靠證據顯示「至少 N 層」時，資料 MAY 以 `levels_min`（1~15 的整數）記錄下限。`levels_min` MUST 只在 `levels` 為 null 時存在，並 MUST 附 `levels_min_basis`（推論說明）、`levels_min_source`（`official` 或 `survey`）與 `levels_min_checked_on`；`official` MUST 附網域屬 `ntou.edu.tw` 或 `.gov.tw` 的 https 來源網址，`survey` 的來源網址 MUST 為 null。下限 MUST NOT 被當成已查證樓層，且 MUST NOT 讓發布驗證通過。
+
+#### Scenario: 下限與樓層並存
+- **WHEN** 某棟建物同時有 `levels` 與 `levels_min`
+- **THEN** 建物資料驗證失敗
+
+#### Scenario: 下限缺依據或來源不合規
+- **WHEN** 某棟建物有 `levels_min` 但缺 `levels_min_basis`，或 `official` 的網址不在 `ntou.edu.tw`／`.gov.tw` 網域
+- **THEN** 建物資料驗證失敗
+
+#### Scenario: 只有下限不通過發布驗證
+- **WHEN** 以 `--release` 驗證只有 `levels_min` 而 `levels` 為 null 的一般建物
+- **THEN** 驗證失敗並列出該建物，草稿驗證則通過並在摘要中另列「下限」筆數
+
+### Requirement: 碼頭不需要樓層
+資料集 MAY 以 `kind: "pier"` 標示碼頭等水上平台；`kind` 只允許 `building`（預設）或 `pier`。`kind: "pier"` 的項目 MUST NOT 被要求有樓層，發布驗證 MUST NOT 因它沒有樓層而失敗，且地圖 MUST NOT 替它捏造高度。
+
+#### Scenario: 碼頭通過發布驗證
+- **WHEN** 以 `--release` 驗證一個 `kind` 為 `pier` 且 `levels` 為 null 的項目
+- **THEN** 該項目不產生缺樓層錯誤，也不計入已查證比例的分母
+
+#### Scenario: 非法 kind
+- **WHEN** 某項目的 `kind` 不是 `building` 或 `pier`
+- **THEN** 建物資料驗證失敗
+
+#### Scenario: 地圖不替碼頭拉高
+- **WHEN** 地圖顯示 `kind` 為 `pier` 的項目
+- **THEN** 該項目以平面外形呈現，不依樓層拉伸

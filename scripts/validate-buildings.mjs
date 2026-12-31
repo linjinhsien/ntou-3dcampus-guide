@@ -1,12 +1,48 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { isOfficialUrl, isValidDate } from './lib/patches.mjs';
 
 export const BANNED_NAMES = ['Amungus', '綜合2管'];
 // 暫定上限：校內最高建物樓層尚未查證（docs/fact-check/add-map-landing-view.md F-10）。
 export const MAX_LEVELS = 15;
 const SOURCES = ['osm', 'official', 'survey'];
+const KINDS = ['building', 'pier'];
+const MIN_SOURCES = ['official', 'survey'];
+export const MIN_FIELDS = ['levels_min', 'levels_min_basis', 'levels_min_source', 'levels_min_source_url', 'levels_min_checked_on'];
 const CAMPUSES = ['keelung', 'matsu'];
 const SCHOOL_BBOX = { minLng: 121.7709, minLat: 25.146, maxLng: 121.7726, maxLat: 25.1488 };
+
+const isBlank = (v) => v === null || v === undefined;
+
+/** 下限樓層欄位規則（格式見 LEVELS-MIN-FORMAT：僅 levels 為 null 時允許）。 */
+function validateLevelsMin(p, fail) {
+  if (Object.keys(p).some((k) => k.startsWith('levels_min') && !MIN_FIELDS.includes(k))) fail('unexpected-levels-min-field');
+  if (isBlank(p.levels_min)) {
+    if (MIN_FIELDS.slice(1).some((k) => !isBlank(p[k]))) fail('unexpected-levels-min-field');
+    return;
+  }
+  if (!isBlank(p.levels)) fail('levels-min-with-levels');
+  if (!Number.isInteger(p.levels_min) || p.levels_min < 1 || p.levels_min > MAX_LEVELS) fail('invalid-levels-min');
+  if (typeof p.levels_min_basis !== 'string' || p.levels_min_basis.trim() === '') fail('missing-levels-min-basis');
+  if (!MIN_SOURCES.includes(p.levels_min_source)) fail('invalid-levels-min-source');
+  else if (p.levels_min_source === 'official' ? !isOfficialUrl(p.levels_min_source_url) : !isBlank(p.levels_min_source_url)) {
+    fail('invalid-levels-min-source-url');
+  }
+  if (!isValidDate(p.levels_min_checked_on)) fail('invalid-levels-min-date');
+}
+
+/** 樓層資料概況：碼頭（kind: pier）單獨計，不計入 total。 */
+export function summarizeLevels(collection) {
+  const out = { verified: 0, lower: 0, none: 0, pier: 0, total: 0 };
+  for (const { properties: p } of collection.features) {
+    if (p.kind === 'pier') { out.pier += 1; continue; }
+    out.total += 1;
+    if (!isBlank(p.levels)) out.verified += 1;
+    else if (!isBlank(p.levels_min)) out.lower += 1;
+    else out.none += 1;
+  }
+  return out;
+}
 
 export function validateBuildings(collection, { release = false } = {}) {
   const errors = [];
@@ -22,8 +58,10 @@ export function validateBuildings(collection, { release = false } = {}) {
     if (lng > SCHOOL_BBOX.minLng && lng < SCHOOL_BBOX.maxLng && lat > SCHOOL_BBOX.minLat && lat < SCHOOL_BBOX.maxLat) {
       fail('affiliated-school');
     }
+    if (p.kind !== undefined && !KINDS.includes(p.kind)) fail('invalid-kind');
+    validateLevelsMin(p, fail);
     if (p.levels === null) {
-      if (release) fail('missing-levels');
+      if (release && p.kind !== 'pier') fail('missing-levels');
       continue;
     }
     if (!Number.isInteger(p.levels) || p.levels < 1) fail('invalid-levels');
@@ -43,6 +81,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const matsu = data.features.filter((f) => f.properties.campus === 'matsu');
   const matsuDone = matsu.filter((f) => f.properties.levels !== null).length;
   console.log(`[validate-buildings] ${release ? '--release' : '--draft'}：${done}/${data.features.length} 棟樓層已查證（基隆 ${keelungDone}/${keelung.length}、馬祖 ${matsuDone}/${matsu.length}），${errors.length} 項錯誤`);
+  const sm = summarizeLevels(data);
+  console.log(`[validate-buildings] 樓層資料：已查證 ${sm.verified}、下限 ${sm.lower}、無資料 ${sm.none}（共 ${sm.total} 棟）${sm.pier ? `；碼頭 ${sm.pier} 處，不計入` : ''}`);
   for (const e of errors) console.log(`  - ${e.id}: ${e.rule}`);
   process.exit(errors.length ? 1 : 0);
 }
