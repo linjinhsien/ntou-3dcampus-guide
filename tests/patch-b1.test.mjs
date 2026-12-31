@@ -57,6 +57,13 @@ export function checkLevelsNull(e) {
   if (e.levels !== null) return errs;
   if (e.confidence !== 'low') errs.push('levels 為 null 時 confidence 須為 low');
   if (typeof e.note !== 'string' || e.note.trim() === '') errs.push('levels 為 null 時 note 不得為空');
+  if (e.levels_source !== null || e.levels_source_url !== null) errs.push('levels 為 null 時來源欄位須為 null');
+  for (const ev of e.evidence ?? []) {
+    if (!hostOk(ev.url)) errs.push('evidence.url 網域不合');
+    if (typeof ev.quote !== 'string' || ev.quote.trim() === '') errs.push('quote 不得為空');
+    else if ([...ev.quote].length > 30) errs.push('quote 超過 30 字');
+    if (!DATE_RE.test(ev.checked_on ?? '')) errs.push('evidence.checked_on 格式錯誤');
+  }
   return errs;
 }
 
@@ -143,10 +150,17 @@ test('(f) 反例：非 null levels 的各項違規', () => {
   assert.ok(!hostOk('not a url'));
 });
 test('(f) 反例：null levels 的違規', () => {
-  assert.ok(checkLevelsNull(mut({ levels: null, confidence: 'high', note: 'x' })).length);
-  assert.ok(checkLevelsNull(mut({ levels: null, confidence: 'low', note: '' })).length);
-  assert.ok(checkLevelsNull(mut({ levels: null, confidence: 'low', note: '  ' })).length);
-  assert.deepEqual(checkLevelsNull(mut({ levels: null, confidence: 'low', note: '已查 X' })), []);
+  const validNull = { levels: null, levels_source: null, levels_source_url: null, confidence: 'low', note: '已查 X' };
+  assert.ok(checkLevelsNull(mut({ ...validNull, confidence: 'high' })).length);
+  assert.ok(checkLevelsNull(mut({ ...validNull, note: '' })).length);
+  assert.ok(checkLevelsNull(mut({ ...validNull, note: '  ' })).length);
+  assert.ok(checkLevelsNull(mut({ ...validNull, levels_source: 'official' })).length);
+  assert.ok(checkLevelsNull(mut({ ...validNull, levels_source_url: 'https://x.ntou.edu.tw/a' })).length);
+  assert.ok(checkLevelsNull(mut({ ...validNull, evidence: [{ url: 'http://x.ntou.edu.tw/a', quote: '字', checked_on: '2026-12-31' }] })).length);
+  assert.ok(checkLevelsNull(mut({ ...validNull, evidence: [{ url: 'https://x.ntou.edu.tw/a', quote: ' ', checked_on: '2026-12-31' }] })).length);
+  assert.ok(checkLevelsNull(mut({ ...validNull, evidence: [{ url: 'https://x.ntou.edu.tw/a', quote: '字'.repeat(31), checked_on: '2026-12-31' }] })).length);
+  assert.ok(checkLevelsNull(mut({ ...validNull, evidence: [{ url: 'https://x.ntou.edu.tw/a', quote: '字', checked_on: 'bad' }] })).length);
+  assert.deepEqual(checkLevelsNull(mut(validNull)), []);
 });
 test('(f) 反例：電機二館 20 層被攔下', () => {
   assert.ok(checkNot20(mut({ levels: 20 })).length);

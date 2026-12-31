@@ -7,10 +7,10 @@
       "name_zh": null,
       "name_en": null,
       "name_evidence": [],
-      "levels": 6,
-      "levels_source": "official",
+      "levels": null,
+      "levels_source": null,
       "levels_checked_on": "2026-12-31",
-      "levels_source_url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+      "levels_source_url": null,
       "evidence": [
         {
           "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
@@ -23,18 +23,18 @@
           "checked_on": "2026-12-31"
         }
       ],
-      "confidence": "medium",
-      "note": "推論，為下限：電機系官方「電機2館(EE2)電話分機」表列出全部教室、實驗室與教師研究室，房號為 B01/B03（地下）、107…、2xx、3xx、4xx、5xx、6xx，最高為 EE2-632（6 樓），表中無 7xx。由此推得地上至少 6 層；官方頁面未直接寫總樓層，請現場確認是否有 7 樓以上。OSM 曾被改成 20 層，已排除不採用。"
+      "confidence": "low",
+      "note": "查無總樓層，只有下限線索：電機系官方「電機2館(EE2)電話分機」表列出教室、實驗室與教師研究室，房號為 B01/B03（地下）、107…、2xx、3xx、4xx、5xx、6xx，最高為 EE2-632（6 樓），表中無 7xx。此僅能證明地上至少 6 層，未能排除 7 樓以上或確認地上總樓層數；依 docs/fact-check/building-levels-todo.md 規則維持 null，待現場或向總務處確認。OSM 曾被改成 20 層，已排除不採用。"
     },
     {
       "osm_id": "way/603542079",
       "name_zh": null,
       "name_en": null,
       "name_evidence": [],
-      "levels": 6,
-      "levels_source": "official",
+      "levels": null,
+      "levels_source": null,
       "levels_checked_on": "2026-12-31",
-      "levels_source_url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
+      "levels_source_url": null,
       "evidence": [
         {
           "url": "https://ee.ntou.edu.tw/p/412-1062-7888.php?Lang=zh-tw",
@@ -47,8 +47,8 @@
           "checked_on": "2026-12-31"
         }
       ],
-      "confidence": "medium",
-      "note": "推論，為下限：同一官方頁「電機1館(EE1)電話分機」列出 EE1 的教室、實驗室、機房與教師研究室，房號 101～620，最高為 6 樓（EE1-610、實驗室 620），無 7xx。由此推得地上至少 6 層；官方頁面未直接寫總樓層，請現場確認。另 106-1 行政會議紀錄提及「電機 1 館 5、6 樓陽台」（前人已查，未重新核對原文），與 6 層相容。"
+      "confidence": "low",
+      "note": "查無總樓層，只有下限線索：同一官方頁「電機1館(EE1)電話分機」列出 EE1 的教室、實驗室、機房與教師研究室，房號 101～620，最高為 6 樓（EE1-610、實驗室 620），無 7xx。此僅能證明地上至少 6 層，未能排除 7 樓以上或確認地上總樓層數；依 docs/fact-check/building-levels-todo.md 規則維持 null，待現場或向總務處確認。另 106-1 行政會議紀錄提及「電機 1 館 5、6 樓陽台」（前人已查，未重新核對原文），僅作旁證。"
     },
     {
       "osm_id": "way/367832850",
