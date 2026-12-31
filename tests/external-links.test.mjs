@@ -44,3 +44,83 @@ test('網路錯誤保留於報告，其他項目仍繼續檢查；不改寫基�
   assert.ok(rows[0].overdue);
   await assert.rejects(checkLinks([{ url: 'http://www.ntou.edu.tw/' }], '2030-01-01', request));
 });
+
+// ---- WP-F 外連收尾：資料規則。可離線執行，不發出任何網路請求。----
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const PENDING = '待校方確認';
+
+// 回傳違規描述陣列；空陣列代表合格。反例測試直接餵入偽造資料驗證規則本身。
+export function lintLink(link) {
+  const problems = [];
+  if (link.https_available === true && !String(link.url).startsWith('https://')) problems.push('https_available 為 true 但 url 不是 https');
+  if (!DATE.test(link.checked_on ?? '') || overdue(link.checked_on, link.checked_on)) problems.push('checked_on 不是有效的 YYYY-MM-DD');
+  if (link.https_available !== true) {
+    if (!link.note) problems.push('未確認的項目缺少 note');
+    // 前端語意：只有 https_available === true 且有 name 的項目可成為可點擊外連
+    if (link.kind === 'site' && link.name !== null) problems.push('未確認的單位網址必須 name 為 null，以免被當成可點擊外連');
+    if (link.kind === 'site' && !String(link.note ?? '').includes(PENDING)) problems.push(`未確認的單位網址 note 須註明「${PENDING}」`);
+  } else if (link.kind === 'site' && !link.name) {
+    problems.push('可點擊的單位外連必須有 name');
+  }
+  if (link.kind === 'site') {
+    const host = new URL(link.url).hostname;
+    if (host !== 'ntou.edu.tw' && !host.endsWith('.ntou.edu.tw')) problems.push('單位網址不在 ntou.edu.tw 網域');
+  }
+  return problems;
+}
+
+test('(a)(b)(c)(d) 每筆外連都符合規則', () => {
+  for (const link of links) assert.deepEqual(lintLink(link), [], link.legacy_url);
+});
+
+test('(e) legacy_url 不重複', () => {
+  const seen = new Set();
+  for (const { legacy_url } of links) {
+    assert.ok(!seen.has(legacy_url), `重複：${legacy_url}`);
+    seen.add(legacy_url);
+  }
+});
+
+test('規則反例：違規資料必須被偵測', () => {
+  const ok = { kind: 'site', url: 'https://ies.ntou.edu.tw/', name: '地球科學研究所', checked_on: '2026-12-31', https_available: true, status: 200 };
+  assert.deepEqual(lintLink(ok), []);
+  assert.ok(lintLink({ ...ok, url: 'http://ies.ntou.edu.tw/' }).length, 'http 網址');
+  assert.ok(lintLink({ ...ok, checked_on: '2026/12/31' }).length, '日期格式');
+  assert.ok(lintLink({ ...ok, checked_on: undefined }).length, '缺日期');
+  assert.ok(lintLink({ ...ok, url: 'https://ies.example.com/' }).length, '非校方網域');
+  assert.ok(lintLink({ ...ok, url: 'https://evilntou.edu.tw/' }).length, '尾綴相似的網域');
+  assert.ok(lintLink({ ...ok, name: null }).length, '可點擊卻無名稱');
+  const pending = { ...ok, https_available: null, status: 503, name: null, note: '舊站網址待校方確認，暫不提供外連' };
+  assert.deepEqual(lintLink(pending), []);
+  assert.ok(lintLink({ ...pending, note: undefined }).length, '待確認缺 note');
+  assert.ok(lintLink({ ...pending, note: '503' }).length, '待確認 note 未註明');
+  assert.ok(lintLink({ ...pending, name: '某系' }).length, '待確認卻有 name');
+});
+
+test('四個舊單位網址已有結論：改為現行官方網址（來源見 docs/fact-check）', () => {
+  const byLegacy = new Map(links.map(l => [l.legacy_url, l]));
+  const expected = {
+    'http://www.ios.ntou.edu.tw/': 'https://omt.ntou.edu.tw/',
+    'http://www.iag.ntou.edu.tw/bin/home.php': 'https://ies.ntou.edu.tw/',
+    'https://www.ntou.edu.tw/files/11-1000-996.php?Lang=zh-tw': 'https://ioc.ntou.edu.tw/',
+    'https://www.ntou.edu.tw/files/11-1000-97.php?Lang=zh-tw': 'https://www.ntou.edu.tw/administration',
+  };
+  for (const [legacy, url] of Object.entries(expected)) {
+    const link = byLegacy.get(legacy);
+    assert.equal(link.url, url, legacy);
+    assert.equal(link.https_available, true, legacy);
+    assert.equal(link.status, 200, legacy);
+    assert.ok(link.name, legacy);
+    assert.equal(link.checked_on, '2026-12-31', legacy);
+  }
+});
+
+test('兩張舊地圖維持待確認，且不納入網站', () => {
+  const maps = links.filter(l => l.kind === 'map');
+  assert.equal(maps.length, 2);
+  for (const m of maps) {
+    assert.notEqual(m.https_available, true);
+    assert.match(m.note, /不納入網站/);
+    assert.match(m.note, /憑證/);
+  }
+});
