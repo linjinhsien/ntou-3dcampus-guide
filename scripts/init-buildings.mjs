@@ -5,7 +5,8 @@ import { isPointInRing } from './lib/geo.mjs';
 
 const OUT = 'data/campus-buildings.geojson';
 const EXCLUSIONS = 'data/buildings-exclusions.md';
-const CAMPUS_WAYS = [220816325, 197748876]; // relation/5473923 的 outer ways
+const CAMPUS_WAYS = [220816325, 197748876]; // 基隆 relation/5473923 的 outer ways
+const MATSU_CAMPUS_WAY = 237174204; // 馬祖校區（北竿鄉坂里村 59 號）
 const SCHOOL_WAY = 220821517; // 海大附中
 const UA = { 'User-Agent': 'ntou-3dcampus-guide/0.1 (github.com/linjinhsien/ntou-3dcampus-guide)' };
 const NAME_FIXES = { '綜合2管': '綜合二館', '五南文化広場（海洋書坊）': '五南文化廣場（海洋書坊）', Amungus: null };
@@ -23,35 +24,66 @@ async function ringOf(id) {
   return elements.find((e) => e.type === 'way').nodes.map((n) => nodes.get(n));
 }
 
-const campus = await Promise.all(CAMPUS_WAYS.map(ringOf));
-const school = await ringOf(SCHOOL_WAY);
-const query = '[out:json][timeout:90];way["building"](25.140,121.760,25.158,121.790);out tags geom;';
-const res = await fetch('https://overpass-api.de/api/interpreter', {
-  method: 'POST',
-  headers: UA,
-  body: new URLSearchParams({ data: query }),
-});
-if (!res.ok) throw new Error(`Overpass: HTTP ${res.status}`);
-const { elements } = await res.json();
-
-const features = [];
-const excluded = [];
-for (const el of elements) {
-  const ring = el.geometry.map((p) => [p.lon, p.lat]);
-  const open = ring.slice(0, -1);
-  const centre = [0, 1].map((i) => open.reduce((s, p) => s + p[i], 0) / open.length);
-  const tags = el.tags ?? {};
-  if (isPointInRing(centre, school)) {
-    excluded.push(`| way/${el.id} | ${tags.name ?? '（未命名）'} | 位於海大附中範圍（way/${SCHOOL_WAY}） |`);
-    continue;
+function signedArea(ring) {
+  let area = 0;
+  for (let i = 0; i < ring.length - 1; i++) {
+    area += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
   }
-  if (!campus.some((r) => isPointInRing(centre, r))) continue;
+  return area / 2;
+}
+
+function normalizeRing(ring) {
+  const out = ring.map(([lng, lat]) => [lng, lat]);
+  const [fx, fy] = out[0];
+  const [lx, ly] = out[out.length - 1];
+  if (fx !== lx || fy !== ly) out.push([fx, fy]);
+  return signedArea(out) < 0 ? out.reverse() : out;
+}
+
+function ringOfElement(el) {
+  if (el.type === 'way' && Array.isArray(el.geometry)) {
+    return normalizeRing(el.geometry.map((p) => [p.lon, p.lat]));
+  }
+  if (el.type === 'relation' && Array.isArray(el.members)) {
+    const segs = el.members
+      .filter((m) => m.type === 'way' && (m.role === 'outer' || !m.role) && Array.isArray(m.geometry))
+      .map((m) => m.geometry.map((p) => [p.lon, p.lat]));
+    if (!segs.length) return null;
+    const same = (a, b) => a[0] === b[0] && a[1] === b[1];
+    const ring = [...segs.shift()];
+    while (segs.length && !same(ring[0], ring[ring.length - 1])) {
+      const tail = ring[ring.length - 1];
+      const idx = segs.findIndex((s) => same(s[0], tail) || same(s[s.length - 1], tail));
+      if (idx === -1) break;
+      const next = segs.splice(idx, 1)[0];
+      if (!same(next[0], tail)) next.reverse();
+      ring.push(...next.slice(1));
+    }
+    return normalizeRing(ring);
+  }
+  return null;
+}
+
+async function fetchBuildings(bbox) {
+  const query = `[out:json][timeout:90];(way["building"](${bbox});relation["building"](${bbox}););out tags geom;`;
+  const res = await fetch('https://overpass-api.de/api/interpreter', {
+    method: 'POST',
+    headers: UA,
+    body: new URLSearchParams({ data: query }),
+  });
+  if (!res.ok) throw new Error(`Overpass (${bbox}): HTTP ${res.status}`);
+  return (await res.json()).elements;
+}
+
+function toFeature(el, ring, campus) {
+  const tags = el.tags ?? {};
   const raw = tags.name ?? null;
-  features.push({
+  return {
     type: 'Feature',
     geometry: { type: 'Polygon', coordinates: [ring] },
     properties: {
-      osm_id: `way/${el.id}`,
+      osm_id: `${el.type}/${el.id}`,
+      campus,
       name_zh: raw !== null && raw in NAME_FIXES ? NAME_FIXES[raw] : raw,
       name_en: tags['name:en'] ?? null,
       levels: null,
@@ -62,15 +94,52 @@ for (const el of elements) {
       // OSM 原值僅供查證參考；20 層已確認為錯誤（盤點），不帶入。
       osm_levels_hint: tags['building:levels'] && Number(tags['building:levels']) <= 15 ? Number(tags['building:levels']) : null,
     },
-  });
+  };
 }
-features.sort((a, b) => a.properties.osm_id.localeCompare(b.properties.osm_id));
+
+const keelungRings = await Promise.all(CAMPUS_WAYS.map(ringOf));
+const matsuRing = await ringOf(MATSU_CAMPUS_WAY);
+const school = await ringOf(SCHOOL_WAY);
+const [keelungElements, matsuElements] = await Promise.all([
+  fetchBuildings('25.140,121.760,25.158,121.790'),
+  fetchBuildings('26.214,119.973,26.217,119.976'),
+]);
+
+const keelungFeatures = [];
+const excluded = [];
+for (const el of keelungElements) {
+  const ring = ringOfElement(el);
+  if (!ring) continue;
+  const open = ring.slice(0, -1);
+  const centre = [0, 1].map((i) => open.reduce((s, p) => s + p[i], 0) / open.length);
+  if (isPointInRing(centre, school)) {
+    excluded.push(`| ${el.type}/${el.id} | ${el.tags?.name ?? '（未命名）'} | 位於海大附中範圍（way/${SCHOOL_WAY}） |`);
+    continue;
+  }
+  if (!keelungRings.some((r) => isPointInRing(centre, r))) continue;
+  keelungFeatures.push(toFeature(el, ring, 'keelung'));
+}
+
+const matsuFeatures = [];
+for (const el of matsuElements) {
+  const ring = ringOfElement(el);
+  if (!ring) continue;
+  const open = ring.slice(0, -1);
+  const centre = [0, 1].map((i) => open.reduce((s, p) => s + p[i], 0) / open.length);
+  if (!isPointInRing(centre, matsuRing)) continue;
+  matsuFeatures.push(toFeature(el, ring, 'matsu'));
+}
+
+keelungFeatures.sort((a, b) => a.properties.osm_id.localeCompare(b.properties.osm_id));
+matsuFeatures.sort((a, b) => a.properties.osm_id.localeCompare(b.properties.osm_id));
+const features = [...keelungFeatures, ...matsuFeatures];
 writeFileSync(OUT, `${JSON.stringify({ type: 'FeatureCollection', license: 'ODbL-1.0', attribution: '© OpenStreetMap contributors', features }, null, 1)}\n`);
 writeFileSync(EXCLUSIONS, `# campus-buildings 排除紀錄
 
-匯出日期：${new Date().toISOString().slice(0, 10)}。納入條件：建物中心落在 OSM relation/5473923（way/${CAMPUS_WAYS.join('、way/')}）內，結果 ${features.length} 棟。
+匯出日期：${new Date().toISOString().slice(0, 10)}。
 
-盤點記載 56 棟，本次匯出 ${features.length} 棟。差異原因未確認（可能是 OSM 資料在盤點後有變動），需在 task 2.1 複核。
+- 基隆校區：建物中心落在 OSM relation/5473923（way/${CAMPUS_WAYS.join('、way/')}）內且排除海大附中，結果 ${keelungFeatures.length} 棟。
+- 馬祖校區：建物中心落在 OSM way/${MATSU_CAMPUS_WAY} 內，結果 ${matsuFeatures.length} 棟。
 
 ## 排除的海大附中建物
 
@@ -80,4 +149,4 @@ relation 本身不含下列建物，仍列出以免日後誤收。
 |---|---|---|
 ${excluded.sort().join('\n')}
 `);
-console.log(`buildings=${features.length} excluded_school=${excluded.length}`);
+console.log(`keelung=${keelungFeatures.length} matsu=${matsuFeatures.length} excluded_school=${excluded.length}`);

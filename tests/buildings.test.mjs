@@ -7,11 +7,16 @@ const square = (lng, lat) => ({
   type: 'Polygon',
   coordinates: [[[lng, lat], [lng + 1e-4, lat], [lng + 1e-4, lat + 1e-4], [lng, lat]]],
 });
-const good = { osm_id: 'way/1', name_zh: '測試館', name_en: null, levels: 5, levels_source: 'survey', levels_checked_on: '2026-12-30' };
+const good = { osm_id: 'way/1', campus: 'keelung', name_zh: '測試館', name_en: null, levels: 5, levels_source: 'survey', levels_checked_on: '2026-12-30' };
 const rules = (over, geometry = square(121.775, 25.15), release = true) =>
   validateBuildings({ features: [{ properties: { ...good, ...over }, geometry }] }, { release }).map((e) => e.rule);
 
 test('正確建物通過', () => assert.deepEqual(rules({}), []));
+test('馬祖校區建物通過', () => assert.deepEqual(rules({ campus: 'matsu' }, square(119.9745, 26.2155)), []));
+test('缺或無效 campus', () => {
+  assert.deepEqual(rules({ campus: undefined }), ['invalid-campus']);
+  assert.deepEqual(rules({ campus: 'nangan' }), ['invalid-campus']);
+});
 test('缺樓層：release 失敗、draft 通過', () => {
   assert.deepEqual(rules({ levels: null }), ['missing-levels']);
   assert.deepEqual(rules({ levels: null }, undefined, false), []);
@@ -32,7 +37,10 @@ test('ID 重複', () => {
   const f = { properties: good, geometry: square(121.775, 25.15) };
   assert.deepEqual(validateBuildings({ features: [f, f] }).map((e) => e.rule), ['duplicate-id']);
 });
-test('repo 內資料通過 draft 驗證', () => {
+test('repo 內資料含基隆 56 + 馬祖 7 共 63 棟並通過 draft 驗證', () => {
   const data = JSON.parse(readFileSync('data/campus-buildings.geojson', 'utf8'));
+  assert.equal(data.features.length, 63);
+  assert.equal(data.features.filter((f) => f.properties.campus === 'keelung').length, 56);
+  assert.equal(data.features.filter((f) => f.properties.campus === 'matsu').length, 7);
   assert.deepEqual(validateBuildings(data), []);
 });

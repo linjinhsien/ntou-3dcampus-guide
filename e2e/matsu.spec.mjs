@@ -48,7 +48,7 @@ async function waitCampusIdle(page, campus) {
   await expect(map).toHaveAttribute('data-idle-campus', campus, { timeout: 30_000 });
 }
 
-async function assertMatsu2DView(page) {
+async function assertMatsu3DView(page) {
   const map = page.locator('#map');
   const state = await map.evaluate((el) => ({
     datasetPitch: el.dataset.pitch,
@@ -56,25 +56,27 @@ async function assertMatsu2DView(page) {
     datasetCenter: el.dataset.center,
     pitch: el.mapDebug.pitch,
     buildingsVisible: el.mapDebug.buildingsVisible,
+    buildingsFilter: el.mapDebug.buildingsFilter,
     center: el.mapDebug.center,
   }));
-  expect(state.pitch).toBe(0);
-  expect(state.datasetPitch).toBe('0');
-  expect(state.buildingsVisible).toBe(false);
-  expect(state.datasetBuildingsVisible).toBe('false');
+  expect(state.pitch).toBe(45);
+  expect(state.datasetPitch).toBe('45');
+  expect(state.buildingsVisible).toBe(true);
+  expect(state.datasetBuildingsVisible).toBe('true');
+  expect(state.buildingsFilter).toEqual(['==', ['get', 'campus'], 'matsu']);
   expect(state.datasetCenter).toBe(`${state.center.lat.toFixed(6)},${state.center.lng.toFixed(6)}`);
   const distance = haversineMeters(state.center, BEIGAN_CAMPUS);
   expect(distance).toBeLessThan(2000);
   return { ...state, distance };
 }
 
-test('真實資料切到馬祖後為 2D 視圖、無建物圖層且中心距北竿校址 < 2 公里', async ({ page }) => {
+test('真實資料切到馬祖後為 3D 視圖、顯示馬祖建物圖層且中心距北竿校址 < 2 公里', async ({ page }) => {
   await stubMapStyle(page);
   await page.goto('/?lang=zh');
   await waitCampusIdle(page, 'keelung');
   await page.click('#matsu');
   await waitCampusIdle(page, 'matsu');
-  await assertMatsu2DView(page);
+  await assertMatsu3DView(page);
 });
 
 test('馬祖 8 標記全數在可視範圍內，逐一點擊開卡片並以合成全景開啟', async ({ page }) => {
@@ -102,7 +104,7 @@ test('馬祖 8 標記全數在可視範圍內，逐一點擊開卡片並以合�
 
   const map = page.locator('#map');
   await expect(map).toHaveAttribute('data-markers', '8');
-  await assertMatsu2DView(page);
+  await assertMatsu3DView(page);
 
   const box = await map.boundingBox();
   expect(box).not.toBeNull();

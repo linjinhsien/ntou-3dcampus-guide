@@ -10,15 +10,16 @@ const ROOT = resolve(__dirname, '..');
  * Any spot whose desc_status is not 'approved' MUST NOT output desc_zh / desc_en (AC6 / Task 6.3).
  */
 export function sanitizeSpotsForPublicBuild(spotsGeoJSON, buildings) {
-  // 基隆建物與景點採嚴格雙向 1 對 1（同名優先，其次精確別名），避免多景點誤配同一棟。
+  // 各校區建物與景點採嚴格雙向 1 對 1（同名優先，其次精確別名），避免跨校區或多景點誤配同一棟。
   const footprints = buildings?.features ?? [];
   function matchFootprint(spot) {
-    if (spot.campus === 'matsu') return null;
-    const exact = footprints.filter(f => f.properties.name_zh === spot.name_zh);
+    const group = spot.campus === 'matsu' ? 'matsu' : 'keelung';
+    const pool = footprints.filter(f => (f.properties.campus ?? 'keelung') === group);
+    const exact = pool.filter(f => f.properties.name_zh === spot.name_zh);
     if (exact.length === 1) return exact[0];
     if (exact.length > 1) return null;
     const aliases = Array.isArray(spot.aliases) ? spot.aliases : [];
-    const byAlias = footprints.filter(f => f.properties.name_zh && aliases.includes(f.properties.name_zh));
+    const byAlias = pool.filter(f => f.properties.name_zh && aliases.includes(f.properties.name_zh));
     return byAlias.length === 1 ? byAlias[0] : null;
   }
 

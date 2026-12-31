@@ -54,6 +54,7 @@
    },
    "properties": {
     "osm_id": "relation/20275576",
+    "campus": "keelung",
     "name_zh": "圖書館",
     "name_en": null,
     "levels": 5,
@@ -95,6 +96,7 @@
    },
    "properties": {
     "osm_id": "way/1002847587",
+    "campus": "keelung",
     "name_zh": "7-Eleven",
     "name_en": null,
     "levels": null,
@@ -148,6 +150,7 @@
    },
    "properties": {
     "osm_id": "way/1344684435",
+    "campus": "keelung",
     "name_zh": "電資暨綜合教學大樓",
     "name_en": null,
     "levels": 9,
@@ -189,6 +192,7 @@
    },
    "properties": {
     "osm_id": "way/1484287274",
+    "campus": "keelung",
     "name_zh": "綜合二館",
     "name_en": null,
     "levels": null,
@@ -230,6 +234,7 @@
    },
    "properties": {
     "osm_id": "way/1484287823",
+    "campus": "keelung",
     "name_zh": "五南文化廣場（海洋書坊）",
     "name_en": null,
     "levels": null,
@@ -287,6 +292,7 @@
    },
    "properties": {
     "osm_id": "way/1488646510",
+    "campus": "keelung",
     "name_zh": "機械A館",
     "name_en": null,
     "levels": null,
@@ -352,6 +358,7 @@
    },
    "properties": {
     "osm_id": "way/1488866463",
+    "campus": "keelung",
     "name_zh": "聲學實驗中心",
     "name_en": null,
     "levels": null,
@@ -393,6 +400,7 @@
    },
    "properties": {
     "osm_id": "way/1488866464",
+    "campus": "keelung",
     "name_zh": "海洋生物培育館",
     "name_en": null,
     "levels": 2,
@@ -434,6 +442,7 @@
    },
    "properties": {
     "osm_id": "way/1495010199",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -475,6 +484,7 @@
    },
    "properties": {
     "osm_id": "way/1495028535",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -516,6 +526,7 @@
    },
    "properties": {
     "osm_id": "way/1495029475",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -573,6 +584,7 @@
    },
    "properties": {
     "osm_id": "way/1495030738",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -614,6 +626,7 @@
    },
    "properties": {
     "osm_id": "way/1498230143",
+    "campus": "keelung",
     "name_zh": "7-Eleven",
     "name_en": null,
     "levels": null,
@@ -687,6 +700,7 @@
    },
    "properties": {
     "osm_id": "way/1519743828",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -760,6 +774,7 @@
    },
    "properties": {
     "osm_id": "way/1519743829",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -833,6 +848,7 @@
    },
    "properties": {
     "osm_id": "way/1519743830",
+    "campus": "keelung",
     "name_zh": "男厠",
     "name_en": null,
     "levels": null,
@@ -906,6 +922,7 @@
    },
    "properties": {
     "osm_id": "way/1519743831",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -1039,6 +1056,7 @@
    },
    "properties": {
     "osm_id": "way/1520837769",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -1088,6 +1106,7 @@
    },
    "properties": {
     "osm_id": "way/367681559",
+    "campus": "keelung",
     "name_zh": "人文大樓",
     "name_en": null,
     "levels": 7,
@@ -1165,6 +1184,7 @@
    },
    "properties": {
     "osm_id": "way/367681561",
+    "campus": "keelung",
     "name_zh": "綜合研究中心",
     "name_en": null,
     "levels": 4,
@@ -1218,6 +1238,7 @@
    },
    "properties": {
     "osm_id": "way/367681562",
+    "campus": "keelung",
     "name_zh": "綜合三館",
     "name_en": null,
     "levels": null,
@@ -1275,6 +1296,7 @@
    },
    "properties": {
     "osm_id": "way/367681563",
+    "campus": "keelung",
     "name_zh": "會議中心",
     "name_en": null,
     "levels": null,
@@ -1336,6 +1358,7 @@
    },
    "properties": {
     "osm_id": "way/367681564",
+    "campus": "keelung",
     "name_zh": "行政大樓",
     "name_en": null,
     "levels": 4,
@@ -1381,6 +1404,7 @@
    },
    "properties": {
     "osm_id": "way/367681565",
+    "campus": "keelung",
     "name_zh": "操船模擬機室",
     "name_en": null,
     "levels": null,
@@ -1438,6 +1462,7 @@
    },
    "properties": {
     "osm_id": "way/367681566",
+    "campus": "keelung",
     "name_zh": "育樂館",
     "name_en": null,
     "levels": 3,
@@ -1499,6 +1524,7 @@
    },
    "properties": {
     "osm_id": "way/367681567",
+    "campus": "keelung",
     "name_zh": "商船學系系館",
     "name_en": null,
     "levels": null,
@@ -1552,6 +1578,7 @@
    },
    "properties": {
     "osm_id": "way/367681568",
+    "campus": "keelung",
     "name_zh": "機械B館和圖資處",
     "name_en": null,
     "levels": null,
@@ -1645,6 +1672,7 @@
    },
    "properties": {
     "osm_id": "way/367681569",
+    "campus": "keelung",
     "name_zh": "延平技術大樓",
     "name_en": null,
     "levels": null,
@@ -1698,6 +1726,7 @@
    },
    "properties": {
     "osm_id": "way/367681570",
+    "campus": "keelung",
     "name_zh": "沛華大樓",
     "name_en": null,
     "levels": 6,
@@ -1739,6 +1768,7 @@
    },
    "properties": {
     "osm_id": "way/367681571",
+    "campus": "keelung",
     "name_zh": "航管大樓",
     "name_en": null,
     "levels": 7,
@@ -1788,6 +1818,7 @@
    },
    "properties": {
     "osm_id": "way/367681572",
+    "campus": "keelung",
     "name_zh": "海空大樓",
     "name_en": null,
     "levels": 10,
@@ -1849,6 +1880,7 @@
    },
    "properties": {
     "osm_id": "way/367681573",
+    "campus": "keelung",
     "name_zh": "游泳池",
     "name_en": null,
     "levels": null,
@@ -1910,6 +1942,7 @@
    },
    "properties": {
     "osm_id": "way/367681574",
+    "campus": "keelung",
     "name_zh": "男二舍",
     "name_en": null,
     "levels": 10,
@@ -1971,6 +2004,7 @@
    },
    "properties": {
     "osm_id": "way/367681576",
+    "campus": "keelung",
     "name_zh": "男三女二舍",
     "name_en": null,
     "levels": 10,
@@ -2012,6 +2046,7 @@
    },
    "properties": {
     "osm_id": "way/367681578",
+    "campus": "keelung",
     "name_zh": "第一餐廳FRB",
     "name_en": null,
     "levels": null,
@@ -2073,6 +2108,7 @@
    },
    "properties": {
     "osm_id": "way/367681579",
+    "campus": "keelung",
     "name_zh": "男一舍",
     "name_en": null,
     "levels": 5,
@@ -2142,6 +2178,7 @@
    },
    "properties": {
     "osm_id": "way/367832837",
+    "campus": "keelung",
     "name_zh": "海事大樓",
     "name_en": null,
     "levels": null,
@@ -2183,6 +2220,7 @@
    },
    "properties": {
     "osm_id": "way/367832838",
+    "campus": "keelung",
     "name_zh": "海洋環境化學與生態研究所",
     "name_en": null,
     "levels": 2,
@@ -2224,6 +2262,7 @@
    },
    "properties": {
     "osm_id": "way/367832839",
+    "campus": "keelung",
     "name_zh": "綜合一館",
     "name_en": null,
     "levels": null,
@@ -2269,6 +2308,7 @@
    },
    "properties": {
     "osm_id": "way/367832840",
+    "campus": "keelung",
     "name_zh": "海洋環境資訊系系館",
     "name_en": null,
     "levels": null,
@@ -2314,6 +2354,7 @@
    },
    "properties": {
     "osm_id": "way/367832842",
+    "campus": "keelung",
     "name_zh": "環漁系館",
     "name_en": null,
     "levels": null,
@@ -2363,6 +2404,7 @@
    },
    "properties": {
     "osm_id": "way/367832843",
+    "campus": "keelung",
     "name_zh": "生命科學院館",
     "name_en": null,
     "levels": 6,
@@ -2416,6 +2458,7 @@
    },
    "properties": {
     "osm_id": "way/367832844",
+    "campus": "keelung",
     "name_zh": "食品工程館",
     "name_en": null,
     "levels": null,
@@ -2473,6 +2516,7 @@
    },
    "properties": {
     "osm_id": "way/367832845",
+    "campus": "keelung",
     "name_zh": "陸生動物實驗中心",
     "name_en": null,
     "levels": 2,
@@ -2518,6 +2562,7 @@
    },
    "properties": {
     "osm_id": "way/367832846",
+    "campus": "keelung",
     "name_zh": "食品科學學系館",
     "name_en": null,
     "levels": null,
@@ -2563,6 +2608,7 @@
    },
    "properties": {
     "osm_id": "way/367832847",
+    "campus": "keelung",
     "name_zh": "水生動物實驗中心",
     "name_en": null,
     "levels": 2,
@@ -2612,6 +2658,7 @@
    },
    "properties": {
     "osm_id": "way/367832849",
+    "campus": "keelung",
     "name_zh": "電機二館",
     "name_en": null,
     "levels": null,
@@ -2681,6 +2728,7 @@
    },
    "properties": {
     "osm_id": "way/367832850",
+    "campus": "keelung",
     "name_zh": "工學院",
     "name_en": null,
     "levels": null,
@@ -2726,6 +2774,7 @@
    },
    "properties": {
     "osm_id": "way/367832851",
+    "campus": "keelung",
     "name_zh": "海洋工程綜合試驗館",
     "name_en": null,
     "levels": null,
@@ -2779,6 +2828,7 @@
    },
    "properties": {
     "osm_id": "way/367832852",
+    "campus": "keelung",
     "name_zh": "河工二館",
     "name_en": null,
     "levels": 5,
@@ -2824,6 +2874,7 @@
    },
    "properties": {
     "osm_id": "way/367832853",
+    "campus": "keelung",
     "name_zh": "大型空蝕水槽實驗室",
     "name_en": null,
     "levels": null,
@@ -2865,6 +2916,7 @@
    },
    "properties": {
     "osm_id": "way/367832868",
+    "campus": "keelung",
     "name_zh": null,
     "name_en": null,
     "levels": null,
@@ -2942,6 +2994,7 @@
    },
    "properties": {
     "osm_id": "way/367900184",
+    "campus": "keelung",
     "name_zh": "體育館",
     "name_en": null,
     "levels": null,
@@ -2991,6 +3044,7 @@
    },
    "properties": {
     "osm_id": "way/367903052",
+    "campus": "keelung",
     "name_zh": "學生活動中心",
     "name_en": null,
     "levels": null,
@@ -3052,6 +3106,7 @@
    },
    "properties": {
     "osm_id": "way/375214244",
+    "campus": "keelung",
     "name_zh": "女一舍",
     "name_en": null,
     "levels": 5,
@@ -3101,8 +3156,319 @@
    },
    "properties": {
     "osm_id": "way/603542079",
+    "campus": "keelung",
     "name_zh": "電機一館",
     "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       119.9741808,
+       26.2153244
+      ],
+      [
+       119.9741449,
+       26.2152667
+      ],
+      [
+       119.9741975,
+       26.2152403
+      ],
+      [
+       119.9742334,
+       26.2152981
+      ],
+      [
+       119.9741808,
+       26.2153244
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1448325164",
+    "campus": "matsu",
+    "name_zh": null,
+    "name_en": null,
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       119.9743356,
+       26.2160176
+      ],
+      [
+       119.9741044,
+       26.2156066
+      ],
+      [
+       119.9742766,
+       26.2155287
+      ],
+      [
+       119.9743349,
+       26.2156322
+      ],
+      [
+       119.9742927,
+       26.2156513
+      ],
+      [
+       119.9744014,
+       26.2158445
+      ],
+      [
+       119.9744796,
+       26.2158091
+      ],
+      [
+       119.9745438,
+       26.2159233
+      ],
+      [
+       119.9743356,
+       26.2160176
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1448325165",
+    "campus": "matsu",
+    "name_zh": "教學大樓",
+    "name_en": "Teaching Complex Building",
+    "levels": 2,
+    "height_m": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://www.matsu-news.gov.tw/news/article/9155",
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       119.9747071,
+       26.2158461
+      ],
+      [
+       119.974621,
+       26.2156953
+      ],
+      [
+       119.9747241,
+       26.2156479
+      ],
+      [
+       119.9748102,
+       26.2157987
+      ],
+      [
+       119.9747071,
+       26.2158461
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1448325166",
+    "campus": "matsu",
+    "name_zh": "餐廳及自習室",
+    "name_en": "Restaurant & Study Room",
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       119.9740816,
+       26.2155769
+      ],
+      [
+       119.9740305,
+       26.2154941
+      ],
+      [
+       119.9741821,
+       26.2154187
+      ],
+      [
+       119.9742332,
+       26.2155014
+      ],
+      [
+       119.9740816,
+       26.2155769
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/238452369",
+    "campus": "matsu",
+    "name_zh": "行政辦公室",
+    "name_en": "Administration Building",
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       119.9743864,
+       26.2155898
+      ],
+      [
+       119.9742519,
+       26.2153521
+      ],
+      [
+       119.9744688,
+       26.2152534
+      ],
+      [
+       119.9746032,
+       26.2154912
+      ],
+      [
+       119.9743864,
+       26.2155898
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/238452370",
+    "campus": "matsu",
+    "name_zh": "王光祥暨海大校友國際學舍",
+    "name_en": "Wang Kuang-Hsiang & NTOU Alumni International Dormitory",
+    "levels": 3,
+    "height_m": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://matsu.ntou.edu.tw/p/412-1046-11166.php?Lang=zh-tw",
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       119.9742646,
+       26.2153298
+      ],
+      [
+       119.9741999,
+       26.2152099
+      ],
+      [
+       119.9743983,
+       26.2151236
+      ],
+      [
+       119.9744631,
+       26.2152434
+      ],
+      [
+       119.9742646,
+       26.2153298
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/238452371",
+    "campus": "matsu",
+    "name_zh": "教職員宿舍",
+    "name_en": "Faculty Housing",
+    "levels": null,
+    "height_m": null,
+    "levels_source": null,
+    "levels_checked_on": null,
+    "levels_source_url": null,
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       119.9745639,
+       26.2159228
+      ],
+      [
+       119.974436,
+       26.2156925
+      ],
+      [
+       119.9745685,
+       26.2156333
+      ],
+      [
+       119.9746964,
+       26.2158636
+      ],
+      [
+       119.9745639,
+       26.2159228
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "way/238452373",
+    "campus": "matsu",
+    "name_zh": "學生活動大樓",
+    "name_en": "Student Activity Building",
     "levels": null,
     "height_m": null,
     "levels_source": null,

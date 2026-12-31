@@ -60,8 +60,8 @@
 ### 1.7 馬祖校區
 
 - 位置：連江縣**北竿鄉**坂里村 59 號，約 (26.21554, 119.97453)。**不是南竿。**
-- 校區內 OSM 建築 0 棟，無 3D 建物可用。
-- 結論：同站輕量切換，馬祖顯示 2D 底圖 + 8 點全景，廢棄 390MB 的 Build2。
+- 建物（2026-12-31 實查更新）：舊盤點曾誤記「OSM 建築 0 棟」。實際透過 OSM API 0.6 查詢 `way/237174204` 範圍內已有 **7 棟** `building=yes` 多邊形（其中 3 棟為 2025-11-08 新增），皆無 OSM 名稱與樓層標籤。現已併入 `data/campus-buildings.geojson`（以 `campus: "matsu"` 區隔）：已查證地上總樓層數者拉伸為 3D 白模，其餘繪製平面輪廓。
+- 結論：同站輕量切換，馬祖顯示 3D 建物（未查證樓層者繪平面輪廓）+ 8 點全景，廢棄 390MB 的 Build2。
 
 ### 1.8 舊站已知 bug（新站必須不重現）
 
@@ -112,7 +112,7 @@ Gate 0 沒有全部通過前，**任何含 2019 全景圖或校方文案的版�
 | W1 | 景點資料層：schema、77 點人工定位、文案重寫流程 | `add-spot-data-layer` | W0 完成 | 77/77 通過 schema 驗證；77/77 座標經人工定位並複核；每校區筆數 26/31/12/8 |
 | W2 | 地圖首屏：campus-buildings.geojson、3D 建物、77 標記、搜尋 | `add-map-landing-view` | W1 資料凍結 | 海大建物（56 棟扣除已記錄的排除項）100% 有樓層與來源；首屏傳輸 ≤ 2.5 MB；基隆 69/69 標記可見可點（馬祖 8 點於 W4） |
 | W3 | 全景：WebP 三級、links.json、northOffset | `add-panorama-viewer` | W1 完成、G0-1/G0-2 通過 | 77/77 有 thumb/2k/4k；全景總量 ≤ 95 MB；連結圖單一連通（每校區） |
-| W4 | 馬祖切換：北竿座標、2D 底圖、8 點 | `add-matsu-campus-switch` | W2、W3 完成 | 8/8 馬祖點座標落在北竿校區範圍；切換不重新載入頁面 |
+| W4 | 馬祖切換：北竿座標、3D 建物、8 點 | `add-matsu-campus-switch` | W2、W3 完成 | 8/8 馬祖點座標落在北竿校區範圍；切換不重新載入頁面；顯示 `way/237174204` 內 7 棟建物（已查證樓層拉伸、未查證繪輪廓） |
 | W5 | 部署與舊站導流、混合內容修正 | `add-deploy-and-legacy-redirect` | G0-4 已裁定（通過或核准校內主機退場）、G0-5~G0-7 通過、W2-W4 完成 | 0 個混合內容；舊 URL 100% 有對應；可在 1 小時內切換到校內主機 |
 
 ## 5. 外部事實查證規則
@@ -136,7 +136,7 @@ spec、design、文案與資料中所有來自外部的事實（校區建築樓�
 | F-07 | 行動裝置 WebGL `MAX_TEXTURE_SIZE` 常見為 4096 | change 3 | 待查證 | WebGL 統計資料或 MDN；至少兩個來源 |
 | F-08 | MapLibre GL `fill-extrusion` 以屬性驅動高度的方式與版本 | change 2 | 待查證 | MapLibre 官方 style spec |
 | F-09 | 免費、免金鑰且可商用/校用的向量底圖服務與其署名要求 | change 2、4 | 已查證三候選，待 G0-7 決定（2026-12-31，高；台灣切片體積中） | 見 `docs/fact-check/add-map-landing-view.md`（OpenFreeMap、Protomaps 自託管 PMTiles、MapTiler 條款與比較表） |
-| F-10 | 基隆三校區 56 棟建物各自的樓層數 | change 2 | 部分完成：19/56 已查證，37/56 待查（2026-12-31，高） | 見 `docs/fact-check/add-map-landing-view.md` 與 `docs/fact-check/building-levels-todo.md`；其餘須校舍清冊或現場觀察 |
+| F-10 | 基隆三校區 56 棟與馬祖校區 7 棟（合計 63 棟）建物各自的樓層數 | change 2、4 | 部分完成：基隆 19/56、馬祖 2/7（合計 21/63 已查證，42/63 待查；2026-12-31，高） | 見 `docs/fact-check/add-map-landing-view.md`、`docs/fact-check/add-matsu-campus-switch.md` 與 `docs/fact-check/building-levels-todo.md`；其餘須校舍清冊或現場觀察 |
 | F-11 | 馬祖校區地址（連江縣北竿鄉坂里村 59 號）與座標 | change 1、4 | 已查證（2026-12-30，高） | 見 `docs/fact-check/add-spot-data-layer.md`（`matsu.ntou.edu.tw`、`bmb.ntou.edu.tw`、OSM `way/237174204`） |
 | F-12 | 77 個景點介紹文案引用的事實（建物年份、用途、系所） | change 1 | 待查證（逐點） | 官網或校方確認，記錄在文案 PR |
 | F-13 | OSM 資料（ODbL）衍生資料庫的署名與分享要求 | change 2 | 待查證 | https://www.openstreetmap.org/copyright 與 ODbL 全文 |

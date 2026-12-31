@@ -40,14 +40,22 @@ test('中英文同頁切換，跨校區搜尋，不載入 Unity', async ({ page 
   expect(requests.filter(url => /Build2|unity|\.wasm/i.test(url))).toEqual([]);
 });
 
-test('直接進入馬祖不載入基隆建物，回基隆才請求', async ({ page }) => {
+test('直接進入馬祖載入建物資料一次並依校區篩選，切回基隆不重複請求', async ({ page }) => {
   const buildings = [];
   page.on('request', r => { if (r.url().endsWith('campus-buildings.geojson')) buildings.push(r.url()); });
   await page.goto('/?campus=matsu');
-  await expect(page.locator('#map')).toHaveAttribute('data-campus', 'matsu', { timeout: 15000 });
-  expect(buildings).toHaveLength(0);
-  await page.click('#keelung');
+  const map = page.locator('#map');
+  await expect(map).toHaveAttribute('data-campus', 'matsu', { timeout: 15000 });
+  await expect(map).toHaveAttribute('data-idle-campus', 'matsu', { timeout: 15000 });
   await expect.poll(() => buildings.length).toBe(1);
+  expect(await map.evaluate(el => ({
+    visible: el.mapDebug.buildingsVisible,
+    filter: el.mapDebug.buildingsFilter,
+  }))).toEqual({ visible: true, filter: ['==', ['get', 'campus'], 'matsu'] });
+  await page.click('#keelung');
+  await expect(map).toHaveAttribute('data-idle-campus', 'keelung', { timeout: 15000 });
+  expect(await map.evaluate(el => el.mapDebug.buildingsFilter)).toEqual(['==', ['get', 'campus'], 'keelung']);
+  expect(buildings).toHaveLength(1);
 });
 
 test('清單備援可切換，舊 pos=60 修正為 p60', async ({ page }) => {

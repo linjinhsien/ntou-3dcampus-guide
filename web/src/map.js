@@ -22,15 +22,16 @@ function campusView(spots, campus) {
       for (const point of f.geometry.coordinates[0]) bounds.extend(point);
     }
   }
-  return { data: { type: 'FeatureCollection', features }, bounds, pitch: campus === 'matsu' ? 0 : 45 };
+  return { data: { type: 'FeatureCollection', features }, bounds, pitch: 45 };
 }
 
-function addBuildings(map) {
+function addBuildings(map, campus) {
   map.addSource('buildings', { type: 'geojson', data: './data/campus-buildings.geojson' });
   map.addLayer({
     id: 'campus-buildings',
     type: 'fill-extrusion',
     source: 'buildings',
+    filter: ['==', ['get', 'campus'], campus],
     paint: {
       // 未查證樓層的建物不拉伸，只畫出輪廓面。
       'fill-extrusion-height': ['coalesce', ['get', 'height_m'], ['*', ['coalesce', ['get', 'levels'], 0], METERS_PER_LEVEL]],
@@ -93,18 +94,17 @@ export async function createMap({ container, spots, campus, lang, onSelect }) {
       pitch: map.getPitch(),
       center: (() => { const c = map.getCenter(); return { lat: c.lat, lng: c.lng }; })(),
       buildingsVisible: buildingsVisible(),
+      buildingsFilter: map.getLayer('campus-buildings') ? map.getFilter('campus-buildings') : null,
       inBounds: (lng, lat) => map.getBounds().contains([lng, lat]),
       project: (lng, lat) => { const p = map.project([lng, lat]); return { x: p.x, y: p.y }; },
     }),
   });
 
   function applyView(view) {
-    const matsu = campus === 'matsu';
-    map.setMaxPitch(matsu ? 0 : 60);
-    if (!matsu && !map.getLayer('campus-buildings')) addBuildings(map);
-    if (map.getLayer('campus-buildings')) {
-      map.setLayoutProperty('campus-buildings', 'visibility', matsu ? 'none' : 'visible');
-    }
+    map.setMaxPitch(60);
+    if (!map.getLayer('campus-buildings')) addBuildings(map, campus);
+    map.setFilter('campus-buildings', ['==', ['get', 'campus'], campus]);
+    map.setLayoutProperty('campus-buildings', 'visibility', 'visible');
     container.dataset.markers = view.data.features.length;
     container.dataset.campus = campus;
     syncDebug();

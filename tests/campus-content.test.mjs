@@ -82,4 +82,8 @@ test('樓層卡採嚴格雙向 1 對 1 對應（17 筆）並拒絕多景點共�
   ivy.properties.levels_source_url = 'https://example.org/';
   ivy.properties.name_zh = '正門';
   assert.equal(find('m02'), null);
+  const faculty = copy.features.find(f => f.properties.osm_id === 'way/238452371');
+  faculty.properties.levels = 2;
+  faculty.properties.levels_source_url = 'https://matsu.ntou.edu.tw/';
+  assert.deepEqual(find('m08'), { levels: 2, source: 'https://matsu.ntou.edu.tw/' });
 });
