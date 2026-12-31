@@ -1,0 +1,45 @@
+{
+  "status": "reference-only",
+  "_note": "僅供 add-panorama-viewer task 4.2 人工參考：以舊站格網各元件間「格距最近」的配對產生。不是真實路網，未經現場/全景確認，禁止直接寫入 data/links.json。",
+  "sourceSha256": "d4178634820d8e77ada7a2bd250d2a6ba4571893c74b9b39db8d2e8c28c8ddd8",
+  "candidates": {
+    "xiangfeng": [],
+    "beining": [],
+    "binhai": [
+      {
+        "edge": [
+          "p40",
+          "p47"
+        ],
+        "gridDistance": 2,
+        "status": "reference-only"
+      },
+      {
+        "edge": [
+          "p41",
+          "p61"
+        ],
+        "gridDistance": 3,
+        "status": "reference-only"
+      },
+      {
+        "edge": [
+          "p42",
+          "p43"
+        ],
+        "gridDistance": 2,
+        "status": "reference-only"
+      }
+    ],
+    "matsu": [
+      {
+        "edge": [
+          "m14",
+          "m26"
+        ],
+        "gridDistance": 2,
+        "status": "reference-only"
+      }
+    ]
+  }
+}
