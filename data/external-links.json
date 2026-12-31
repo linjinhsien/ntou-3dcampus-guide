@@ -10,10 +10,10 @@
         "index2.html:617"
       ],
       "legacy_https_status": 200,
-      "note": "本機 200，GitHub Actions 憑證驗證失敗。僅供查核，未取得授權，不納入網站",
+      "note": "主機 www.oga 為三層網域，現行憑證 *.ntou.edu.tw 只涵蓋一層，主機名稱不符（curl 60），本機與 GitHub Actions 皆可能失敗。不納入網站，未取得授權，圖片未下載",
       "name": "舊站中文地圖",
-      "checked_on": "2026-12-30",
-      "status": 200,
+      "checked_on": "2026-12-31",
+      "status": null,
       "https_available": null,
       "github_curl_exit": 60
     },
@@ -25,10 +25,10 @@
         "index.html:45"
       ],
       "legacy_https_status": 200,
-      "note": "本機 200，GitHub Actions 憑證驗證失敗。僅供查核，未取得授權，不納入網站",
+      "note": "主機 www.oga 為三層網域，現行憑證 *.ntou.edu.tw 只涵蓋一層，主機名稱不符（curl 60），本機與 GitHub Actions 皆可能失敗。不納入網站，未取得授權，圖片未下載",
       "name": "舊站英文地圖",
-      "checked_on": "2026-12-30",
-      "status": 200,
+      "checked_on": "2026-12-31",
+      "status": null,
       "https_available": null,
       "github_curl_exit": 60
     },
@@ -49,18 +49,17 @@
     {
       "kind": "site",
       "legacy_url": "http://www.ios.ntou.edu.tw/",
-      "url": "https://www.ios.ntou.edu.tw/",
+      "url": "https://omt.ntou.edu.tw/",
       "sources": [
         "index.html:543",
         "index2.html:515"
       ],
       "legacy_https_status": 503,
-      "note": "舊站網址待校方確認，暫不提供外連",
-      "name": null,
-      "checked_on": "2026-12-30",
-      "status": 503,
-      "https_available": null,
-      "github_curl_exit": 28
+      "note": "舊站為光電科學研究所；該所已與材料工程研究所併入光電與材料科技學系，依學系官網沿革改指向現行網站",
+      "name": "光電與材料科技學系",
+      "checked_on": "2026-12-31",
+      "status": 200,
+      "https_available": true
     },
     {
       "kind": "site",
@@ -233,17 +232,17 @@
     {
       "kind": "site",
       "legacy_url": "https://www.ntou.edu.tw/files/11-1000-996.php?Lang=zh-tw",
-      "url": "https://www.ntou.edu.tw/files/11-1000-996.php?Lang=zh-tw",
+      "url": "https://ioc.ntou.edu.tw/",
       "sources": [
         "index.html:582",
         "index2.html:554"
       ],
       "legacy_https_status": 404,
-      "note": "舊站網址待校方確認，暫不提供外連",
-      "name": null,
-      "checked_on": "2026-12-30",
-      "status": 404,
-      "https_available": null
+      "note": "舊頁（2019 存檔標題為海洋文化研究所）改指向該所現行網站，校方學術單位頁亦列此網址",
+      "name": "海洋文化研究所",
+      "checked_on": "2026-12-31",
+      "status": 200,
+      "https_available": true
     },
     {
       "kind": "site",
@@ -332,18 +331,17 @@
     {
       "kind": "site",
       "legacy_url": "http://www.iag.ntou.edu.tw/bin/home.php",
-      "url": "https://www.iag.ntou.edu.tw/bin/home.php",
+      "url": "https://ies.ntou.edu.tw/",
       "sources": [
         "index.html:603",
         "index2.html:575"
       ],
       "legacy_https_status": 503,
-      "note": "舊站網址待校方確認，暫不提供外連",
-      "name": null,
-      "checked_on": "2026-12-30",
-      "status": 503,
-      "https_available": null,
-      "github_curl_exit": 60
+      "note": "舊站為應用地球科學研究所，民國106年8月1日更名為地球科學研究所，依該所官網沿革改指向現行網站",
+      "name": "地球科學研究所",
+      "checked_on": "2026-12-31",
+      "status": 200,
+      "https_available": true
     },
     {
       "kind": "site",
@@ -460,17 +458,17 @@
     {
       "kind": "site",
       "legacy_url": "https://www.ntou.edu.tw/files/11-1000-97.php?Lang=zh-tw",
-      "url": "https://www.ntou.edu.tw/files/11-1000-97.php?Lang=zh-tw",
+      "url": "https://www.ntou.edu.tw/administration",
       "sources": [
         "index.html:630",
         "index2.html:602"
       ],
       "legacy_https_status": 404,
-      "note": "舊站網址待校方確認，暫不提供外連",
-      "name": null,
-      "checked_on": "2026-12-30",
-      "status": 404,
-      "https_available": null
+      "note": "舊頁（2019 存檔標題為行政單位）改指向現行行政單位一覽表；3D 導覽原先指向的單位仍待校方確認",
+      "name": "行政單位一覽表",
+      "checked_on": "2026-12-31",
+      "status": 200,
+      "https_available": true
     },
     {
       "kind": "site",
