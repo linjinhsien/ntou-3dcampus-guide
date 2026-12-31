@@ -1,7 +1,14 @@
 // 轉址、標頭、部署閘門的純函式。同一份來源產生 Cloudflare 與 Apache 兩種格式。
 
-// 舊 Unity 資源目錄：不再提供檔案，一律 301 到首頁（_redirects 不能回 410，F-15）。
-export const LEGACY_ASSET_DIRS = ['Build', 'Build2', 'TemplateData'];
+import { readFileSync } from 'node:fs';
+
+// 舊站資源目錄（Unity 的 Build、Build2、TemplateData，以及舊全景頁的 web720）：
+// 不再提供檔案，一律 301 到首頁（_redirects 不能回 410，F-15）。來源為 data/legacy-mapping.json 的 assetDirs。
+// Cloudflare Pages 的轉址優先於靜態檔案且不支援萬用 /*，所以只能列出明確前綴；
+// 這些前綴不得與新站的 assets、data、pano、.well-known 重名（tests/deploy.test.mjs 驗證）。
+export const LEGACY_ASSET_DIRS = JSON.parse(
+  readFileSync(new URL('../../data/legacy-mapping.json', import.meta.url), 'utf8'),
+).assetDirs;
 
 /** @returns {{from:string,to:string}[]} 精確路徑轉址（不含根路徑與資源目錄） */
 export function redirectRules(mapping) {
