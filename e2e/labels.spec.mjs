@@ -183,7 +183,7 @@ test.describe('假資料：下限樓層與碼頭', () => {
     await expect(legend.locator('li').first()).toBeHidden();
     await expect(legend.locator('summary')).toHaveText('圖例');
     await legend.locator('summary').click();
-    await expect(legend.locator('li')).toHaveText(['已查證樓層', '至少 N 層（實際可能更高）', '樓層未知（平面）', '碼頭／水上平台（平面）']);
+    await expect(legend.locator('li')).toHaveText(['已查證樓層', '至少 N 層（實際可能更高）', '樓層未查證（以預設高度示意，非實際）', '碼頭／水上平台（平面）']);
     const box = await legend.boundingBox();
     const nav = await page.locator('.maplibregl-ctrl-top-right').boundingBox();
     expect(box.x).toBeGreaterThanOrEqual(0);
