@@ -266,7 +266,8 @@ const hideBoot = () => { $('boot').hidden = true; };
 // 地圖失敗時顯示可見訊息（含原因），並提供重試；清單隨時可用。
 async function loadMap() {
   $('map-retry').hidden = true;
-  state.notice = null;
+  // 只清除地圖自身的提示（重試時移除舊 mapError）；保留 badSpot 等其他提示。
+  if (state.notice === 'mapError' || state.notice === 'mapSlow') state.notice = null;
   $('map').hidden = false;
   $('list').hidden = true;
   render();
