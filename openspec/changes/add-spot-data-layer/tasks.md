@@ -38,7 +38,7 @@
 ## 6. 文案流程
 
 - [ ] 6.1 在 `docs/content-guide.md` 寫明文案規範（字數範圍、語氣、中英對照、時效標註、審閱流程），驗證：審閱人確認文件（文件已撰寫，待審閱人確認）
-- [ ] 6.2 每篇文案引用的事實（F-12：建物年份、用途、系所）以 Felo search / web search 查證，來源 URL 與查核日期寫在該文案 PR 描述中，`desc_status` 才能改為 `approved`，驗證：審閱人抽查 10 篇，10/10 都有來源（進度：既有 12 點草稿加 Round 2 11 點，共 23 點，均待確認，未改 GeoJSON）
+- [ ] 6.2 每篇文案引用的事實（F-12：建物年份、用途、系所）以 Felo search / web search 查證，來源 URL 與查核日期寫在該文案 PR 描述中，`desc_status` 才能改為 `approved`，驗證：審閱人抽查 10 篇，10/10 都有來源（進度：草稿已分檔，`docs/keelung-spot-copy-drafts.md` 22 篇、`docs/matsu-spot-copy-drafts.md` 8 篇，共 30 篇；另有基隆無 pos 待決策項目 4 項，均待確認，未改 GeoJSON）
 - [x] 6.3 確認建置在 `desc_status != approved` 時不輸出文案，驗證：以一筆 draft 測試資料建置後輸出中不含該文案
 
 ## 7. 整合驗收
