@@ -1,0 +1,153 @@
+{
+  "group": "c2",
+  "generated_on": "2026-12-31",
+  "entries": [
+    {
+      "pos": "p17",
+      "coordinates": [
+        121.775425,
+        25.150336
+      ],
+      "coord_status": "candidate",
+      "coord_source": "overpass-candidate",
+      "match": {
+        "type": "relation",
+        "id": 20275576,
+        "name": "圖書館",
+        "method": "OSM 名稱 圖書館（ref LIB）；官方校區平面圖 #3 圖書館 G3 位在綜合研究中心(#4)、宏廣書屋(#6)、郵局(#7)一帶，與該 relation 位置相符；全景 p17 為同一棟弧形混凝土建物。座標為 3 條 outer way 接成單一外環後的面積質心"
+      },
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "圖書館 (1樓 便利商店) G3",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "high",
+      "note": "relation 的 3 個 outer 成員是未閉合線段，已先接成 10 點外環（約 1740 m²）再算質心。建物內有 7-Eleven（way/1498230143），與官方圖例「1樓 便利商店」吻合。座標只是候選，拍攝點要人用全景定位。"
+    },
+    {
+      "pos": "p34",
+      "coordinates": null,
+      "confidence": "low",
+      "note": "官方校區平面圖 #13「輪機實習工廠」E3，位在延平技術大樓(#12)、商船系館(#11)、沛華大樓(#14)之間。以 #1–#70 圖例標記反推像素到經緯度（13 個已知 OSM 建物當錨點，殘差約 10 m），標記落在約 121.7780, 25.1497，附近的 OSM 建物只有商船學系系館 way/367681567、沛華大樓 way/367681570、操船模擬機室 way/367681565，名稱皆不是輪機工廠，OSM 也沒有未命名的對應建物。全景 p34 是一棟有捲門的低矮弧形建物，旁邊是掛「海大航管…」布條的航管系館，但無法唯一對應到上述任何 OSM 物件。不硬給座標，需人在全景確認後定位。"
+    },
+    {
+      "pos": "p70",
+      "coordinates": null,
+      "confidence": "low",
+      "note": "官方平面圖 #1–#70 沒有「彩繪玻璃通道」；#4 綜合研究中心圖例註明「1樓 玻璃彩繪屋」，但那是建物內的空間。全景 p70 是樓梯入口上方的彩色玻璃雨遮，緊鄰一棟弧形棕色建物。OSM 範圍內查無 artwork／雨遮／通道物件（只有 way/338936369 工學院地下道，在 121.7806, 25.1502，是地下行人隧道，與全景中的雨遮入口無法確認為同一物）。無法判定是哪個物件，不給座標。"
+    },
+    {
+      "pos": "p66",
+      "coordinates": null,
+      "confidence": "low",
+      "note": "官方平面圖 #6 宏廣書屋 G3，位在圖書館(#3)與綜合二館(#5)之間的連通走廊。OSM 沒有名為宏廣書屋的物件；名稱相近的只有 way/1484287823「五南文化広場（海洋書坊）」，是另一間書店，不能替代。走廊為架空天橋，OSM 也未獨立標出。不給座標。可參考的範圍：圖書館 relation/20275576 與綜合2管 way/1484287274 之間。"
+    },
+    {
+      "pos": "p65",
+      "coordinates": null,
+      "confidence": "low",
+      "note": "官方平面圖 #1–#70 沒有「海事廣場」。全景 p65 是木棧板廣場，四周為宿舍大樓與草坡，OSM 範圍內沒有 leisure／place／man_made 的廣場物件可對應。舊站格網鄰接 p26、p27。不給座標。"
+    },
+    {
+      "pos": "p64",
+      "coordinates": null,
+      "confidence": "low",
+      "note": "官方平面圖 #16 勇泉 D2，位在游泳運動中心(#18)與第四宿舍(#19)、第二餐廳(#20)之間。全景 p64 是兩棟弧形宿舍之間的水池與噴水。OSM 查無 water／fountain／pond 物件（夢泉 node/3717114078 是另一景點，在 121.7750, 25.1491；游泳池 way/908423992 是游泳池，不是勇泉）。不給座標，可參考範圍：標記反推約 121.7786, 25.1491。"
+    },
+    {
+      "pos": "p63",
+      "coordinates": [
+        121.779121,
+        25.148669
+      ],
+      "coord_status": "candidate",
+      "coord_source": "overpass-candidate",
+      "match": {
+        "type": "way",
+        "id": 367681576,
+        "name": "男三女二舍",
+        "method": "官方學務處頁面說明第二餐廳(湧泉商場)位於第四宿舍地下一樓；全景 p63 見「海大勇泉商場」招牌設在弧形宿舍入口。官方平面圖 #19 第四宿舍 D1，以圖例標記反推約 121.7793, 25.1487，最近的 OSM 宿舍是 男三女二舍（約 15 m），另一棟男二舍 way/367681574 在西側約 50 m"
+      },
+      "evidence": [
+        {
+          "url": "https://stu.ntou.edu.tw/p/404-1023-44303.php?Lang=zh-tw",
+          "quote": "地下一樓設有第二餐廳(湧泉商場)",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "第四宿舍 D1",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "medium",
+      "note": "OSM 用舊名（男一舍、男二舍、男三女二舍），沒有「第四宿舍」。對應是用官方平面圖標記位置反推（地圖有旋轉，已用 13 個已知建物擬合，殘差約 10 m），不是名稱比對，所以只給 medium。如果實際上第四宿舍是男二舍，座標會差約 50 m，人定位時要看全景的招牌。"
+    },
+    {
+      "pos": "p51",
+      "coordinates": null,
+      "confidence": "low",
+      "note": "官方平面圖 #1–#70 沒有海洋夢想基地。已知它鄰近小艇碼頭（#27，OSM way/704093649），碼頭北側有一群未命名的 building=yes（way/1341470920 起約 25 棟小型建物，疑為貨櫃），但沒有官方資料或全景可確認它們就是夢想基地。全景 p51 是一棟黃色二至三層小樓、溫室與柵欄門，畫面沒有貨櫃屋。不給座標。"
+    },
+    {
+      "pos": "p50",
+      "coordinates": [
+        121.777256,
+        25.150796
+      ],
+      "coord_status": "candidate",
+      "coord_source": "overpass-candidate",
+      "match": {
+        "type": "way",
+        "id": 367681582,
+        "name": "（無名稱）leisure=pitch sport=basketball",
+        "method": "OSM 校內唯一的 sport=basketball 球場；官方平面圖 #25 籃球場 E4 以標記反推為 121.77730, 25.15077，與該球場相距約 5 m；全景 p50 為多組籃框的紅藍球場，右側有鷹形雕塑，對應 OSM 的 朱銘「海鷗」雕塑 node/8405679191（121.776714, 25.150769）緊鄰此球場"
+      },
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "籃球場 E4",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://peadmin.ntou.edu.tw/p/412-1012-2897.php?Lang=zh-tw",
+          "quote": "濱海運動場開放使用範圍包括田徑場及籃球場",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "high",
+      "note": "範圍內只有這一個籃球場物件。座標為外環面積質心，拍攝點由人定位。"
+    },
+    {
+      "pos": "p49",
+      "coordinates": [
+        121.778299,
+        25.150461
+      ],
+      "coord_status": "candidate",
+      "coord_source": "overpass-candidate",
+      "match": {
+        "type": "relation",
+        "id": 5475719,
+        "name": "濱海運動場",
+        "method": "OSM leisure=track 名稱 濱海運動場（ref SPF001）；官方平面圖 #24 運動場 D4 為橢圓田徑場，位置與其相符（標記擬合時作為錨點）；全景 p49 為人工草皮球場並有跑道環繞"
+      },
+      "evidence": [
+        {
+          "url": "https://ga.ntou.edu.tw/var/file/15/1015/img/1041/map_layout_20250323-01_0_0.jpg",
+          "quote": "運動場 D4",
+          "checked_on": "2026-12-31"
+        },
+        {
+          "url": "https://peadmin.ntou.edu.tw/p/412-1012-2897.php?Lang=zh-tw",
+          "quote": "濱海運動場開放使用範圍包括田徑場及籃球場",
+          "checked_on": "2026-12-31"
+        }
+      ],
+      "confidence": "high",
+      "note": "座標是 outer way/367681581 的面積質心。內側人工草皮球場 way/367681580 的質心為 121.778338, 25.150460，差不到 4 m。spots.geojson 的 desc_zh 寫「位於濱海校區」，但官方平面圖把運動場標為北寧校區，本批不改描述，只提醒。"
+    }
+  ]
+}
