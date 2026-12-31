@@ -115,15 +115,7 @@ function licenseOf(pkgJson) {
   return undefined;
 }
 
-function repoUrl(name, version, pkgJson) {
-  let u = typeof pkgJson?.repository === 'string' ? pkgJson.repository : pkgJson?.repository?.url;
-  if (u) {
-    u = u.replace(/^git\+/, '').replace(/^git:\/\//, 'https://').replace(/^ssh:\/\/git@/, 'https://').replace(/\.git$/, '');
-    if (/^github:/.test(u)) u = `https://github.com/${u.slice(7)}`;
-    else if (/^[\w.-]+\/[\w.-]+$/.test(u)) u = `https://github.com/${u}`;
-    if (/^https:\/\//.test(u)) return u;
-  }
-  if (/^https?:\/\//.test(pkgJson?.homepage ?? '')) return pkgJson.homepage;
+function packageUrl(name, version) {
   return `https://www.npmjs.com/package/${name}/v/${version}`;
 }
 
@@ -161,7 +153,7 @@ export function classify(lock, roots, readPkg = defaultReadPkg) {
         license,
         source: fromModules ? 'node_modules' : 'lock',
         scope: prod.has(path) ? 'production' : 'dev',
-        url: repoUrl(name, e.version, pj ?? {}),
+        url: packageUrl(name, e.version),
       };
     })
     .sort((a, b) => a.name.localeCompare(b.name) || a.version.localeCompare(b.version));

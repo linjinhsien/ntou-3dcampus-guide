@@ -112,6 +112,12 @@ test('THIRD_PARTY_LICENSES.md 與腳本重新產生的結果一致', () => {
   assert.equal(readFileSync('docs/compliance/THIRD_PARTY_LICENSES.md', 'utf8'), renderThirdParty(real));
 });
 
+test('THIRD_PARTY_LICENSES.md 在無 node_modules（僅 lockfile）時輸出完全一致', () => {
+  const lockOnly = buildReport(lock, roots, () => null);
+  assert.equal(renderThirdParty(lockOnly), renderThirdParty(real));
+  assert.equal(renderThirdParty(lockOnly), readFileSync('docs/compliance/THIRD_PARTY_LICENSES.md', 'utf8'));
+});
+
 test('CLI：實際依賴通過（exit 0）；--write 之外不改檔', () => {
   const r = spawnSync('node', ['scripts/license-check.mjs'], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr + r.stdout);
