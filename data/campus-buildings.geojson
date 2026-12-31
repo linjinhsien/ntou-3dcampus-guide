@@ -10,6 +10,67 @@
     "coordinates": [
      [
       [
+       121.7750472,
+       25.150299
+      ],
+      [
+       121.7753544,
+       25.150104
+      ],
+      [
+       121.7754221,
+       25.1500614
+      ],
+      [
+       121.7755325,
+       25.1501953
+      ],
+      [
+       121.7755468,
+       25.1502126
+      ],
+      [
+       121.775628,
+       25.150341
+      ],
+      [
+       121.7755701,
+       25.1503765
+      ],
+      [
+       121.7753815,
+       25.1504917
+      ],
+      [
+       121.7752459,
+       25.1505777
+      ],
+      [
+       121.7750472,
+       25.150299
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "osm_id": "relation/20275576",
+    "name_zh": "圖書館",
+    "name_en": null,
+    "levels": 5,
+    "height_m": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://li.ntou.edu.tw/p/412-1029-6837.php?Lang=zh-tw",
+    "osm_levels_hint": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
        121.7783139,
        25.1490136
       ],
@@ -89,11 +150,11 @@
     "osm_id": "way/1344684435",
     "name_zh": "電資暨綜合教學大樓",
     "name_en": null,
-    "levels": null,
+    "levels": 9,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://mprp.ntou.edu.tw/p/404-1017-82200.php?Lang=zh-tw",
     "osm_levels_hint": 9
    }
   },
@@ -334,11 +395,11 @@
     "osm_id": "way/1488866464",
     "name_zh": "海洋生物培育館",
     "name_en": null,
-    "levels": null,
+    "levels": 2,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://ceo.ntou.edu.tw/p/412-1120-13178.php",
     "osm_levels_hint": 2
    }
   },
@@ -1029,11 +1090,11 @@
     "osm_id": "way/367681559",
     "name_zh": "人文大樓",
     "name_en": null,
-    "levels": null,
+    "levels": 7,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },
@@ -1106,11 +1167,11 @@
     "osm_id": "way/367681561",
     "name_zh": "綜合研究中心",
     "name_en": null,
-    "levels": null,
+    "levels": 4,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },
@@ -1379,11 +1440,11 @@
     "osm_id": "way/367681566",
     "name_zh": "育樂館",
     "name_en": null,
-    "levels": null,
+    "levels": 3,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://www.jjpan.com/project/education/gymnasium-and-assembly-building-for-NTOU",
     "osm_levels_hint": null
    }
   },
@@ -1680,11 +1741,11 @@
     "osm_id": "way/367681571",
     "name_zh": "航管大樓",
     "name_en": null,
-    "levels": null,
+    "levels": 7,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },
@@ -1729,11 +1790,11 @@
     "osm_id": "way/367681572",
     "name_zh": "海空大樓",
     "name_en": null,
-    "levels": null,
+    "levels": 10,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://www106.nou.edu.tw/~cent01/Environment.htm",
     "osm_levels_hint": null
    }
   },
@@ -1851,11 +1912,11 @@
     "osm_id": "way/367681574",
     "name_zh": "男二舍",
     "name_en": null,
-    "levels": null,
+    "levels": 10,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://stu.ntou.edu.tw/p/404-1023-44302.php?Lang=zh-tw",
     "osm_levels_hint": 10
    }
   },
@@ -1912,11 +1973,11 @@
     "osm_id": "way/367681576",
     "name_zh": "男三女二舍",
     "name_en": null,
-    "levels": null,
+    "levels": 10,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://www.jjpan.com/project/residential/mens-student-dormitory-no-3-for-NTOU",
     "osm_levels_hint": 10
    }
   },
@@ -2014,11 +2075,11 @@
     "osm_id": "way/367681579",
     "name_zh": "男一舍",
     "name_en": null,
-    "levels": null,
+    "levels": 5,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://stu.ntou.edu.tw/p/404-1023-44301.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },
@@ -2124,11 +2185,11 @@
     "osm_id": "way/367832838",
     "name_zh": "海洋環境化學與生態研究所",
     "name_en": null,
-    "levels": null,
+    "levels": 2,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://ga.ntou.edu.tw/p/412-1015-7381.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },
@@ -2304,11 +2365,11 @@
     "osm_id": "way/367832843",
     "name_zh": "生命科學院館",
     "name_en": null,
-    "levels": null,
+    "levels": 6,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://www.yuanshuo.com.tw/clsntou/",
     "osm_levels_hint": null
    }
   },
@@ -2414,11 +2475,11 @@
     "osm_id": "way/367832845",
     "name_zh": "陸生動物實驗中心",
     "name_en": null,
-    "levels": null,
+    "levels": 2,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://fs.ntou.edu.tw/p/405-1073-14383,c3531.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },
@@ -2504,11 +2565,11 @@
     "osm_id": "way/367832847",
     "name_zh": "水生動物實驗中心",
     "name_en": null,
-    "levels": null,
+    "levels": 2,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://cls.ntou.edu.tw/p/412-1038-6179-1.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },
@@ -2993,11 +3054,11 @@
     "osm_id": "way/375214244",
     "name_zh": "女一舍",
     "name_en": null,
-    "levels": null,
+    "levels": 5,
     "height_m": null,
-    "levels_source": null,
-    "levels_checked_on": null,
-    "levels_source_url": null,
+    "levels_source": "official",
+    "levels_checked_on": "2026-12-31",
+    "levels_source_url": "https://stu.ntou.edu.tw/p/404-1023-45214.php?Lang=zh-tw",
     "osm_levels_hint": null
    }
   },

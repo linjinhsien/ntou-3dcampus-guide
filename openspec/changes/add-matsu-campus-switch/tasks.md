@@ -3,7 +3,7 @@
 ## 1. Gate 0 前置確認與事實查證
 
 - [x] 1.1 確認 change 1 的 F-11（北竿校址與座標）查證結果為「高」信心，驗證：`docs/fact-check/add-spot-data-layer.md` 中 F-11 有至少兩個來源（含 `ntou.edu.tw`）
-- [ ] 1.2 以 Felo search 優先、其他 web search 備援，搜尋外部網站對舊站 `index2.html` 與其他深層網址的引用，記錄於 `docs/fact-check/add-matsu-campus-switch.md`，驗證：紀錄列出搜尋關鍵字、來源 URL、查核日期
+- [x] 1.2 以 Felo search 優先、其他 web search 備援，搜尋外部網站對舊站 `index2.html` 與其他深層網址的引用，記錄於 `docs/fact-check/add-matsu-campus-switch.md`，驗證：紀錄列出搜尋關鍵字、來源 URL、查核日期（2026-12-31 執行 16 組關鍵字：深層路徑皆查無公開索引結果，另找到 `cnce.ntou.edu.tw`、`dcard.tw` 引用 `/` 及 YouTube `DvBzmszDKqM` 引用 `/index.html`，均已涵蓋於 `data/legacy-mapping.json`，並列出預防性新增建議）
 - [x] 1.3 確認底圖在北竿範圍有可用的道路與海岸線資料，驗證：馬祖範圍截圖附在查證紀錄
 
 ## 2. 校區切換
