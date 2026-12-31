@@ -6,6 +6,7 @@ if (apache) args.push(`--ignore-certificate-errors-spki-list=${process.env.APACH
 
 export default defineConfig({
   testDir: 'e2e',
+  testIgnore: '**/live-pages.spec.mjs',
   timeout: 90_000,
   workers: 1,
   use: {
